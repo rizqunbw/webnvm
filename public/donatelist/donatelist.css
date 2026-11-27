@@ -139,3 +139,22 @@
 #nvm-donatelist .nvm-donate__coupon-get li{color:var(--nvm-text);font-size:14px;line-height:1.55}
 #nvm-donatelist .nvm-donate__coupon-get li strong{color:var(--nvm-cyan);font-variant-numeric:tabular-nums}
 #nvm-donatelist .nvm-donate__note{color:var(--nvm-muted);font-size:12px}
+
+/* Golden Battlepass promo — featured panel, gold accents. Prices here are
+   written out in all three currencies (not auto-derived): each promo row
+   shows a promo price AND a struck normal price, and the +1 Level and
+   +3 Levels promo rows share the same Rp500,000 — the USD bump in
+   donatelist.js would push one of them to $35, so these rows carry no
+   data-nvm-donate-price-cell / data-nvm-donate-idr and the JS leaves
+   them alone. Keep the three prices in sync with the patch log. */
+#nvm-donatelist .nvm-donate__bp{border:1px solid rgba(242,197,107,.55);background:linear-gradient(120deg,rgba(242,197,107,.12),rgba(21,36,52,.95) 55%,rgba(16,27,40,.92));box-shadow:0 0 0 1px rgba(242,197,107,.06),0 10px 24px rgba(0,0,0,.28)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__panel-head h3 i{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__tag--gold{border-color:rgba(242,197,107,.55);color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__bp-lead{margin:0 0 8px;color:var(--nvm-muted);font-size:14px;line-height:1.55}
+#nvm-donatelist .nvm-donate__bp-lead strong{color:var(--nvm-text)}
+#nvm-donatelist .nvm-donate__bp-promo{margin:0 0 10px;padding:9px 12px;border:1px solid rgba(242,197,107,.4);border-radius:6px;background:rgba(242,197,107,.08);color:var(--nvm-text);font-size:14px;line-height:1.55}
+#nvm-donatelist .nvm-donate__bp-promo strong{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier{border-color:rgba(242,197,107,.35)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier:hover{border-color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier-perks s{color:var(--nvm-muted)}
+#nvm-donatelist .nvm-donate__bp-note{margin:10px 0 0;color:var(--nvm-muted);font-size:13px}
