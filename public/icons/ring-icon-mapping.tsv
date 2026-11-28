@@ -1,0 +1,1259 @@
+code	name	icon	png_source	png
+iiaaa01	Fire Normal BracerA	101	item-1-20_r003_c005.png	101.png
+iiaaa02	Fire Normal BracerB	101	item-1-20_r003_c005.png	101.png
+iiaaa03	Fire Normal BracerC	101	item-1-20_r003_c005.png	101.png
+iiaaa04	Fire Normal BracerD	101	item-1-20_r003_c005.png	101.png
+iiaaa05	Fire Normal BracerE	101	item-1-20_r003_c005.png	101.png
+iiaaa06	Fire Normal BracerF	101	item-1-20_r003_c005.png	101.png
+iiaaa07	Fire Normal BracerG	101	item-1-20_r003_c005.png	101.png
+iiaaa08	Aqua Normal BracerA	102	item-1-20_r003_c006.png	102.png
+iiaaa09	Aqua Normal BracerB	102	item-1-20_r003_c006.png	102.png
+iiaaa10	Aqua Normal BracerC	102	item-1-20_r003_c006.png	102.png
+iiaaa11	Aqua Normal BracerD	102	item-1-20_r003_c006.png	102.png
+iiaaa12	Aqua Normal BracerE	102	item-1-20_r003_c006.png	102.png
+iiaaa13	Aqua Normal BracerF	102	item-1-20_r003_c006.png	102.png
+iiaaa14	Aqua Normal BracerG	102	item-1-20_r003_c006.png	102.png
+iiaaa15	Tera Normal BracerA	103	item-1-20_r003_c007.png	103.png
+iiaaa16	Tera Normal BracerB	103	item-1-20_r003_c007.png	103.png
+iiaaa17	Tera Normal BracerC	103	item-1-20_r003_c007.png	103.png
+iiaaa18	Tera Normal BracerD	103	item-1-20_r003_c007.png	103.png
+iiaaa19	Tera Normal BracerE	103	item-1-20_r003_c007.png	103.png
+iiaaa20	Tera Normal BracerF	103	item-1-20_r003_c007.png	103.png
+iiaaa21	Tera Normal BracerG	103	item-1-20_r003_c007.png	103.png
+iiaaa22	Wind Normal BracerA	104	item-1-20_r003_c008.png	104.png
+iiaaa23	Wind Normal BracerB	104	item-1-20_r003_c008.png	104.png
+iiaaa24	Wind Normal BracerC	104	item-1-20_r003_c008.png	104.png
+iiaaa25	Wind Normal BracerD	104	item-1-20_r003_c008.png	104.png
+iiaaa26	Wind Normal BracerE	104	item-1-20_r003_c008.png	104.png
+iiaaa27	Wind Normal BracerF	104	item-1-20_r003_c008.png	104.png
+iiaaa28	Wind Normal BracerG	104	item-1-20_r003_c008.png	104.png
+iiaaa29	Fire Double BracerA	105	item-1-20_r003_c009.png	105.png
+iiaaa30	Fire Double BracerB	105	item-1-20_r003_c009.png	105.png
+iiaaa31	Fire Double BracerC	105	item-1-20_r003_c009.png	105.png
+iiaaa32	Fire Double BracerD	105	item-1-20_r003_c009.png	105.png
+iiaaa33	Fire Double BracerE	105	item-1-20_r003_c009.png	105.png
+iiaaa34	Fire Double BracerF	105	item-1-20_r003_c009.png	105.png
+iiaaa35	Fire Double BracerG	105	item-1-20_r003_c009.png	105.png
+iiaaa36	Fire Pliant BracerA	105	item-1-20_r003_c009.png	105.png
+iiaaa37	Fire Pliant BracerB	105	item-1-20_r003_c009.png	105.png
+iiaaa38	Fire Pliant BracerC	105	item-1-20_r003_c009.png	105.png
+iiaaa39	Fire Pliant BracerD	105	item-1-20_r003_c009.png	105.png
+iiaaa40	Fire Pliant BracerE	105	item-1-20_r003_c009.png	105.png
+iiaaa41	Fire Pliant BracerF	105	item-1-20_r003_c009.png	105.png
+iiaaa42	Fire Pliant BracerG	105	item-1-20_r003_c009.png	105.png
+iiaaa43	Fire Solid BracerA	105	item-1-20_r003_c009.png	105.png
+iiaaa44	Fire Solid BracerB	105	item-1-20_r003_c009.png	105.png
+iiaaa45	Fire Solid BracerC	105	item-1-20_r003_c009.png	105.png
+iiaaa46	Fire Solid BracerD	105	item-1-20_r003_c009.png	105.png
+iiaaa47	Fire Solid BracerE	105	item-1-20_r003_c009.png	105.png
+iiaaa48	Fire Solid BracerF	105	item-1-20_r003_c009.png	105.png
+iiaaa49	Fire Solid BracerG	105	item-1-20_r003_c009.png	105.png
+iiaaa50	Aqua Double BracerA	106	item-1-20_r003_c010.png	106.png
+iiaaa51	Aqua Double BracerB	106	item-1-20_r003_c010.png	106.png
+iiaaa52	Aqua Double BracerC	106	item-1-20_r003_c010.png	106.png
+iiaaa53	Aqua Double BracerD	106	item-1-20_r003_c010.png	106.png
+iiaaa54	Aqua Double BracerE	106	item-1-20_r003_c010.png	106.png
+iiaaa55	Aqua Double BracerF	106	item-1-20_r003_c010.png	106.png
+iiaaa56	Aqua Double BracerG	106	item-1-20_r003_c010.png	106.png
+iiaaa57	Aqua Pliant BracerA	106	item-1-20_r003_c010.png	106.png
+iiaaa58	Aqua Pliant BracerB	106	item-1-20_r003_c010.png	106.png
+iiaaa59	Aqua Pliant BracerC	106	item-1-20_r003_c010.png	106.png
+iiaaa60	Aqua Pliant BracerD	106	item-1-20_r003_c010.png	106.png
+iiaaa61	Aqua Pliant BracerE	106	item-1-20_r003_c010.png	106.png
+iiaaa62	Aqua Pliant BracerF	106	item-1-20_r003_c010.png	106.png
+iiaaa63	Aqua Pliant BracerG	106	item-1-20_r003_c010.png	106.png
+iiaaa64	Tera Double BracerA	107	item-1-20_r003_c011.png	107.png
+iiaaa65	Tera Double BracerB	107	item-1-20_r003_c011.png	107.png
+iiaaa66	Tera Double BracerC	107	item-1-20_r003_c011.png	107.png
+iiaaa67	Tera Double BracerD	107	item-1-20_r003_c011.png	107.png
+iiaaa68	Tera Double BracerE	107	item-1-20_r003_c011.png	107.png
+iiaaa69	Tera Double BracerF	107	item-1-20_r003_c011.png	107.png
+iiaaa70	Tera Double BracerG	107	item-1-20_r003_c011.png	107.png
+iiaaa71	Aqua Hue BracerA	110	item-1-20_r003_c014.png	110.png
+iiaaa72	Aqua Hue BracerB	110	item-1-20_r003_c014.png	110.png
+iiaaa73	Aqua Hue BracerC	110	item-1-20_r003_c014.png	110.png
+iiaaa74	Aqua Hue BracerD	110	item-1-20_r003_c014.png	110.png
+iiaaa75	Aqua Hue BracerE	110	item-1-20_r003_c014.png	110.png
+iiaaa76	Aqua Hue BracerF	110	item-1-20_r003_c014.png	110.png
+iiaaa77	Aqua Hue BracerG	110	item-1-20_r003_c014.png	110.png
+iiaaa78	Wind Hue BracerA	112	item-1-20_r003_c016.png	112.png
+iiaaa79	Wind Hue BracerB	112	item-1-20_r003_c016.png	112.png
+iiaaa80	Wind Hue BracerC	112	item-1-20_r003_c016.png	112.png
+iiaaa81	Wind Hue BracerD	112	item-1-20_r003_c016.png	112.png
+iiaaa82	Wind Hue BracerE	112	item-1-20_r003_c016.png	112.png
+iiaaa83	Wind Hue BracerF	112	item-1-20_r003_c016.png	112.png
+iiaaa84	Wind Hue BracerG	112	item-1-20_r003_c016.png	112.png
+iiaaa85	Fire Hue BracerA	109	item-1-20_r003_c013.png	109.png
+iiaaa86	Fire Hue BracerB	109	item-1-20_r003_c013.png	109.png
+iiaaa87	Fire Hue BracerC	109	item-1-20_r003_c013.png	109.png
+iiaaa88	Fire Hue BracerD	109	item-1-20_r003_c013.png	109.png
+iiaaa89	Fire Hue BracerE	109	item-1-20_r003_c013.png	109.png
+iiaaa90	Fire Hue BracerF	109	item-1-20_r003_c013.png	109.png
+iiaaa91	Fire Hue BracerG	109	item-1-20_r003_c013.png	109.png
+iiaaa92	Tera Hue BracerA	111	item-1-20_r003_c015.png	111.png
+iiaaa93	Tera Hue BracerB	111	item-1-20_r003_c015.png	111.png
+iiaaa94	Tera Hue BracerC	111	item-1-20_r003_c015.png	111.png
+iiaaa95	Tera Hue BracerD	111	item-1-20_r003_c015.png	111.png
+iiaaa96	Tera Hue BracerE	111	item-1-20_r003_c015.png	111.png
+iiaaa97	Tera Hue BracerF	111	item-1-20_r003_c015.png	111.png
+iiaaa98	Tera Hue BracerG	111	item-1-20_r003_c015.png	111.png
+iiaaa99	Fire Burn BracerA	113	item-1-20_r003_c017.png	113.png
+iiaab01	Fire Burn BracerB	113	item-1-20_r003_c017.png	113.png
+iiaab02	Fire Burn BracerC	113	item-1-20_r003_c017.png	113.png
+iiaab03	Fire Burn BracerD	113	item-1-20_r003_c017.png	113.png
+iiaab04	Fire Burn BracerE	113	item-1-20_r003_c017.png	113.png
+iiaab05	Fire Burn BracerF	113	item-1-20_r003_c017.png	113.png
+iiaab06	Fire Burn BracerG	113	item-1-20_r003_c017.png	113.png
+iiaab07	Aqua Burn BracerA	114	item-1-20_r003_c018.png	114.png
+iiaab08	Aqua Burn BracerB	114	item-1-20_r003_c018.png	114.png
+iiaab09	Aqua Burn BracerC	114	item-1-20_r003_c018.png	114.png
+iiaab10	Aqua Burn BracerD	114	item-1-20_r003_c018.png	114.png
+iiaab11	Aqua Burn BracerE	114	item-1-20_r003_c018.png	114.png
+iiaab12	Aqua Burn BracerF	114	item-1-20_r003_c018.png	114.png
+iiaab13	Aqua Burn BracerG	114	item-1-20_r003_c018.png	114.png
+iiaab14	Wind Power BracerA	120	item-1-20_r003_c024.png	120.png
+iiaab15	Wind Power BracerB	120	item-1-20_r003_c024.png	120.png
+iiaab16	Wind Power BracerC	120	item-1-20_r003_c024.png	120.png
+iiaab17	Wind Power BracerD	120	item-1-20_r003_c024.png	120.png
+iiaab18	Wind Power BracerE	120	item-1-20_r003_c024.png	120.png
+iiaab19	Wind Power BracerF	120	item-1-20_r003_c024.png	120.png
+iiaab20	Wind Power BracerG	120	item-1-20_r003_c024.png	120.png
+iiaab21	Aqua Power BracerA	118	item-1-20_r003_c022.png	118.png
+iiaab22	Aqua Power BracerB	118	item-1-20_r003_c022.png	118.png
+iiaab23	Aqua Power BracerC	118	item-1-20_r003_c022.png	118.png
+iiaab24	Aqua Power BracerD	118	item-1-20_r003_c022.png	118.png
+iiaab25	Aqua Power BracerE	118	item-1-20_r003_c022.png	118.png
+iiaab26	Aqua Power BracerF	118	item-1-20_r003_c022.png	118.png
+iiaab27	Aqua Power BracerG	118	item-1-20_r003_c022.png	118.png
+iiaab28	Fire Power BracerA	117	item-1-20_r003_c021.png	117.png
+iiaab29	Fire Power BracerB	117	item-1-20_r003_c021.png	117.png
+iiaab30	Fire Power BracerC	117	item-1-20_r003_c021.png	117.png
+iiaab31	Fire Power BracerD	117	item-1-20_r003_c021.png	117.png
+iiaab32	Fire Power BracerE	117	item-1-20_r003_c021.png	117.png
+iiaab33	Fire Power BracerF	117	item-1-20_r003_c021.png	117.png
+iiaab34	Fire Power BracerG	117	item-1-20_r003_c021.png	117.png
+iiaab35	Elemental Normal Bracer	117	item-1-20_r003_c021.png	117.png
+iiaab36	Elemental Normal Bracer	118	item-1-20_r003_c022.png	118.png
+iiaab37	Elemental Normal Bracer	119	item-1-20_r003_c023.png	119.png
+iiaab38	Elemental Normal Bracer	120	item-1-20_r003_c024.png	120.png
+iiaab39	Elemental Normal Bracer	117	item-1-20_r003_c021.png	117.png
+iiaab40	Elemental Normal Bracer	118	item-1-20_r003_c022.png	118.png
+iiaab41	Elemental Normal Bracer	119	item-1-20_r003_c023.png	119.png
+iiaab42	Elemental Normal Bracer	120	item-1-20_r003_c024.png	120.png
+iiaab43	Elemental Pliant Bracer	117	item-1-20_r003_c021.png	117.png
+iiaab44	Elemental Pliant Bracer	118	item-1-20_r003_c022.png	118.png
+iiaab45	Elemental Pliant Bracer	119	item-1-20_r003_c023.png	119.png
+iiaab46	Elemental Pliant Bracer	120	item-1-20_r003_c024.png	120.png
+iiaab47	Elemental Pliant Bracer	117	item-1-20_r003_c021.png	117.png
+iiaab48	Elemental Pliant Bracer	118	item-1-20_r003_c022.png	118.png
+iiaab49	Elemental Pliant Bracer	119	item-1-20_r003_c023.png	119.png
+iiaab50	Elemental Pliant Bracer	120	item-1-20_r003_c024.png	120.png
+iiaab51	Elemental Hue Bracer	117	item-1-20_r003_c021.png	117.png
+iiaab52	Elemental Hue Bracer	118	item-1-20_r003_c022.png	118.png
+iiaab53	Elemental Hue Bracer	119	item-1-20_r003_c023.png	119.png
+iiaab54	Elemental Hue Bracer	120	item-1-20_r003_c024.png	120.png
+iiaab55	Elemental Hue Bracer	117	item-1-20_r003_c021.png	117.png
+iiaab56	Elemental Hue Bracer	118	item-1-20_r003_c022.png	118.png
+iiaab57	Elemental Hue Bracer	119	item-1-20_r003_c023.png	119.png
+iiaab58	Elemental Hue Bracer	120	item-1-20_r003_c024.png	120.png
+iiaab59	Elemental Power Bracer	117	item-1-20_r003_c021.png	117.png
+iiaab60	Elemental Power Bracer	118	item-1-20_r003_c022.png	118.png
+iiaab61	Elemental Power Bracer	119	item-1-20_r003_c023.png	119.png
+iiaab62	Elemental Power Bracer	120	item-1-20_r003_c024.png	120.png
+iiaab63	Elemental Power Bracer	117	item-1-20_r003_c021.png	117.png
+iiaab64	Elemental Power Bracer	118	item-1-20_r003_c022.png	118.png
+iiaab65	Elemental Power Bracer	119	item-1-20_r003_c023.png	119.png
+iiaab66	Elemental Power Bracer	120	item-1-20_r003_c024.png	120.png
+iiaab67	Elemental Mighty BraceletA	117	item-1-20_r003_c021.png	117.png
+iiaab68	Elemental Mighty BraceletB	118	item-1-20_r003_c022.png	118.png
+iiaab69	Elemental Mighty BraceletC	119	item-1-20_r003_c023.png	119.png
+iiaab70	Elemental Mighty BraceletD	120	item-1-20_r003_c024.png	120.png
+iiaab71	Elemental Mighty BraceletE	117	item-1-20_r003_c021.png	117.png
+iiaab72	Elemental Mighty BraceletF	118	item-1-20_r003_c022.png	118.png
+iiaab73	Elemental Mighty BraceletG	119	item-1-20_r003_c023.png	119.png
+iiaab74	Elemental Mighty BraceletH	120	item-1-20_r003_c024.png	120.png
+iiaab75	Accretia Ring174	149	item-1-20_r004_c021.png	149.png
+iiaab76	Accretia Ring175	151	item-1-20_r004_c023.png	151.png
+iiaab77	Accretia Ring176	150	item-1-20_r004_c022.png	150.png
+iiaad01	Elemental Pliant BraceletH11	120	item-1-20_r003_c024.png	120.png
+iiaad02	Elemental Pliant BraceletH21	120	item-1-20_r003_c024.png	120.png
+iiaad03	Elemental Pliant BraceletH31	120	item-1-20_r003_c024.png	120.png
+iiaad04	Elemental Pliant BraceletH41	120	item-1-20_r003_c024.png	120.png
+iiaad05	Elemental Pliant BraceletH51	120	item-1-20_r003_c024.png	120.png
+iiaad06	Elemental Pliant BraceletH12	120	item-1-20_r003_c024.png	120.png
+iiaad07	Elemental Pliant BraceletH22	120	item-1-20_r003_c024.png	120.png
+iiaad08	Elemental Pliant BraceletH32	120	item-1-20_r003_c024.png	120.png
+iiaad09	Elemental Pliant BraceletH42	120	item-1-20_r003_c024.png	120.png
+iiaad10	Elemental Pliant BraceletH52	120	item-1-20_r003_c024.png	120.png
+iiaad11	Elemental Pliant BraceletH13	120	item-1-20_r003_c024.png	120.png
+iiaad12	Elemental Pliant BraceletH23	120	item-1-20_r003_c024.png	120.png
+iiaad13	Elemental Pliant BraceletH33	120	item-1-20_r003_c024.png	120.png
+iiaad14	Elemental Pliant BraceletH43	120	item-1-20_r003_c024.png	120.png
+iiaad15	Elemental Pliant BraceletH53	120	item-1-20_r003_c024.png	120.png
+iiaad16	Elemental Pliant BraceletH14	120	item-1-20_r003_c024.png	120.png
+iiaad17	Elemental Pliant BraceletH24	120	item-1-20_r003_c024.png	120.png
+iiaad18	Elemental Pliant BraceletH34	120	item-1-20_r003_c024.png	120.png
+iiaad19	Elemental Pliant BraceletH44	120	item-1-20_r003_c024.png	120.png
+iiaad20	Elemental Pliant BraceletH54	120	item-1-20_r003_c024.png	120.png
+iiaad21	Elemental Pliant BraceletH15	120	item-1-20_r003_c024.png	120.png
+iiaad22	Elemental Pliant BraceletH25	120	item-1-20_r003_c024.png	120.png
+iiaad23	Elemental Pliant BraceletH35	120	item-1-20_r003_c024.png	120.png
+iiaad24	Elemental Pliant BraceletH45	120	item-1-20_r003_c024.png	120.png
+iiaad25	Elemental Pliant BraceletH55	120	item-1-20_r003_c024.png	120.png
+iiaad26	Elemental Hue BraceletH11	120	item-1-20_r003_c024.png	120.png
+iiaad27	Elemental Hue BraceletH21	120	item-1-20_r003_c024.png	120.png
+iiaad28	Elemental Hue BraceletH31	120	item-1-20_r003_c024.png	120.png
+iiaad29	Elemental Hue BraceletH41	120	item-1-20_r003_c024.png	120.png
+iiaad30	Elemental Hue BraceletH51	120	item-1-20_r003_c024.png	120.png
+iiaad31	Elemental Hue BraceletH12	120	item-1-20_r003_c024.png	120.png
+iiaad32	Elemental Hue BraceletH22	120	item-1-20_r003_c024.png	120.png
+iiaad33	Elemental Hue BraceletH32	120	item-1-20_r003_c024.png	120.png
+iiaad34	Elemental Hue BraceletH42	120	item-1-20_r003_c024.png	120.png
+iiaad35	Elemental Hue BraceletH52	120	item-1-20_r003_c024.png	120.png
+iiaad36	Elemental Hue BraceletH13	120	item-1-20_r003_c024.png	120.png
+iiaad37	Elemental Hue BraceletH23	120	item-1-20_r003_c024.png	120.png
+iiaad38	Elemental Hue BraceletH33	120	item-1-20_r003_c024.png	120.png
+iiaad39	Elemental Hue BraceletH43	120	item-1-20_r003_c024.png	120.png
+iiaad40	Elemental Hue BraceletH53	120	item-1-20_r003_c024.png	120.png
+iiaad41	Elemental Hue BraceletH14	120	item-1-20_r003_c024.png	120.png
+iiaad42	Elemental Hue BraceletH24	120	item-1-20_r003_c024.png	120.png
+iiaad43	Elemental Hue BraceletH34	120	item-1-20_r003_c024.png	120.png
+iiaad44	Elemental Hue BraceletH44	120	item-1-20_r003_c024.png	120.png
+iiaad45	Elemental Hue BraceletH54	120	item-1-20_r003_c024.png	120.png
+iiaad46	Elemental Hue BraceletH15	120	item-1-20_r003_c024.png	120.png
+iiaad47	Elemental Hue BraceletH25	120	item-1-20_r003_c024.png	120.png
+iiaad48	Elemental Hue BraceletH35	120	item-1-20_r003_c024.png	120.png
+iiaad49	Elemental Hue BraceletH45	120	item-1-20_r003_c024.png	120.png
+iiaad50	Elemental Hue BraceletH55	120	item-1-20_r003_c024.png	120.png
+iiaad51	Elemental Power BraceletH1	120	item-1-20_r003_c024.png	120.png
+iiaad52	Elemental Power BraceletH2	120	item-1-20_r003_c024.png	120.png
+iiaad53	Elemental Power BraceletH3	120	item-1-20_r003_c024.png	120.png
+iiaad54	Elemental Power BraceletH4	120	item-1-20_r003_c024.png	120.png
+iiaad55	Elemental Power BraceletH5	120	item-1-20_r003_c024.png	120.png
+iiaad56	Elemental Mighty BraceletH11	120	item-1-20_r003_c024.png	120.png
+iiaad57	Elemental Mighty BraceletH21	120	item-1-20_r003_c024.png	120.png
+iiaad58	Elemental Mighty BraceletH31	120	item-1-20_r003_c024.png	120.png
+iiaad59	Elemental Mighty BraceletH41	120	item-1-20_r003_c024.png	120.png
+iiaad60	Elemental Mighty BraceletH51	120	item-1-20_r003_c024.png	120.png
+iiaad61	Elemental Mighty BraceletH12	120	item-1-20_r003_c024.png	120.png
+iiaad62	Elemental Mighty BraceletH22	120	item-1-20_r003_c024.png	120.png
+iiaad63	Elemental Mighty BraceletH32	120	item-1-20_r003_c024.png	120.png
+iiaad64	Elemental Mighty BraceletH42	120	item-1-20_r003_c024.png	120.png
+iiaad65	Elemental Mighty BraceletH52	120	item-1-20_r003_c024.png	120.png
+iiaad66	Elemental Mighty BraceletH13	120	item-1-20_r003_c024.png	120.png
+iiaad67	Elemental Mighty BraceletH23	120	item-1-20_r003_c024.png	120.png
+iiaad68	Elemental Mighty BraceletH33	120	item-1-20_r003_c024.png	120.png
+iiaad69	Elemental Mighty BraceletH43	120	item-1-20_r003_c024.png	120.png
+iiaad70	Elemental Mighty BraceletH53	120	item-1-20_r003_c024.png	120.png
+iiaad71	Elemental Mighty BraceletH14	120	item-1-20_r003_c024.png	120.png
+iiaad72	Elemental Mighty BraceletH24	120	item-1-20_r003_c024.png	120.png
+iiaad73	Elemental Mighty BraceletH34	120	item-1-20_r003_c024.png	120.png
+iiaad74	Elemental Mighty BraceletH44	120	item-1-20_r003_c024.png	120.png
+iiaad75	Elemental Mighty BraceletH54	120	item-1-20_r003_c024.png	120.png
+iiaad76	Elemental Mighty BraceletH15	120	item-1-20_r003_c024.png	120.png
+iiaad77	Elemental Mighty BraceletH25	120	item-1-20_r003_c024.png	120.png
+iiaad78	Elemental Mighty BraceletH35	120	item-1-20_r003_c024.png	120.png
+iiaad79	Elemental Mighty BraceletH45	120	item-1-20_r003_c024.png	120.png
+iiaad80	Elemental Mighty BraceletH55	120	item-1-20_r003_c024.png	120.png
+iiaad81	KeeperSlayer Mammoth Bracelet	120	item-1-20_r003_c024.png	120.png
+iiaad82	KeeperSlayer Mammoth Bracelet	120	item-1-20_r003_c024.png	120.png
+iiaad83	KeeperSlayer Mammoth Bracelet	120	item-1-20_r003_c024.png	120.png
+iiaae01	Ancient Stamina Chip Card A	131	item-1-20_r004_c003.png	131.png
+iiaae02	Ancient Stamina Chip Card B	131	item-1-20_r004_c003.png	131.png
+iiaae03	Ancient Stamina Chip Card C	131	item-1-20_r004_c003.png	131.png
+iiaae04	Ancient Stamina Chip Card D	131	item-1-20_r004_c003.png	131.png
+iiaax81	Harvest Festival MoonRabbit Bracelet	120	item-1-20_r003_c024.png	120.png
+iiaax82	Harvest Festival MoonRabbit Bracelet	120	item-1-20_r003_c024.png	120.png
+iiaax83	Harvest Festival MoonRabbit Bracelet	120	item-1-20_r003_c024.png	120.png
+iiada01	Sea Dragon Tactical Ring<50M-type>	149	item-1-20_r004_c021.png	149.png
+iiada02	Sea Dragon Tactical Ring<50R-type>	151	item-1-20_r004_c023.png	151.png
+iiada03	Sea Dragon Tactical Ring<50L-type>	150	item-1-20_r004_c022.png	150.png
+iiada04	Sea Dragon Tactical Ring<55M-type>	149	item-1-20_r004_c021.png	149.png
+iiada05	Sea Dragon Tactical Ring<55R-type>	151	item-1-20_r004_c023.png	151.png
+iiada06	Sea Dragon Tactical Ring<55L-type>	150	item-1-20_r004_c022.png	150.png
+iiaev01	Winner's BraceletB	163	item-1-20_r005_c003.png	163.png
+iiaev02	Winner's BraceletB	163	item-1-20_r005_c003.png	163.png
+iiahb01	BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iiahb02	BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iiahb03	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iiahb04	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iiahb05	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iiahb06	Hora BaalHamon's Ring [No Trade]	181	item-1-20_r005_c021.png	181.png
+iiahg01	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iiahg02	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iiahg03	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iiahg04	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iiahg05	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iiahg06	Infinite Memory's Ring [No Trade]	179	item-1-20_r005_c019.png	179.png
+iiahh01	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iiahh02	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iiahh03	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iiahh04	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iiahh05	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iiahh06	DarkFog Master's Ring [No Trade]	178	item-1-20_r005_c018.png	178.png
+iiahq01	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iiahq02	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iiahq03	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iiahq04	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iiahq05	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iiahq06	DarkHall Queen's Ring [No Trade]	180	item-1-20_r005_c020.png	180.png
+iiaka01	Solid Khan's Bracelet	192	item-1-20_r006_c000.png	192.png
+iiaka02	Fierce Khan's Bracelet	192	item-1-20_r006_c000.png	192.png
+iiana01	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iiana02	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iiana03	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iiana04	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iiana05	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iiana06	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iiana07	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iiana08	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iiana09	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iiana10	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iiana11	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iiana12	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iiana13	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iiana14	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iiana15	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iiana16	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iiana17	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iiana18	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iianw01	Starter Elemental Bracer	117	item-1-20_r003_c021.png	117.png
+iianw02	Elemental Pliant Bracer [No Trade]	119	item-1-20_r003_c023.png	119.png
+iianw03	Elemental Hue Bracer [No Trade]	119	item-1-20_r003_c023.png	119.png
+iianw04	Elemental Mighty BraceletG [No Trade]	119	item-1-20_r003_c023.png	119.png
+iianw05	Elemental Pliant Bracer [No Trade]	120	item-1-20_r003_c024.png	120.png
+iianw06	Elemental Hue Bracer [No Trade]	120	item-1-20_r003_c024.png	120.png
+iianw07	Elemental Mighty BraceletH [No Trade]	120	item-1-20_r003_c024.png	120.png
+iianw08	Elemental Pliant BraceletH55 [No Trade]	120	item-1-20_r003_c024.png	120.png
+iianw09	Elemental Hue BraceletH55 [No Trade]	120	item-1-20_r003_c024.png	120.png
+iianw10	Elemental Mighty BraceletH55 [No Trade]	120	item-1-20_r003_c024.png	120.png
+iiarc01	The Arcane Ring	139	item-1-20_r004_c011.png	139.png
+iibba01	Fire Parsal WristletA	61	item-1-20_r001_c029.png	61.png
+iibba02	Fire Parsal WristletB	61	item-1-20_r001_c029.png	61.png
+iibba03	Fire Parsal WristletC	61	item-1-20_r001_c029.png	61.png
+iibba04	Fire Parsal WristletD	61	item-1-20_r001_c029.png	61.png
+iibba05	Fire Parsal WristletE	61	item-1-20_r001_c029.png	61.png
+iibba06	Fire Parsal WristletF	61	item-1-20_r001_c029.png	61.png
+iibba07	Fire Parsal WristletG	61	item-1-20_r001_c029.png	61.png
+iibba08	Aqua Parsal WristletA	62	item-1-20_r001_c030.png	62.png
+iibba09	Aqua Parsal WristletA	62	item-1-20_r001_c030.png	62.png
+iibba10	Aqua Parsal WristletB	62	item-1-20_r001_c030.png	62.png
+iibba11	Aqua Parsal WristletC	62	item-1-20_r001_c030.png	62.png
+iibba12	Aqua Parsal WristletD	62	item-1-20_r001_c030.png	62.png
+iibba13	Aqua Parsal WristletE	62	item-1-20_r001_c030.png	62.png
+iibba14	Aqua Parsal WristletF	62	item-1-20_r001_c030.png	62.png
+iibba15	Tera Parsal WristletA	63	item-1-20_r001_c031.png	63.png
+iibba16	Tera Parsal WristletB	63	item-1-20_r001_c031.png	63.png
+iibba17	Tera Parsal WristletC	63	item-1-20_r001_c031.png	63.png
+iibba18	Tera Parsal WristletD	63	item-1-20_r001_c031.png	63.png
+iibba19	Tera Parsal WristletE	63	item-1-20_r001_c031.png	63.png
+iibba20	Tera Parsal WristletF	63	item-1-20_r001_c031.png	63.png
+iibba21	Tera Parsal WristletG	63	item-1-20_r001_c031.png	63.png
+iibba22	Wind Parsal WristletA	64	item-1-20_r002_c000.png	64.png
+iibba23	Wind Parsal WristletB	64	item-1-20_r002_c000.png	64.png
+iibba24	Wind Parsal WristletC	64	item-1-20_r002_c000.png	64.png
+iibba25	Wind Parsal WristletD	64	item-1-20_r002_c000.png	64.png
+iibba26	Wind Parsal WristletE	64	item-1-20_r002_c000.png	64.png
+iibba27	Wind Parsal WristletF	64	item-1-20_r002_c000.png	64.png
+iibba28	Wind Parsal WristletG	64	item-1-20_r002_c000.png	64.png
+iibba29	Aqua Spirit WristletA	66	item-1-20_r002_c002.png	66.png
+iibba30	Aqua Spirit WristletB	66	item-1-20_r002_c002.png	66.png
+iibba31	Aqua Spirit WristletC	66	item-1-20_r002_c002.png	66.png
+iibba32	Aqua Spirit WristletD	66	item-1-20_r002_c002.png	66.png
+iibba33	Aqua Spirit WristletE	66	item-1-20_r002_c002.png	66.png
+iibba34	Aqua Spirit WristletF	66	item-1-20_r002_c002.png	66.png
+iibba35	Aqua Spirit WristletG	66	item-1-20_r002_c002.png	66.png
+iibba36	Aqua Mind WristletA	70	item-1-20_r002_c006.png	70.png
+iibba37	Aqua Mind WristletB	70	item-1-20_r002_c006.png	70.png
+iibba38	Aqua Mind WristletC	70	item-1-20_r002_c006.png	70.png
+iibba39	Aqua Mind WristletD	70	item-1-20_r002_c006.png	70.png
+iibba40	Aqua Mind WristletE	70	item-1-20_r002_c006.png	70.png
+iibba41	Aqua Mind WristletF	70	item-1-20_r002_c006.png	70.png
+iibba42	Aqua Mind WristletG	70	item-1-20_r002_c006.png	70.png
+iibba43	Fire Mind WristletA	69	item-1-20_r002_c005.png	69.png
+iibba44	Fire Mind WristletB	69	item-1-20_r002_c005.png	69.png
+iibba45	Fire Mind WristletC	69	item-1-20_r002_c005.png	69.png
+iibba46	Fire Mind WristletD	69	item-1-20_r002_c005.png	69.png
+iibba47	Fire Mind WristletE	69	item-1-20_r002_c005.png	69.png
+iibba48	Fire Mind WristletF	69	item-1-20_r002_c005.png	69.png
+iibba49	Fire Mind WristletG	69	item-1-20_r002_c005.png	69.png
+iibba50	Aqua Ell WristletA	78	item-1-20_r002_c014.png	78.png
+iibba51	Aqua Ell WristletB	78	item-1-20_r002_c014.png	78.png
+iibba52	Aqua Ell WristletC	78	item-1-20_r002_c014.png	78.png
+iibba53	Aqua Ell WristletD	78	item-1-20_r002_c014.png	78.png
+iibba54	Aqua Ell WristletE	78	item-1-20_r002_c014.png	78.png
+iibba55	Aqua Ell WristletF	78	item-1-20_r002_c014.png	78.png
+iibba56	Aqua Ell WristletG	78	item-1-20_r002_c014.png	78.png
+iibba57	Elemental Parsal Wristlet	77	item-1-20_r002_c013.png	77.png
+iibba58	Elemental Parsal Wristlet	78	item-1-20_r002_c014.png	78.png
+iibba59	Elemental Parsal Wristlet	79	item-1-20_r002_c015.png	79.png
+iibba60	Elemental Parsal Wristlet	80	item-1-20_r002_c016.png	80.png
+iibba61	Elemental Parsal Wristlet	77	item-1-20_r002_c013.png	77.png
+iibba62	Elemental Parsal Wristlet	78	item-1-20_r002_c014.png	78.png
+iibba63	Elemental Parsal Wristlet	79	item-1-20_r002_c015.png	79.png
+iibba64	Elemental Parsal Wristlet	80	item-1-20_r002_c016.png	80.png
+iibba65	Elemental Spirit Wristlet	77	item-1-20_r002_c013.png	77.png
+iibba66	Elemental Spirit Wristlet	78	item-1-20_r002_c014.png	78.png
+iibba67	Elemental Spirit Wristlet	79	item-1-20_r002_c015.png	79.png
+iibba68	Elemental Spirit Wristlet	80	item-1-20_r002_c016.png	80.png
+iibba69	Elemental Spirit Wristlet	77	item-1-20_r002_c013.png	77.png
+iibba70	Elemental Spirit Wristlet	78	item-1-20_r002_c014.png	78.png
+iibba71	Elemental Spirit Wristlet	79	item-1-20_r002_c015.png	79.png
+iibba72	Elemental Spirit Wristlet	80	item-1-20_r002_c016.png	80.png
+iibba73	Elemental Mind Wristlet	77	item-1-20_r002_c013.png	77.png
+iibba74	Elemental Mind Wristlet	78	item-1-20_r002_c014.png	78.png
+iibba75	Elemental Mind Wristlet	79	item-1-20_r002_c015.png	79.png
+iibba76	Elemental Mind Wristlet	80	item-1-20_r002_c016.png	80.png
+iibba77	Elemental Mind Wristlet	77	item-1-20_r002_c013.png	77.png
+iibba78	Elemental Mind Wristlet	78	item-1-20_r002_c014.png	78.png
+iibba79	Elemental Mind Wristlet	79	item-1-20_r002_c015.png	79.png
+iibba80	Elemental Mind Wristlet	80	item-1-20_r002_c016.png	80.png
+iibba81	Elemental Ell Wristlet	77	item-1-20_r002_c013.png	77.png
+iibba82	Elemental Ell Wristlet	78	item-1-20_r002_c014.png	78.png
+iibba83	Elemental Ell Wristlet	79	item-1-20_r002_c015.png	79.png
+iibba84	Elemental Ell Wristlet	80	item-1-20_r002_c016.png	80.png
+iibba85	Elemental Ell Wristlet	77	item-1-20_r002_c013.png	77.png
+iibba86	Elemental Ell Wristlet	78	item-1-20_r002_c014.png	78.png
+iibba87	Elemental Ell Wristlet	79	item-1-20_r002_c015.png	79.png
+iibba88	Elemental Ell Wristlet	80	item-1-20_r002_c016.png	80.png
+iibba89	Elemental Tomb LisletA	77	item-1-20_r002_c013.png	77.png
+iibba90	Elemental Tomb LisletB	78	item-1-20_r002_c014.png	78.png
+iibba91	Elemental Tomb LisletC	79	item-1-20_r002_c015.png	79.png
+iibba92	Elemental Tomb LisletD	80	item-1-20_r002_c016.png	80.png
+iibba93	Elemental Tomb LisletE	77	item-1-20_r002_c013.png	77.png
+iibba94	Elemental Tomb LisletF	78	item-1-20_r002_c014.png	78.png
+iibba95	Elemental Tomb LisletG	79	item-1-20_r002_c015.png	79.png
+iibba96	Elemental Tomb LisletH	80	item-1-20_r002_c016.png	80.png
+iibba97	Bellato Wristlet97	143	item-1-20_r004_c015.png	143.png
+iibba98	Bellato Wristlet98	144	item-1-20_r004_c016.png	144.png
+iibba99	Bellato Wristlet99	145	item-1-20_r004_c017.png	145.png
+iibbc58	Elemental Parsal Wristlet	77	item-1-20_r002_c013.png	77.png
+iibbd01	Elemental Sprits ResletH11	80	item-1-20_r002_c016.png	80.png
+iibbd02	Elemental Sprits ResletH21	80	item-1-20_r002_c016.png	80.png
+iibbd03	Elemental Sprits ResletH31	80	item-1-20_r002_c016.png	80.png
+iibbd04	Elemental Sprits ResletH41	80	item-1-20_r002_c016.png	80.png
+iibbd05	Elemental Sprits ResletH51	80	item-1-20_r002_c016.png	80.png
+iibbd06	Elemental Sprits ResletH12	80	item-1-20_r002_c016.png	80.png
+iibbd07	Elemental Sprits ResletH22	80	item-1-20_r002_c016.png	80.png
+iibbd08	Elemental Sprits ResletH32	80	item-1-20_r002_c016.png	80.png
+iibbd09	Elemental Sprits ResletH42	80	item-1-20_r002_c016.png	80.png
+iibbd10	Elemental Sprits ResletH52	80	item-1-20_r002_c016.png	80.png
+iibbd11	Elemental Sprits ResletH13	80	item-1-20_r002_c016.png	80.png
+iibbd12	Elemental Sprits ResletH23	80	item-1-20_r002_c016.png	80.png
+iibbd13	Elemental Sprits ResletH33	80	item-1-20_r002_c016.png	80.png
+iibbd14	Elemental Sprits ResletH43	80	item-1-20_r002_c016.png	80.png
+iibbd15	Elemental Sprits ResletH53	80	item-1-20_r002_c016.png	80.png
+iibbd16	Elemental Sprits ResletH14	80	item-1-20_r002_c016.png	80.png
+iibbd17	Elemental Sprits ResletH24	80	item-1-20_r002_c016.png	80.png
+iibbd18	Elemental Sprits ResletH34	80	item-1-20_r002_c016.png	80.png
+iibbd19	Elemental Sprits ResletH44	80	item-1-20_r002_c016.png	80.png
+iibbd20	Elemental Sprits ResletH54	80	item-1-20_r002_c016.png	80.png
+iibbd21	Elemental Sprits ResletH15	80	item-1-20_r002_c016.png	80.png
+iibbd22	Elemental Sprits ResletH25	80	item-1-20_r002_c016.png	80.png
+iibbd23	Elemental Sprits ResletH35	80	item-1-20_r002_c016.png	80.png
+iibbd24	Elemental Sprits ResletH45	80	item-1-20_r002_c016.png	80.png
+iibbd25	Elemental Sprits ResletH55	80	item-1-20_r002_c016.png	80.png
+iibbd26	Elemental Mind ResletH11	80	item-1-20_r002_c016.png	80.png
+iibbd27	Elemental Mind ResletH21	80	item-1-20_r002_c016.png	80.png
+iibbd28	Elemental Mind ResletH31	80	item-1-20_r002_c016.png	80.png
+iibbd29	Elemental Mind ResletH41	80	item-1-20_r002_c016.png	80.png
+iibbd30	Elemental Mind ResletH51	80	item-1-20_r002_c016.png	80.png
+iibbd31	Elemental Mind ResletH12	80	item-1-20_r002_c016.png	80.png
+iibbd32	Elemental Mind ResletH22	80	item-1-20_r002_c016.png	80.png
+iibbd33	Elemental Mind ResletH32	80	item-1-20_r002_c016.png	80.png
+iibbd34	Elemental Mind ResletH42	80	item-1-20_r002_c016.png	80.png
+iibbd35	Elemental Mind ResletH52	80	item-1-20_r002_c016.png	80.png
+iibbd36	Elemental Mind ResletH13	80	item-1-20_r002_c016.png	80.png
+iibbd37	Elemental Mind ResletH23	80	item-1-20_r002_c016.png	80.png
+iibbd38	Elemental Mind ResletH33	80	item-1-20_r002_c016.png	80.png
+iibbd39	Elemental Mind ResletH43	80	item-1-20_r002_c016.png	80.png
+iibbd40	Elemental Mind ResletH53	80	item-1-20_r002_c016.png	80.png
+iibbd41	Elemental Mind ResletH14	80	item-1-20_r002_c016.png	80.png
+iibbd42	Elemental Mind ResletH24	80	item-1-20_r002_c016.png	80.png
+iibbd43	Elemental Mind ResletH34	80	item-1-20_r002_c016.png	80.png
+iibbd44	Elemental Mind ResletH44	80	item-1-20_r002_c016.png	80.png
+iibbd45	Elemental Mind ResletH54	80	item-1-20_r002_c016.png	80.png
+iibbd46	Elemental Mind ResletH15	80	item-1-20_r002_c016.png	80.png
+iibbd47	Elemental Mind ResletH25	80	item-1-20_r002_c016.png	80.png
+iibbd48	Elemental Mind ResletH35	80	item-1-20_r002_c016.png	80.png
+iibbd49	Elemental Mind ResletH45	80	item-1-20_r002_c016.png	80.png
+iibbd50	Elemental Mind ResletH55	80	item-1-20_r002_c016.png	80.png
+iibbd51	Elemental El ResletH1	80	item-1-20_r002_c016.png	80.png
+iibbd52	Elemental El ResletH2	80	item-1-20_r002_c016.png	80.png
+iibbd53	Elemental El ResletH3	80	item-1-20_r002_c016.png	80.png
+iibbd54	Elemental El ResletH4	80	item-1-20_r002_c016.png	80.png
+iibbd55	Elemental El ResletH5	80	item-1-20_r002_c016.png	80.png
+iibbd56	Elemental Tome ResletH11	80	item-1-20_r002_c016.png	80.png
+iibbd57	Elemental Tome ResletH21	80	item-1-20_r002_c016.png	80.png
+iibbd58	Elemental Tome ResletH31	80	item-1-20_r002_c016.png	80.png
+iibbd59	Elemental Tome ResletH41	80	item-1-20_r002_c016.png	80.png
+iibbd60	Elemental Tome ResletH51	80	item-1-20_r002_c016.png	80.png
+iibbd61	Elemental Tome ResletH12	80	item-1-20_r002_c016.png	80.png
+iibbd62	Elemental Tome ResletH22	80	item-1-20_r002_c016.png	80.png
+iibbd63	Elemental Tome ResletH32	80	item-1-20_r002_c016.png	80.png
+iibbd64	Elemental Tome ResletH42	80	item-1-20_r002_c016.png	80.png
+iibbd65	Elemental Tome ResletH52	80	item-1-20_r002_c016.png	80.png
+iibbd66	Elemental Tome ResletH13	80	item-1-20_r002_c016.png	80.png
+iibbd67	Elemental Tome ResletH23	80	item-1-20_r002_c016.png	80.png
+iibbd68	Elemental Tome ResletH33	80	item-1-20_r002_c016.png	80.png
+iibbd69	Elemental Tome ResletH43	80	item-1-20_r002_c016.png	80.png
+iibbd70	Elemental Tome ResletH53	80	item-1-20_r002_c016.png	80.png
+iibbd71	Elemental Tome ResletH14	80	item-1-20_r002_c016.png	80.png
+iibbd72	Elemental Tome ResletH24	80	item-1-20_r002_c016.png	80.png
+iibbd73	Elemental Tome ResletH34	80	item-1-20_r002_c016.png	80.png
+iibbd74	Elemental Tome ResletH44	80	item-1-20_r002_c016.png	80.png
+iibbd75	Elemental Tome ResletH54	80	item-1-20_r002_c016.png	80.png
+iibbd76	Elemental Tome ResletH15	80	item-1-20_r002_c016.png	80.png
+iibbd77	Elemental Tome ResletH25	80	item-1-20_r002_c016.png	80.png
+iibbd78	Elemental Tome ResletH35	80	item-1-20_r002_c016.png	80.png
+iibbd79	Elemental Tome ResletH45	80	item-1-20_r002_c016.png	80.png
+iibbd80	Elemental Tome ResletH55	80	item-1-20_r002_c016.png	80.png
+iibbd81	KeeperSlayer Guard Leacelet	80	item-1-20_r002_c016.png	80.png
+iibbd82	KeeperSlayer Guard Leacelet	80	item-1-20_r002_c016.png	80.png
+iibbd83	KeeperSlayer Guard Leacelet	80	item-1-20_r002_c016.png	80.png
+iibbe01	Ancient Stamina Ring A	131	item-1-20_r004_c003.png	131.png
+iibbe02	Ancient Stamina Ring B	131	item-1-20_r004_c003.png	131.png
+iibbe03	Ancient Stamina Ring C	131	item-1-20_r004_c003.png	131.png
+iibbe04	Ancient Stamina Ring D	131	item-1-20_r004_c003.png	131.png
+iibbx81	Harvest Festival MoonRabbit Leacelet	80	item-1-20_r002_c016.png	80.png
+iibbx82	Harvest Festival MoonRabbit Leacelet	80	item-1-20_r002_c016.png	80.png
+iibbx83	Harvest Festival MoonRabbit Leacelet	80	item-1-20_r002_c016.png	80.png
+iibda01	Palmas Ring<50M-type>	143	item-1-20_r004_c015.png	143.png
+iibda02	Palmas Ring<50R-type>	144	item-1-20_r004_c016.png	144.png
+iibda03	Palmas Ring<50F-type>	145	item-1-20_r004_c017.png	145.png
+iibda04	Palmas Ring<55M-type>	143	item-1-20_r004_c015.png	143.png
+iibda05	Palmas Ring<55R-type>	144	item-1-20_r004_c016.png	144.png
+iibda06	Palmas Ring<55F-type>	145	item-1-20_r004_c017.png	145.png
+iibev01	Winner's BraceletA	162	item-1-20_r005_c002.png	162.png
+iibev02	Winner's BraceletA	162	item-1-20_r005_c002.png	162.png
+iibhb01	BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iibhb02	BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iibhb03	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iibhb04	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iibhb05	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iibhb06	Hora BaalHamon's Ring [No Trade]	181	item-1-20_r005_c021.png	181.png
+iibhg01	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iibhg02	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iibhg03	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iibhg04	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iibhg05	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iibhg06	Infinite Memory's Ring [No Trade]	179	item-1-20_r005_c019.png	179.png
+iibhh01	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iibhh02	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iibhh03	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iibhh04	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iibhh05	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iibhh06	DarkFog Master's Ring [No Trade]	178	item-1-20_r005_c018.png	178.png
+iibhq01	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iibhq02	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iibhq03	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iibhq04	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iibhq05	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iibhq06	DarkHall Queen's Ring [No Trade]	180	item-1-20_r005_c020.png	180.png
+iibka01	Solid Khan's Bracelet	192	item-1-20_r006_c000.png	192.png
+iibka02	Fierce Khan's Bracelet	192	item-1-20_r006_c000.png	192.png
+iibna01	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iibna02	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iibna03	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iibna04	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iibna05	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iibna06	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iibna07	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iibna08	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iibna09	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iibna10	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iibna11	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iibna12	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iibna13	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iibna14	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iibna15	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iibna16	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iibna17	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iibna18	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iibnw01	Starter Elemental Wristlet	77	item-1-20_r002_c013.png	77.png
+iibnw02	Elemental Spirit Wristlet [No Trade]	79	item-1-20_r002_c015.png	79.png
+iibnw03	Elemental Mind Wristlet [No Trade]	79	item-1-20_r002_c015.png	79.png
+iibnw04	Elemental Tomb LisletG [No Trade]	79	item-1-20_r002_c015.png	79.png
+iibnw05	Elemental Spirit Wristlet [No Trade]	80	item-1-20_r002_c016.png	80.png
+iibnw06	Elemental Mind Wristlet [No Trade]	80	item-1-20_r002_c016.png	80.png
+iibnw07	Elemental Tomb LisletH [No Trade]	80	item-1-20_r002_c016.png	80.png
+iibnw08	Elemental Sprits ResletH55 [No Trade]	80	item-1-20_r002_c016.png	80.png
+iibnw09	Elemental Mind ResletH55 [No Trade]	80	item-1-20_r002_c016.png	80.png
+iibnw10	Elemental Tome ResletH55 [No Trade]	80	item-1-20_r002_c016.png	80.png
+iibol01	2008 Beijing Olympic Commemoration Medal	214	item-1-20_r006_c022.png	214.png
+iibol02	2008 Beijing Olympic Commemoration Medal	214	item-1-20_r006_c022.png	214.png
+iibpa01	Worn Defense Ring	127	item-1-20_r003_c031.png	127.png
+iibpa02	Worn Defense Ring +1	127	item-1-20_r003_c031.png	127.png
+iibpa03	Worn Defense Ring +2	127	item-1-20_r003_c031.png	127.png
+iibpa04	Worn Defense Ring +3	127	item-1-20_r003_c031.png	127.png
+iibpa05	Worn Defense Ring +4	127	item-1-20_r003_c031.png	127.png
+iibpa06	Worn Defense Ring +5	127	item-1-20_r003_c031.png	127.png
+iibpa07	Worn Defense Ring +6	127	item-1-20_r003_c031.png	127.png
+iibpa08	Worn Defense Ring +7	127	item-1-20_r003_c031.png	127.png
+iibpa09	Worn Evasion Ring	128	item-1-20_r004_c000.png	128.png
+iibpa10	Worn Evasion Ring +1	128	item-1-20_r004_c000.png	128.png
+iibpa11	Worn Evasion Ring +2	128	item-1-20_r004_c000.png	128.png
+iibpa12	Worn Evasion Ring +3	128	item-1-20_r004_c000.png	128.png
+iibpa13	Worn Evasion Ring +4	128	item-1-20_r004_c000.png	128.png
+iibpa14	Worn Evasion Ring +5	128	item-1-20_r004_c000.png	128.png
+iibpa15	Worn Evasion Ring +6	128	item-1-20_r004_c000.png	128.png
+iibpa16	Worn Evasion Ring +7	128	item-1-20_r004_c000.png	128.png
+iibpa17	Worn Resistance Ring	129	item-1-20_r004_c001.png	129.png
+iibpa18	Worn Resistance Ring +1	129	item-1-20_r004_c001.png	129.png
+iibpa19	Worn Resistance Ring +2	129	item-1-20_r004_c001.png	129.png
+iibpa20	Worn Resistance Ring +3	129	item-1-20_r004_c001.png	129.png
+iibpa21	Worn Resistance Ring +4	129	item-1-20_r004_c001.png	129.png
+iibpa22	Worn Resistance Ring +5	129	item-1-20_r004_c001.png	129.png
+iibpa23	Worn Resistance Ring +6	129	item-1-20_r004_c001.png	129.png
+iibpa24	Worn Resistance Ring +7	129	item-1-20_r004_c001.png	129.png
+iibpa25	Worn Vitality Ring	130	item-1-20_r004_c002.png	130.png
+iibpa26	Worn Vitality Ring +1	130	item-1-20_r004_c002.png	130.png
+iibpa27	Worn Vitality Ring +2	130	item-1-20_r004_c002.png	130.png
+iibpa28	Worn Vitality Ring +3	130	item-1-20_r004_c002.png	130.png
+iibpa29	Worn Vitality Ring +4	130	item-1-20_r004_c002.png	130.png
+iibpa30	Worn Vitality Ring +5	130	item-1-20_r004_c002.png	130.png
+iibpa31	Worn Vitality Ring +6	130	item-1-20_r004_c002.png	130.png
+iibpa32	Worn Vitality Ring +7	130	item-1-20_r004_c002.png	130.png
+iibpb01	Polished Defense Ring	127	item-1-20_r003_c031.png	127.png
+iibpb02	Polished Defense Ring +1	127	item-1-20_r003_c031.png	127.png
+iibpb03	Polished Defense Ring +2	127	item-1-20_r003_c031.png	127.png
+iibpb04	Polished Defense Ring +3	127	item-1-20_r003_c031.png	127.png
+iibpb05	Polished Defense Ring +4	127	item-1-20_r003_c031.png	127.png
+iibpb06	Polished Defense Ring +5	127	item-1-20_r003_c031.png	127.png
+iibpb07	Polished Defense Ring +6	127	item-1-20_r003_c031.png	127.png
+iibpb08	Polished Defense Ring +7	127	item-1-20_r003_c031.png	127.png
+iibpb09	Polished Evasion Ring	128	item-1-20_r004_c000.png	128.png
+iibpb10	Polished Evasion Ring +1	128	item-1-20_r004_c000.png	128.png
+iibpb11	Polished Evasion Ring +2	128	item-1-20_r004_c000.png	128.png
+iibpb12	Polished Evasion Ring +3	128	item-1-20_r004_c000.png	128.png
+iibpb13	Polished Evasion Ring +4	128	item-1-20_r004_c000.png	128.png
+iibpb14	Polished Evasion Ring +5	128	item-1-20_r004_c000.png	128.png
+iibpb15	Polished Evasion Ring +6	128	item-1-20_r004_c000.png	128.png
+iibpb16	Polished Evasion Ring +7	128	item-1-20_r004_c000.png	128.png
+iibpb17	Polished Resistance Ring	129	item-1-20_r004_c001.png	129.png
+iibpb18	Polished Resistance Ring +1	129	item-1-20_r004_c001.png	129.png
+iibpb19	Polished Resistance Ring +2	129	item-1-20_r004_c001.png	129.png
+iibpb20	Polished Resistance Ring +3	129	item-1-20_r004_c001.png	129.png
+iibpb21	Polished Resistance Ring +4	129	item-1-20_r004_c001.png	129.png
+iibpb22	Polished Resistance Ring +5	129	item-1-20_r004_c001.png	129.png
+iibpb23	Polished Resistance Ring +6	129	item-1-20_r004_c001.png	129.png
+iibpb24	Polished Resistance Ring +7	129	item-1-20_r004_c001.png	129.png
+iibpb25	Polished Vitality Ring	130	item-1-20_r004_c002.png	130.png
+iibpb26	Polished Vitality Ring +1	130	item-1-20_r004_c002.png	130.png
+iibpb27	Polished Vitality Ring +2	130	item-1-20_r004_c002.png	130.png
+iibpb28	Polished Vitality Ring +3	130	item-1-20_r004_c002.png	130.png
+iibpb29	Polished Vitality Ring +4	130	item-1-20_r004_c002.png	130.png
+iibpb30	Polished Vitality Ring +5	130	item-1-20_r004_c002.png	130.png
+iibpb31	Polished Vitality Ring +6	130	item-1-20_r004_c002.png	130.png
+iibpb32	Polished Vitality Ring +7	130	item-1-20_r004_c002.png	130.png
+iibrz01	RFOnline Commercialize Ring	161	item-1-20_r005_c001.png	161.png
+iicca01	Fire Stuff ArmletA	81	item-1-20_r002_c017.png	81.png
+iicca02	Fire Stuff ArmletB	81	item-1-20_r002_c017.png	81.png
+iicca03	Fire Stuff ArmletC	81	item-1-20_r002_c017.png	81.png
+iicca04	Fire Stuff ArmletD	81	item-1-20_r002_c017.png	81.png
+iicca05	Fire Stuff ArmletE	81	item-1-20_r002_c017.png	81.png
+iicca06	Fire Stuff ArmletF	81	item-1-20_r002_c017.png	81.png
+iicca07	Fire Stuff ArmletG	81	item-1-20_r002_c017.png	81.png
+iicca08	Aqua Stuff ArmletA	82	item-1-20_r002_c018.png	82.png
+iicca09	Aqua Stuff ArmletB	82	item-1-20_r002_c018.png	82.png
+iicca10	Aqua Stuff ArmletC	82	item-1-20_r002_c018.png	82.png
+iicca11	Aqua Stuff ArmletD	82	item-1-20_r002_c018.png	82.png
+iicca12	Aqua Stuff ArmletE	82	item-1-20_r002_c018.png	82.png
+iicca13	Aqua Stuff ArmletF	82	item-1-20_r002_c018.png	82.png
+iicca14	Aqua Stuff ArmletG	82	item-1-20_r002_c018.png	82.png
+iicca15	Tera Stuff ArmletA	83	item-1-20_r002_c019.png	83.png
+iicca16	Tera Stuff ArmletB	83	item-1-20_r002_c019.png	83.png
+iicca17	Tera Stuff ArmletC	83	item-1-20_r002_c019.png	83.png
+iicca18	Tera Stuff ArmletD	83	item-1-20_r002_c019.png	83.png
+iicca19	Tera Stuff ArmletE	83	item-1-20_r002_c019.png	83.png
+iicca20	Tera Stuff ArmletF	83	item-1-20_r002_c019.png	83.png
+iicca21	Tera Stuff ArmletG	83	item-1-20_r002_c019.png	83.png
+iicca22	Wind Stuff ArmletA	84	item-1-20_r002_c020.png	84.png
+iicca23	Wind Stuff ArmletB	84	item-1-20_r002_c020.png	84.png
+iicca24	Wind Stuff ArmletC	84	item-1-20_r002_c020.png	84.png
+iicca25	Wind Stuff ArmletD	84	item-1-20_r002_c020.png	84.png
+iicca26	Wind Stuff ArmletE	84	item-1-20_r002_c020.png	84.png
+iicca27	Wind Stuff ArmletF	84	item-1-20_r002_c020.png	84.png
+iicca28	Wind Stuff ArmletG	84	item-1-20_r002_c020.png	84.png
+iicca29	Aqua Mild ArmletA	86	item-1-20_r002_c022.png	86.png
+iicca30	Aqua Mild ArmletB	86	item-1-20_r002_c022.png	86.png
+iicca31	Aqua Mild ArmletC	86	item-1-20_r002_c022.png	86.png
+iicca32	Aqua Mild ArmletD	86	item-1-20_r002_c022.png	86.png
+iicca33	Aqua Mild ArmletE	86	item-1-20_r002_c022.png	86.png
+iicca34	Aqua Mild ArmletF	86	item-1-20_r002_c022.png	86.png
+iicca35	Aqua Mild ArmletG	86	item-1-20_r002_c022.png	86.png
+iicca36	Tera Cus ArmletA	91	item-1-20_r002_c027.png	91.png
+iicca37	Tera Cus ArmletB	91	item-1-20_r002_c027.png	91.png
+iicca38	Tera Cus ArmletC	91	item-1-20_r002_c027.png	91.png
+iicca39	Tera Cus ArmletD	91	item-1-20_r002_c027.png	91.png
+iicca40	Tera Cus ArmletE	91	item-1-20_r002_c027.png	91.png
+iicca41	Tera Cus ArmletF	91	item-1-20_r002_c027.png	91.png
+iicca42	Tera Cus ArmletG	91	item-1-20_r002_c027.png	91.png
+iicca43	Aqua Cus ArmletA	90	item-1-20_r002_c026.png	90.png
+iicca44	Aqua Cus ArmletB	90	item-1-20_r002_c026.png	90.png
+iicca45	Aqua Cus ArmletC	90	item-1-20_r002_c026.png	90.png
+iicca46	Aqua Cus ArmletD	90	item-1-20_r002_c026.png	90.png
+iicca47	Aqua Cus ArmletE	90	item-1-20_r002_c026.png	90.png
+iicca48	Aqua Cus ArmletF	90	item-1-20_r002_c026.png	90.png
+iicca49	Aqua Cus ArmletG	90	item-1-20_r002_c026.png	90.png
+iicca50	Wind Cus ArmletA	92	item-1-20_r002_c028.png	92.png
+iicca51	Wind Cus ArmletB	92	item-1-20_r002_c028.png	92.png
+iicca52	Wind Cus ArmletC	92	item-1-20_r002_c028.png	92.png
+iicca53	Wind Cus ArmletD	92	item-1-20_r002_c028.png	92.png
+iicca54	Wind Cus ArmletE	92	item-1-20_r002_c028.png	92.png
+iicca55	Wind Cus ArmletF	92	item-1-20_r002_c028.png	92.png
+iicca56	Wind Cus ArmletG	92	item-1-20_r002_c028.png	92.png
+iicca57	Fire Cus ArmletA	89	item-1-20_r002_c025.png	89.png
+iicca58	Fire Cus ArmletB	89	item-1-20_r002_c025.png	89.png
+iicca59	Fire Cus ArmletC	89	item-1-20_r002_c025.png	89.png
+iicca60	Fire Cus ArmletD	89	item-1-20_r002_c025.png	89.png
+iicca61	Fire Cus ArmletE	89	item-1-20_r002_c025.png	89.png
+iicca62	Fire Cus ArmletF	89	item-1-20_r002_c025.png	89.png
+iicca63	Fire Cus ArmletG	89	item-1-20_r002_c025.png	89.png
+iicca64	Fire Glow ArmletA	93	item-1-20_r002_c029.png	93.png
+iicca65	Fire Glow ArmletB	93	item-1-20_r002_c029.png	93.png
+iicca66	Fire Glow ArmletC	93	item-1-20_r002_c029.png	93.png
+iicca67	Fire Glow ArmletD	93	item-1-20_r002_c029.png	93.png
+iicca68	Fire Glow ArmletE	93	item-1-20_r002_c029.png	93.png
+iicca69	Fire Glow ArmletF	93	item-1-20_r002_c029.png	93.png
+iicca70	Fire Glow ArmletG	93	item-1-20_r002_c029.png	93.png
+iicca71	Aqua Glow ArmletA	98	item-1-20_r003_c002.png	98.png
+iicca72	Aqua Glow ArmletB	98	item-1-20_r003_c002.png	98.png
+iicca73	Aqua Glow ArmletC	98	item-1-20_r003_c002.png	98.png
+iicca74	Aqua Glow ArmletD	98	item-1-20_r003_c002.png	98.png
+iicca75	Aqua Glow ArmletE	98	item-1-20_r003_c002.png	98.png
+iicca76	Aqua Glow ArmletF	98	item-1-20_r003_c002.png	98.png
+iicca77	Aqua Glow ArmletG	98	item-1-20_r003_c002.png	98.png
+iicca78	Elemental Stuff Armlet	97	item-1-20_r003_c001.png	97.png
+iicca79	Elemental Stuff Armlet	100	item-1-20_r003_c004.png	100.png
+iicca80	Elemental Stuff Armlet	99	item-1-20_r003_c003.png	99.png
+iicca81	Elemental Stuff Armlet	98	item-1-20_r003_c002.png	98.png
+iicca82	Elemental Stuff Armlet	97	item-1-20_r003_c001.png	97.png
+iicca83	Elemental Stuff Armlet	100	item-1-20_r003_c004.png	100.png
+iicca84	Elemental Stuff Armlet	99	item-1-20_r003_c003.png	99.png
+iicca85	Elemental Stuff Armlet	98	item-1-20_r003_c002.png	98.png
+iicca86	Elemental Mild Armlet	97	item-1-20_r003_c001.png	97.png
+iicca87	Elemental Mild Armlet	100	item-1-20_r003_c004.png	100.png
+iicca88	Elemental Mild Armlet	99	item-1-20_r003_c003.png	99.png
+iicca89	Elemental Mild Armlet	98	item-1-20_r003_c002.png	98.png
+iicca90	Elemental Mild Armlet	97	item-1-20_r003_c001.png	97.png
+iicca91	Elemental Mild Armlet	100	item-1-20_r003_c004.png	100.png
+iicca92	Elemental Mild Armlet	99	item-1-20_r003_c003.png	99.png
+iicca93	Elemental Mild Armlet	98	item-1-20_r003_c002.png	98.png
+iicca94	Elemental Cus Armlet	97	item-1-20_r003_c001.png	97.png
+iicca95	Elemental Cus Armlet	100	item-1-20_r003_c004.png	100.png
+iicca96	Elemental Cus Armlet	99	item-1-20_r003_c003.png	99.png
+iicca97	Elemental Cus Armlet	98	item-1-20_r003_c002.png	98.png
+iicca98	Elemental Cus Armlet	97	item-1-20_r003_c001.png	97.png
+iicca99	Elemental Cus Armlet	100	item-1-20_r003_c004.png	100.png
+iiccb01	Elemental Cus Armlet	99	item-1-20_r003_c003.png	99.png
+iiccb02	Elemental Cus Armlet	98	item-1-20_r003_c002.png	98.png
+iiccb03	Elemental Glow Armlet	97	item-1-20_r003_c001.png	97.png
+iiccb04	Elemental Glow Armlet	100	item-1-20_r003_c004.png	100.png
+iiccb05	Elemental Glow Armlet	99	item-1-20_r003_c003.png	99.png
+iiccb06	Elemental Glow Armlet	98	item-1-20_r003_c002.png	98.png
+iiccb07	Elemental Glow Armlet	97	item-1-20_r003_c001.png	97.png
+iiccb08	Elemental Glow Armlet	100	item-1-20_r003_c004.png	100.png
+iiccb09	Elemental Glow Armlet	99	item-1-20_r003_c003.png	99.png
+iiccb10	Elemental Glow Armlet	98	item-1-20_r003_c002.png	98.png
+iiccb11	Elemental Dan ArmletA	99	item-1-20_r003_c003.png	99.png
+iiccb12	Elemental Dan ArmletB	98	item-1-20_r003_c002.png	98.png
+iiccb13	Elemental Dan ArmletC	98	item-1-20_r003_c002.png	98.png
+iiccb14	Elemental Dan ArmletD	98	item-1-20_r003_c002.png	98.png
+iiccb15	Elemental Dan ArmletE	97	item-1-20_r003_c001.png	97.png
+iiccb16	Elemental Dan ArmletF	97	item-1-20_r003_c001.png	97.png
+iiccb17	Elemental Dan ArmletG	97	item-1-20_r003_c001.png	97.png
+iiccd01	Elemental Mild ArmletH1	98	item-1-20_r003_c002.png	98.png
+iiccd02	Elemental Mild ArmletH2	98	item-1-20_r003_c002.png	98.png
+iiccd03	Elemental Mild ArmletH3	97	item-1-20_r003_c001.png	97.png
+iiccd04	Elemental Mild ArmletH4	98	item-1-20_r003_c002.png	98.png
+iiccd05	Elemental Mild ArmletH5	98	item-1-20_r003_c002.png	98.png
+iiccd06	Elemental Cuss ArmletH1	97	item-1-20_r003_c001.png	97.png
+iiccd07	Elemental Cuss ArmletH2	98	item-1-20_r003_c002.png	98.png
+iiccd08	Elemental Cuss ArmletH3	98	item-1-20_r003_c002.png	98.png
+iiccd09	Elemental Cuss ArmletH4	97	item-1-20_r003_c001.png	97.png
+iiccd10	Elemental Cuss ArmletH5	98	item-1-20_r003_c002.png	98.png
+iiccd11	Elemental Den ArmletG1	98	item-1-20_r003_c002.png	98.png
+iiccd12	Elemental Den ArmletG2	97	item-1-20_r003_c001.png	97.png
+iiccd13	Elemental Den ArmletG3	98	item-1-20_r003_c002.png	98.png
+iiccd14	Elemental Den ArmletG4	98	item-1-20_r003_c002.png	98.png
+iiccd15	Elemental Den ArmletG5	97	item-1-20_r003_c001.png	97.png
+iiccd16	KeeperSlayer Charge Armlet	98	item-1-20_r003_c002.png	98.png
+iiccd17	KeeperSlayer Charge Armlet	98	item-1-20_r003_c002.png	98.png
+iiccd18	KeeperSlayer Charge Armlet	98	item-1-20_r003_c002.png	98.png
+iiccd19	KeeperSlayer Den Armlet	97	item-1-20_r003_c001.png	97.png
+iiccd20	KeeperSlayer Den Armlet	97	item-1-20_r003_c001.png	97.png
+iiccd21	KeeperSlayer Den Armlet	97	item-1-20_r003_c001.png	97.png
+iicce01	Ancient Stamina Bracelet A	131	item-1-20_r004_c003.png	131.png
+iicce02	Ancient Stamina Bracelet B	131	item-1-20_r004_c003.png	131.png
+iicce03	Ancient Stamina Bracelet C	131	item-1-20_r004_c003.png	131.png
+iicce04	Ancient Stamina Bracelet D	131	item-1-20_r004_c003.png	131.png
+iiccx16	Harvest Festival MoonRabbit ArmletA	98	item-1-20_r003_c002.png	98.png
+iiccx17	Harvest Festival MoonRabbit ArmletA	98	item-1-20_r003_c002.png	98.png
+iiccx18	Harvest Festival MoonRabbit ArmletA	98	item-1-20_r003_c002.png	98.png
+iiccx19	Harvest Festival MoonRabbit ArmletB	97	item-1-20_r003_c001.png	97.png
+iiccx20	Harvest Festival MoonRabbit ArmletB	97	item-1-20_r003_c001.png	97.png
+iiccx21	Harvest Festival MoonRabbit ArmletB	97	item-1-20_r003_c001.png	97.png
+iichb01	BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iichb02	BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iichb03	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iichb04	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iichb05	Hora BaalHamon's Ring	181	item-1-20_r005_c021.png	181.png
+iichb06	Hora BaalHamon's Ring [No Trade]	181	item-1-20_r005_c021.png	181.png
+iichg01	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iichg02	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iichg03	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iichg04	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iichg05	Infinite Memory's Ring	179	item-1-20_r005_c019.png	179.png
+iichg06	Infinite Memory's Ring [No Trade]	179	item-1-20_r005_c019.png	179.png
+iichh01	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iichh02	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iichh03	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iichh04	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iichh05	DarkFog Master's Ring	178	item-1-20_r005_c018.png	178.png
+iichh06	DarkFog Master's Ring [No Trade]	178	item-1-20_r005_c018.png	178.png
+iichq01	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iichq02	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iichq03	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iichq04	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iichq05	DarkHall Queen's Ring	180	item-1-20_r005_c020.png	180.png
+iichq06	DarkHall Queen's Ring [No Trade]	180	item-1-20_r005_c020.png	180.png
+iichr01	Christmas Elementatl Ring1	127	item-1-20_r003_c031.png	127.png
+iichr02	Christmas Elemental Ring2	128	item-1-20_r004_c000.png	128.png
+iichr03	Christmas Elemental Ring3	129	item-1-20_r004_c001.png	129.png
+iichr04	Christmas Elemental Ring4	130	item-1-20_r004_c002.png	130.png
+iichr05	Christmas Elemental Ring5	131	item-1-20_r004_c003.png	131.png
+iichr06	Christmas Elemental Ring6	132	item-1-20_r004_c004.png	132.png
+iicka01	Solid Khan's Bracelet	192	item-1-20_r006_c000.png	192.png
+iicka02	Pliable Khan's Bracelet	192	item-1-20_r006_c000.png	192.png
+iicka03	Fierce Khan's Bracelet	192	item-1-20_r006_c000.png	192.png
+iicna01	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iicna02	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iicna03	Starved Beast's Ring	182	item-1-20_r005_c022.png	182.png
+iicna04	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iicna05	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iicna06	Violent Wild's Earring	183	item-1-20_r005_c023.png	183.png
+iicna07	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iicna08	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iicna09	Fluctuating Beast Vital's Earring	184	item-1-20_r005_c024.png	184.png
+iicna10	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iicna11	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iicna12	Outcasted Marauder's Earring	185	item-1-20_r005_c025.png	185.png
+iicna13	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iicna14	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iicna15	Liberated Outcast's Ring	186	item-1-20_r005_c026.png	186.png
+iicna16	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iicna17	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iicna18	Dead Outcast's Ring	187	item-1-20_r005_c027.png	187.png
+iicnw01	Starter Elemental Armlet	97	item-1-20_r003_c001.png	97.png
+iicnw02	Elemental Mild Armlet [No Trade]	99	item-1-20_r003_c003.png	99.png
+iicnw03	Elemental Cus Armlet [No Trade]	99	item-1-20_r003_c003.png	99.png
+iicnw04	Elemental Dan ArmletD [No Trade]	98	item-1-20_r003_c002.png	98.png
+iicnw05	Elemental Mild Armlet [No Trade]	98	item-1-20_r003_c002.png	98.png
+iicnw06	Elemental Cus Armlet [No Trade]	98	item-1-20_r003_c002.png	98.png
+iicnw07	Elemental Dan ArmletG [No Trade]	97	item-1-20_r003_c001.png	97.png
+iicnw08	Elemental Mild ArmletH5 [No Trade]	98	item-1-20_r003_c002.png	98.png
+iicnw09	Elemental Cuss ArmletH5 [No Trade]	98	item-1-20_r003_c002.png	98.png
+iicnw10	Elemental Den ArmletG5 [No Trade]	97	item-1-20_r003_c001.png	97.png
+iicpc01	Cafe Only Ring	208	item-1-20_r006_c016.png	208.png
+iicpc02	Cafe Only Ring	209	item-1-20_r006_c017.png	209.png
+iicpc03	Cafe Only Ring	210	item-1-20_r006_c018.png	210.png
+iicsa01	Beginners Ring	157	item-1-20_r004_c029.png	157.png
+iicsa02	RingA of Middle Class	215	item-1-20_r006_c023.png	215.png
+iicsa03	RingB of Middle Class	215	item-1-20_r006_c023.png	215.png
+iicsa04	Beginners Ring	157	item-1-20_r004_c029.png	157.png
+iicsa05	Intermediate Ring_90Days	152	item-1-20_r004_c024.png	152.png
+iicsa06	Intermediate Ring_90Days	152	item-1-20_r004_c024.png	152.png
+iicsa07	Intermediate Ring_90Days	152	item-1-20_r004_c024.png	152.png
+iicsa08	Intermediate Ring_90Days	194	item-1-20_r006_c002.png	194.png
+iicsa09	Beginner Ring	124	item-1-20_r003_c028.png	124.png
+iicsa10	Translation	144	item-1-20_r004_c016.png	144.png
+iicsa11	Seven Rings	194	item-1-20_r006_c002.png	194.png
+iicsa12	Seven Rings	198	item-1-20_r006_c006.png	198.png
+iicsa13	Rainbow Ring	199	item-1-20_r006_c007.png	199.png
+iicsa14	Mercury Ring	221	item-1-20_r006_c029.png	221.png
+iicsa15	Earth Ring	222	item-1-20_r006_c030.png	222.png
+iicsa16	Mars Ring	223	item-1-20_r006_c031.png	223.png
+iicsa17	Saturn Ring	224	item-1-20_r007_c000.png	224.png
+iicsa18	Venus Ring	225	item-1-20_r007_c001.png	225.png
+iicsa19	Jupiter Ring	226	item-1-20_r007_c002.png	226.png
+iicsa20	Uranus Ring	227	item-1-20_r007_c003.png	227.png
+iicsa21	Neptune Ring	228	item-1-20_r007_c004.png	228.png
+iicsa22	Sun Ring	229	item-1-20_r007_c005.png	229.png
+iicsa23	Novus Ring	230	item-1-20_r007_c006.png	230.png
+iicsa24	Ace Ring	231	item-1-20_r007_c007.png	231.png
+iicsa25	8 Ring	232	item-1-20_r007_c008.png	232.png
+iicsa26	Intermediate  Ring A 7Days [Cash]	215	item-1-20_r006_c023.png	215.png
+iicsa27	Beginner Ring 7Days [Cash]	157	item-1-20_r004_c029.png	157.png
+iicsa28	Intermediate  Ring B 7Days [Cash]	215	item-1-20_r006_c023.png	215.png
+iicsa29	Intermediate Ring C	215	item-1-20_r006_c023.png	215.png
+iicsa30	Intermediate Ring D	215	item-1-20_r006_c023.png	215.png
+iicsa31	Beginner Ring 7Days [Cash]	157	item-1-20_r004_c029.png	157.png
+iicsa32	ONE Ring	140	item-1-20_r004_c012.png	140.png
+iicsa33	ZERO Ring	141	item-1-20_r004_c013.png	141.png
+iicsa34	ONE Ring[12Hours]	140	item-1-20_r004_c012.png	140.png
+iicsa35	ZERO Ring[12Hours]	141	item-1-20_r004_c013.png	141.png
+iidaa01	Ancient Normal Bracer A	127	item-1-20_r003_c031.png	127.png
+iidaa02	Ancient Pliant Bracer A	128	item-1-20_r004_c000.png	128.png
+iidaa03	Ancient Hue Bracer A	129	item-1-20_r004_c001.png	129.png
+iidaa04	Ancient Power Bracer A	130	item-1-20_r004_c002.png	130.png
+iidaa05	Ancient Mighty Bracer A	131	item-1-20_r004_c003.png	131.png
+iidaa06	Ancient Normal Bracer B	127	item-1-20_r003_c031.png	127.png
+iidaa07	Ancient Pliant Bracer B	128	item-1-20_r004_c000.png	128.png
+iidaa08	Ancient Hue Bracer B	129	item-1-20_r004_c001.png	129.png
+iidaa09	Ancient Power Bracer B	130	item-1-20_r004_c002.png	130.png
+iidaa10	Ancient Mighty Bracer B	131	item-1-20_r004_c003.png	131.png
+iidaa11	Ancient Normal Bracer C	127	item-1-20_r003_c031.png	127.png
+iidaa12	Ancient Pliant Bracer C	128	item-1-20_r004_c000.png	128.png
+iidaa13	Ancient Hue Bracer C	129	item-1-20_r004_c001.png	129.png
+iidaa14	Ancient Power Bracer C	130	item-1-20_r004_c002.png	130.png
+iidaa15	Ancient Mighty Bracer C	131	item-1-20_r004_c003.png	131.png
+iidaa16	Ancient Normal Bracer D	127	item-1-20_r003_c031.png	127.png
+iidaa17	Ancient Pliant Bracer D	128	item-1-20_r004_c000.png	128.png
+iidaa18	Ancient Hue Bracer D	129	item-1-20_r004_c001.png	129.png
+iidaa19	Ancient Power Bracer D	130	item-1-20_r004_c002.png	130.png
+iidaa20	Ancient Mighty Bracer D	131	item-1-20_r004_c003.png	131.png
+iidaa21	Ancient Normal Bracer E	127	item-1-20_r003_c031.png	127.png
+iidaa22	Ancient Pliant Bracer E	128	item-1-20_r004_c000.png	128.png
+iidaa23	Ancient Hue Bracer E	129	item-1-20_r004_c001.png	129.png
+iidaa24	Ancient Power Bracer E	130	item-1-20_r004_c002.png	130.png
+iidaa25	Ancient Mighty Bracer E	131	item-1-20_r004_c003.png	131.png
+iidaa26	Ancient Normal Bracer F	127	item-1-20_r003_c031.png	127.png
+iidaa27	Ancient Pliant Bracer F	128	item-1-20_r004_c000.png	128.png
+iidaa28	Ancient Hue Bracer F	129	item-1-20_r004_c001.png	129.png
+iidaa29	Ancient Power Bracer F	130	item-1-20_r004_c002.png	130.png
+iidaa30	Ancient Mighty Bracer F	131	item-1-20_r004_c003.png	131.png
+iidaa31	Ancient Normal Bracer G	127	item-1-20_r003_c031.png	127.png
+iidaa32	Ancient Pliant Bracer G	128	item-1-20_r004_c000.png	128.png
+iidaa33	Ancient Hue Bracer G	129	item-1-20_r004_c001.png	129.png
+iidaa34	Ancient Power Bracer G	130	item-1-20_r004_c002.png	130.png
+iidaa35	Ancient Mighty Bracer G	131	item-1-20_r004_c003.png	131.png
+iidaa36	Ancient Normal Bracer H	127	item-1-20_r003_c031.png	127.png
+iidaa37	Ancient Pliant Bracer H	128	item-1-20_r004_c000.png	128.png
+iidaa38	Ancient Hue Bracer H	129	item-1-20_r004_c001.png	129.png
+iidaa39	Ancient Power Bracer H	130	item-1-20_r004_c002.png	130.png
+iidaa40	Ancient Mighty Bracer H	131	item-1-20_r004_c003.png	131.png
+iidaa41	Ancient Normal Bracer I	127	item-1-20_r003_c031.png	127.png
+iidaa42	Ancient Pliant Bracer I	128	item-1-20_r004_c000.png	128.png
+iidaa43	Ancient Hue Bracer I	129	item-1-20_r004_c001.png	129.png
+iidaa44	Ancient Power Bracer I	130	item-1-20_r004_c002.png	130.png
+iidaa45	Ancient Mighty Bracer I	131	item-1-20_r004_c003.png	131.png
+iidaa46	Ancient Normal Bracer J	127	item-1-20_r003_c031.png	127.png
+iidaa47	Ancient Pliant Bracer J	128	item-1-20_r004_c000.png	128.png
+iidaa48	Ancient Hue Bracer J	129	item-1-20_r004_c001.png	129.png
+iidaa49	Ancient Power Bracer J	130	item-1-20_r004_c002.png	130.png
+iidaa50	Ancient Mighty Bracer J	131	item-1-20_r004_c003.png	131.png
+iidaa51	Ancient Normal Bracer K	127	item-1-20_r003_c031.png	127.png
+iidaa52	Ancient Pliant Bracer K	128	item-1-20_r004_c000.png	128.png
+iidaa53	Ancient Hue Bracer K	129	item-1-20_r004_c001.png	129.png
+iidaa54	Ancient Power Bracer K	130	item-1-20_r004_c002.png	130.png
+iidaa55	Ancient Mighty Bracer K	131	item-1-20_r004_c003.png	131.png
+iidaa56	Ancient Normal Bracer L	127	item-1-20_r003_c031.png	127.png
+iidaa57	Ancient Pliant Bracer L	128	item-1-20_r004_c000.png	128.png
+iidaa58	Ancient Hue Bracer L	129	item-1-20_r004_c001.png	129.png
+iidaa59	Ancient Power Bracer L	130	item-1-20_r004_c002.png	130.png
+iidaa60	Ancient Mighty Bracer L	131	item-1-20_r004_c003.png	131.png
+iidaa61	Ancient Normal Bracer M	127	item-1-20_r003_c031.png	127.png
+iidaa62	Ancient Pliant Bracer M	128	item-1-20_r004_c000.png	128.png
+iidaa63	Ancient Hue Bracer M	129	item-1-20_r004_c001.png	129.png
+iidaa64	Ancient Power Bracer M	130	item-1-20_r004_c002.png	130.png
+iidaa65	Ancient Mighty Bracer M	131	item-1-20_r004_c003.png	131.png
+iidaa66	Ancient Normal Bracer N	127	item-1-20_r003_c031.png	127.png
+iidaa67	Ancient Pliant Bracer N	128	item-1-20_r004_c000.png	128.png
+iidaa68	Ancient Hue Bracer N	129	item-1-20_r004_c001.png	129.png
+iidaa69	Ancient Power Bracer N	130	item-1-20_r004_c002.png	130.png
+iidaa70	Ancient Mighty Bracer N	131	item-1-20_r004_c003.png	131.png
+iidaa71	Ancient Normal Bracer O	127	item-1-20_r003_c031.png	127.png
+iidaa72	Ancient Pliant Bracer O	128	item-1-20_r004_c000.png	128.png
+iidaa73	Ancient Hue Bracer O	129	item-1-20_r004_c001.png	129.png
+iidaa74	Ancient Power Bracer O	130	item-1-20_r004_c002.png	130.png
+iidaa75	Ancient Mighty Bracer O	131	item-1-20_r004_c003.png	131.png
+iidab01	Ancient Partial Wristlet A	127	item-1-20_r003_c031.png	127.png
+iidab02	Ancient Spirit Wristlet A	128	item-1-20_r004_c000.png	128.png
+iidab03	Ancient Mind Wristlet A	129	item-1-20_r004_c001.png	129.png
+iidab04	Ancient Elle Wristlet A	130	item-1-20_r004_c002.png	130.png
+iidab05	Ancient Tome Wristlet A	131	item-1-20_r004_c003.png	131.png
+iidab06	Ancient Partial Wristlet B	127	item-1-20_r003_c031.png	127.png
+iidab07	Ancient Spirit Wristlet B	128	item-1-20_r004_c000.png	128.png
+iidab08	Ancient Mind Wristlet B	129	item-1-20_r004_c001.png	129.png
+iidab09	Ancient Elle Wristlet B	130	item-1-20_r004_c002.png	130.png
+iidab10	Ancient Tome Wristlet B	131	item-1-20_r004_c003.png	131.png
+iidab11	Ancient Partial Wristlet C	127	item-1-20_r003_c031.png	127.png
+iidab12	Ancient Spirit Wristlet C	128	item-1-20_r004_c000.png	128.png
+iidab13	Ancient Mind Wristlet C	129	item-1-20_r004_c001.png	129.png
+iidab14	Ancient Elle Wristlet C	130	item-1-20_r004_c002.png	130.png
+iidab15	Ancient Tome Wristlet C	131	item-1-20_r004_c003.png	131.png
+iidab16	Ancient Partial Wristlet D	127	item-1-20_r003_c031.png	127.png
+iidab17	Ancient Spirit Wristlet D	128	item-1-20_r004_c000.png	128.png
+iidab18	Ancient Mind Wristlet D	129	item-1-20_r004_c001.png	129.png
+iidab19	Ancient Elle Wristlet D	130	item-1-20_r004_c002.png	130.png
+iidab20	Ancient Tome Wristlet D	131	item-1-20_r004_c003.png	131.png
+iidab21	Ancient Partial Wristlet E	127	item-1-20_r003_c031.png	127.png
+iidab22	Ancient Spirit Wristlet E	128	item-1-20_r004_c000.png	128.png
+iidab23	Ancient Mind Wristlet E	129	item-1-20_r004_c001.png	129.png
+iidab24	Ancient Elle Wristlet E	130	item-1-20_r004_c002.png	130.png
+iidab25	Ancient Tome Wristlet E	131	item-1-20_r004_c003.png	131.png
+iidab26	Ancient Partial Wristlet F	127	item-1-20_r003_c031.png	127.png
+iidab27	Ancient Spirit Wristlet F	128	item-1-20_r004_c000.png	128.png
+iidab28	Ancient Mind Wristlet F	129	item-1-20_r004_c001.png	129.png
+iidab29	Ancient Elle Wristlet F	130	item-1-20_r004_c002.png	130.png
+iidab30	Ancient Tome Wristlet F	131	item-1-20_r004_c003.png	131.png
+iidab31	Ancient Partial Wristlet G	127	item-1-20_r003_c031.png	127.png
+iidab32	Ancient Spirit Wristlet G	128	item-1-20_r004_c000.png	128.png
+iidab33	Ancient Mind Wristlet G	129	item-1-20_r004_c001.png	129.png
+iidab34	Ancient Elle Wristlet G	130	item-1-20_r004_c002.png	130.png
+iidab35	Ancient Tome Wristlet G	131	item-1-20_r004_c003.png	131.png
+iidab36	Ancient Partial Wristlet H	127	item-1-20_r003_c031.png	127.png
+iidab37	Ancient Spirit Wristlet H	128	item-1-20_r004_c000.png	128.png
+iidab38	Ancient Mind Wristlet H	129	item-1-20_r004_c001.png	129.png
+iidab39	Ancient Elle Wristlet H	130	item-1-20_r004_c002.png	130.png
+iidab40	Ancient Tome Wristlet H	131	item-1-20_r004_c003.png	131.png
+iidab41	Ancient Partial Wristlet I	127	item-1-20_r003_c031.png	127.png
+iidab42	Ancient Spirit Wristlet I	128	item-1-20_r004_c000.png	128.png
+iidab43	Ancient Mind Wristlet I	129	item-1-20_r004_c001.png	129.png
+iidab44	Ancient Elle Wristlet I	130	item-1-20_r004_c002.png	130.png
+iidab45	Ancient Tome Wristlet I	131	item-1-20_r004_c003.png	131.png
+iidab46	Ancient Partial Wristlet J	127	item-1-20_r003_c031.png	127.png
+iidab47	Ancient Spirit Wristlet J	128	item-1-20_r004_c000.png	128.png
+iidab48	Ancient Mind Wristlet J	129	item-1-20_r004_c001.png	129.png
+iidab49	Ancient Elle Wristlet J	130	item-1-20_r004_c002.png	130.png
+iidab50	Ancient Tome Wristlet J	131	item-1-20_r004_c003.png	131.png
+iidab51	Ancient Partial Wristlet K	127	item-1-20_r003_c031.png	127.png
+iidab52	Ancient Spirit Wristlet K	128	item-1-20_r004_c000.png	128.png
+iidab53	Ancient Mind Wristlet K	129	item-1-20_r004_c001.png	129.png
+iidab54	Ancient Elle Wristlet K	130	item-1-20_r004_c002.png	130.png
+iidab55	Ancient Tome Wristlet K	131	item-1-20_r004_c003.png	131.png
+iidab56	Ancient Partial Wristlet L	127	item-1-20_r003_c031.png	127.png
+iidab57	Ancient Spirit Wristlet L	128	item-1-20_r004_c000.png	128.png
+iidab58	Ancient Mind Wristlet L	129	item-1-20_r004_c001.png	129.png
+iidab59	Ancient Elle Wristlet L	130	item-1-20_r004_c002.png	130.png
+iidab60	Ancient Tome Wristlet L	131	item-1-20_r004_c003.png	131.png
+iidab61	Ancient Partial Wristlet M	127	item-1-20_r003_c031.png	127.png
+iidab62	Ancient Spirit Wristlet M	128	item-1-20_r004_c000.png	128.png
+iidab63	Ancient Mind Wristlet M	129	item-1-20_r004_c001.png	129.png
+iidab64	Ancient Elle Wristlet M	130	item-1-20_r004_c002.png	130.png
+iidab65	Ancient Tome Wristlet M	131	item-1-20_r004_c003.png	131.png
+iidab66	Ancient Partial Wristlet N	127	item-1-20_r003_c031.png	127.png
+iidab67	Ancient Spirit Wristlet N	128	item-1-20_r004_c000.png	128.png
+iidab68	Ancient Mind Wristlet N	129	item-1-20_r004_c001.png	129.png
+iidab69	Ancient Elle Wristlet N	130	item-1-20_r004_c002.png	130.png
+iidab70	Ancient Tome Wristlet N	131	item-1-20_r004_c003.png	131.png
+iidab71	Ancient Partial Wristlet O	127	item-1-20_r003_c031.png	127.png
+iidab72	Ancient Spirit Wristlet O	128	item-1-20_r004_c000.png	128.png
+iidab73	Ancient Mind Wristlet O	129	item-1-20_r004_c001.png	129.png
+iidab74	Ancient Elle Wristlet O	130	item-1-20_r004_c002.png	130.png
+iidab75	Ancient Tome Wristlet O	131	item-1-20_r004_c003.png	131.png
+iidac01	Ancient Stuffed Armlet A	127	item-1-20_r003_c031.png	127.png
+iidac02	Ancient Mild Armlet A	128	item-1-20_r004_c000.png	128.png
+iidac03	Ancient Cursed Armlet A	129	item-1-20_r004_c001.png	129.png
+iidac04	Ancient Glowing Armlet A	130	item-1-20_r004_c002.png	130.png
+iidac05	Ancient Den Armlet A	131	item-1-20_r004_c003.png	131.png
+iidac06	Ancient Stuffed Armlet B	127	item-1-20_r003_c031.png	127.png
+iidac07	Ancient Mild Armlet B	128	item-1-20_r004_c000.png	128.png
+iidac08	Ancient Cursed Armlet B	129	item-1-20_r004_c001.png	129.png
+iidac09	Ancient Glowing Armlet B	130	item-1-20_r004_c002.png	130.png
+iidac10	Ancient Den Armlet B	131	item-1-20_r004_c003.png	131.png
+iidac11	Ancient Stuffed Armlet C	127	item-1-20_r003_c031.png	127.png
+iidac12	Ancient Mild Armlet C	128	item-1-20_r004_c000.png	128.png
+iidac13	Ancient Cursed Armlet C	129	item-1-20_r004_c001.png	129.png
+iidac14	Ancient Glowing Armlet C	130	item-1-20_r004_c002.png	130.png
+iidac15	Ancient Den Armlet C	131	item-1-20_r004_c003.png	131.png
+iidac16	Ancient Stuffed Armlet D	127	item-1-20_r003_c031.png	127.png
+iidac17	Ancient Mild Armlet D	128	item-1-20_r004_c000.png	128.png
+iidac18	Ancient Cursed Armlet D	129	item-1-20_r004_c001.png	129.png
+iidac19	Ancient Glowing Armlet D	130	item-1-20_r004_c002.png	130.png
+iidac20	Ancient Den Armlet D	131	item-1-20_r004_c003.png	131.png
+iidac21	Ancient Stuffed Armlet E	127	item-1-20_r003_c031.png	127.png
+iidac22	Ancient Mild Armlet E	128	item-1-20_r004_c000.png	128.png
+iidac23	Ancient Cursed Armlet E	129	item-1-20_r004_c001.png	129.png
+iidac24	Ancient Glowing Armlet E	130	item-1-20_r004_c002.png	130.png
+iidac25	Ancient Den Armlet E	131	item-1-20_r004_c003.png	131.png
+iidac26	Ancient Stuffed Armlet F	127	item-1-20_r003_c031.png	127.png
+iidac27	Ancient Mild Armlet F	128	item-1-20_r004_c000.png	128.png
+iidac28	Ancient Cursed Armlet F	129	item-1-20_r004_c001.png	129.png
+iidac29	Ancient Glowing Armlet F	130	item-1-20_r004_c002.png	130.png
+iidac30	Ancient Den Armlet F	131	item-1-20_r004_c003.png	131.png
+iidac31	Ancient Stuffed Armlet G	127	item-1-20_r003_c031.png	127.png
+iidac32	Ancient Mild Armlet G	128	item-1-20_r004_c000.png	128.png
+iidac33	Ancient Cursed Armlet G	129	item-1-20_r004_c001.png	129.png
+iidac34	Ancient Glowing Armlet G	130	item-1-20_r004_c002.png	130.png
+iidac35	Ancient Den Armlet G	131	item-1-20_r004_c003.png	131.png
+iidac36	Ancient Stuffed Armlet H	127	item-1-20_r003_c031.png	127.png
+iidac37	Ancient Mild Armlet H	128	item-1-20_r004_c000.png	128.png
+iidac38	Ancient Cursed Armlet H	129	item-1-20_r004_c001.png	129.png
+iidac39	Ancient Glowing Armlet H	130	item-1-20_r004_c002.png	130.png
+iidac40	Ancient Den Armlet H	131	item-1-20_r004_c003.png	131.png
+iidac41	Ancient Stuffed Armlet I	127	item-1-20_r003_c031.png	127.png
+iidac42	Ancient Mild Armlet I	128	item-1-20_r004_c000.png	128.png
+iidac43	Ancient Cursed Armlet I	129	item-1-20_r004_c001.png	129.png
+iidac44	Ancient Glowing Armlet I	130	item-1-20_r004_c002.png	130.png
+iidac45	Ancient Den Armlet I	131	item-1-20_r004_c003.png	131.png
+iidac46	Ancient Stuffed Armlet J	127	item-1-20_r003_c031.png	127.png
+iidac47	Ancient Mild Armlet J	128	item-1-20_r004_c000.png	128.png
+iidac48	Ancient Cursed Armlet J	129	item-1-20_r004_c001.png	129.png
+iidac49	Ancient Glowing Armlet J	130	item-1-20_r004_c002.png	130.png
+iidac50	Ancient Den Armlet J	131	item-1-20_r004_c003.png	131.png
+iidac51	Ancient Stuffed Armlet K	127	item-1-20_r003_c031.png	127.png
+iidac52	Ancient Mild Armlet K	128	item-1-20_r004_c000.png	128.png
+iidac53	Ancient Cursed Armlet K	129	item-1-20_r004_c001.png	129.png
+iidac54	Ancient Glowing Armlet K	130	item-1-20_r004_c002.png	130.png
+iidac55	Ancient Den Armlet K	131	item-1-20_r004_c003.png	131.png
+iidac56	Ancient Stuffed Armlet L	127	item-1-20_r003_c031.png	127.png
+iidac57	Ancient Mild Armlet L	128	item-1-20_r004_c000.png	128.png
+iidac58	Ancient Cursed Armlet L	129	item-1-20_r004_c001.png	129.png
+iidac59	Ancient Glowing Armlet L	130	item-1-20_r004_c002.png	130.png
+iidac60	Ancient Den Armlet L	131	item-1-20_r004_c003.png	131.png
+iidac61	Ancient Stuffed Armlet M	127	item-1-20_r003_c031.png	127.png
+iidac62	Ancient Mild Armlet M	128	item-1-20_r004_c000.png	128.png
+iidac63	Ancient Cursed Armlet M	129	item-1-20_r004_c001.png	129.png
+iidac64	Ancient Glowing Armlet M	130	item-1-20_r004_c002.png	130.png
+iidac65	Ancient Den Armlet M	131	item-1-20_r004_c003.png	131.png
+iidac66	Ancient Stuffed Armlet N	127	item-1-20_r003_c031.png	127.png
+iidac67	Ancient Mild Armlet N	128	item-1-20_r004_c000.png	128.png
+iidac68	Ancient Cursed Armlet N	129	item-1-20_r004_c001.png	129.png
+iidac69	Ancient Glowing Armlet N	130	item-1-20_r004_c002.png	130.png
+iidac70	Ancient Den Armlet N	131	item-1-20_r004_c003.png	131.png
+iidac71	Ancient Stuffed Armlet O	127	item-1-20_r003_c031.png	127.png
+iidac72	Ancient Mild Armlet O	128	item-1-20_r004_c000.png	128.png
+iidac73	Ancient Cursed Armlet O	129	item-1-20_r004_c001.png	129.png
+iidac74	Ancient Glowing Armlet O	130	item-1-20_r004_c002.png	130.png
+iidac75	Ancient Den Armlet O	131	item-1-20_r004_c003.png	131.png
+iidgn01	Dagnu's Ring	190	item-1-20_r005_c030.png	190.png
+iidgn02	Dagan's Ring	191	item-1-20_r005_c031.png	191.png
+iidgn03	Red Flame Spirit Ring	194	item-1-20_r006_c002.png	194.png
+iidgn04	Pit Boss Ring2	191	item-1-20_r005_c031.png	191.png
+iidgn05	Dagnu's Ring [No Trade]	190	item-1-20_r005_c030.png	190.png
+iidgn06	Dagan's Ring [No Trade]	191	item-1-20_r005_c031.png	191.png
+iidhb01	Damaged Red Flame Spirit Ring	220	item-1-20_r006_c028.png	220.png
+iietw01	Chang'e Ring[12Hours]	141	item-1-20_r004_c013.png	141.png
+iietw02	Chang'e Ring	141	item-1-20_r004_c013.png	141.png
+iigla01	Hungry WildBeast Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iigla02	Hungry WildBeast Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iigla03	Hungry WildBeast Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iigla04	Waved WildBeast Life's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iigla05	Waved WildBeast Life's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iigla06	Waved WildBeast Life's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iigla07	Possessed nature's ring LowClass	215	item-1-20_r006_c023.png	215.png
+iigla08	Possessed nature's ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iigla09	Possessed nature's ring HighClass	215	item-1-20_r006_c023.png	215.png
+iigla10	Exiled Plunderer's ring LowClass	215	item-1-20_r006_c023.png	215.png
+iigla11	Exiled Plunderer's ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iigla12	Exiled Plunderer's ring HIghClass	215	item-1-20_r006_c023.png	215.png
+iigla13	Released Purgee's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iigla14	Released Purgee's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iigla15	Released Purgee's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iigla16	Dead Purgee's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iigla17	Dead Purgee's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iigla18	Dead Purgee's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglb01	Hungry WildBeast Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglb02	Hungry WildBeast Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglb03	Hungry WildBeast Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglb04	Waved WildBeast Life's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglb05	Waved WildBeast Life's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglb06	Waved WildBeast Life's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglb07	Possessed nature's ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglb08	Possessed nature's ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglb09	Possessed nature's ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglb10	Exiled Plunderer's ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglb11	Exiled Plunderer's ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglb12	Exiled Plunderer's ring HIghClass	215	item-1-20_r006_c023.png	215.png
+iiglb13	Released Purgee's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglb14	Released Purgee's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglb15	Released Purgee's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglb16	Dead Purgee's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglb17	Dead Purgee's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglb18	Dead Purgee's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglc01	Hungry WildBeast Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglc02	Hungry WildBeast Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglc03	Hungry WildBeast Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglc04	Waved WildBeast Life's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglc05	Waved WildBeast Life's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglc06	Waved WildBeast Life's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglc07	Possessed nature's ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglc08	Possessed nature's ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglc09	Possessed nature's ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglc10	Exiled Plunderer's ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglc11	Exiled Plunderer's ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglc12	Exiled Plunderer's ring HIghClass	215	item-1-20_r006_c023.png	215.png
+iiglc13	Released Purgee's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglc14	Released Purgee's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglc15	Released Purgee's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iiglc16	Dead Purgee's Ring LowClass	215	item-1-20_r006_c023.png	215.png
+iiglc17	Dead Purgee's Ring MiddleClass	215	item-1-20_r006_c023.png	215.png
+iiglc18	Dead Purgee's Ring HighClass	215	item-1-20_r006_c023.png	215.png
+iihro01	Hero Ring I	215	item-1-20_r006_c023.png	215.png
+iihro02	Hero Ring II	215	item-1-20_r006_c023.png	215.png
+iihro03	Hero Ring III	215	item-1-20_r006_c023.png	215.png
+iihro04	Hero Ring IV	215	item-1-20_r006_c023.png	215.png
+iihro05	Hero Ring V	215	item-1-20_r006_c023.png	215.png
+iihro06	Hero Ring VI	215	item-1-20_r006_c023.png	215.png
+iihro07	Hero Ring VII	215	item-1-20_r006_c023.png	215.png
+iihro08	Hero Ring VIII	215	item-1-20_r006_c023.png	215.png
+iijbu01	Segaring Blue	141	item-1-20_r004_c013.png	141.png
+iijpe01	RING of SEGA	125	item-1-20_r003_c029.png	125.png
+iijpe02	SEGA RING	126	item-1-20_r003_c030.png	126.png
+iijre01	Segaring Red	140	item-1-20_r004_c012.png	140.png
+iimin01	Miner Ring I	215	item-1-20_r006_c023.png	215.png
+iimin02	Miner Ring II	215	item-1-20_r006_c023.png	215.png
+iimin03	Miner Ring III	215	item-1-20_r006_c023.png	215.png
+iimin04	Miner Ring IV	215	item-1-20_r006_c023.png	215.png
+iimin05	Miner Ring V	215	item-1-20_r006_c023.png	215.png
+iimin06	Miner Ring VI	215	item-1-20_r006_c023.png	215.png
+iimin07	Miner Ring VII	215	item-1-20_r006_c023.png	215.png
+iimin08	Miner Ring VIII	215	item-1-20_r006_c023.png	215.png
+iiplu01	Supply Officer Ring I	215	item-1-20_r006_c023.png	215.png
+iiplu02	Supply Officer Ring II	215	item-1-20_r006_c023.png	215.png
+iiplu03	Supply Officer Ring III	215	item-1-20_r006_c023.png	215.png
+iiplu04	Supply Officer Ring IV	215	item-1-20_r006_c023.png	215.png
+iiplu05	Supply Officer Ring V	215	item-1-20_r006_c023.png	215.png
+iiplu06	Supply Officer Ring VI	215	item-1-20_r006_c023.png	215.png
+iiplu07	Supply Officer Ring VII	215	item-1-20_r006_c023.png	215.png
+iiplu08	Supply Officer Ring VIII	215	item-1-20_r006_c023.png	215.png
+iipvp01	Slayer Ring I	215	item-1-20_r006_c023.png	215.png
+iipvp02	Slayer Ring II	215	item-1-20_r006_c023.png	215.png
+iipvp03	Slayer Ring III	215	item-1-20_r006_c023.png	215.png
+iipvp04	Slayer Ring IV	215	item-1-20_r006_c023.png	215.png
+iipvp05	Slayer Ring V	215	item-1-20_r006_c023.png	215.png
+iipvp06	Slayer Ring VI	215	item-1-20_r006_c023.png	215.png
+iipvp07	Slayer Ring VII	215	item-1-20_r006_c023.png	215.png
+iipvp08	Slayer Ring VIII	215	item-1-20_r006_c023.png	215.png
+iiqsa01	Volcano Expedition Commemoration Ring	194	item-1-20_r006_c002.png	194.png
+iiqsa02	Elan Expedition Commemoration Ring	198	item-1-20_r006_c006.png	198.png
+iiqsa03	Ring of Chooty Slayer	199	item-1-20_r006_c007.png	199.png
+iiqsa04	Patience of Nazaal	201	item-1-20_r006_c009.png	201.png
+iiqsa05	Breath of Nazaal	201	item-1-20_r006_c009.png	201.png
+iiqsa06	Federation Seal	132	item-1-20_r004_c004.png	132.png
+iiqsa07	Alliance Seal	131	item-1-20_r004_c003.png	131.png
+iiqsa08	Empire Seal	134	item-1-20_r004_c006.png	134.png
+iiquc01	Divinity's Ring	159	item-1-20_r004_c031.png	159.png
+iired01	Red Roar Ring[B-A]	152	item-1-20_r004_c024.png	152.png
+iired02	Red Roar Ring[B-B]	152	item-1-20_r004_c024.png	152.png
+iired03	Red Roar Ring[B-C]	152	item-1-20_r004_c024.png	152.png
+iired04	Red Roar Ring[C-A]	152	item-1-20_r004_c024.png	152.png
+iired05	Red Roar Ring[C-B]	152	item-1-20_r004_c024.png	152.png
+iired06	Red Roar Ring[C-C]	152	item-1-20_r004_c024.png	152.png
+iired07	Red Roar Ring[A-A]	152	item-1-20_r004_c024.png	152.png
+iired08	Red Roar Ring[A-B]	152	item-1-20_r004_c024.png	152.png
+iired09	Red Roar Ring[A-C]	152	item-1-20_r004_c024.png	152.png
+iiuma01	Celestial Phantom  Bracelet G 	152	item-1-20_r004_c024.png	152.png
+iiuma02	Celestial Phantom  Bracelet H 	152	item-1-20_r004_c024.png	152.png
+iiuma03	Celestial Wail  Bracelet G 	152	item-1-20_r004_c024.png	152.png
+iiuma04	Celestial Wail  Bracelet H 	152	item-1-20_r004_c024.png	152.png
+iiuma05	Celestial Strength  Bracelet G 	152	item-1-20_r004_c024.png	152.png
+iiuma06	Celestial Strength  Bracelet H 	152	item-1-20_r004_c024.png	152.png
+iiuma07	Celestial Strength  Bracelet G 	152	item-1-20_r004_c024.png	152.png
+iiuma08	Celestial Strength  Bracelet H 	152	item-1-20_r004_c024.png	152.png
+iiumc01	Celestial Kos  Ring G 	139	item-1-20_r004_c011.png	139.png
+iiumc02	Celestial Kos  Ring H 	139	item-1-20_r004_c011.png	139.png
+iiumc03	Celestial Danlong  Ring G 	139	item-1-20_r004_c011.png	139.png
+iiumc04	Celestial Danlong  Ring H 	139	item-1-20_r004_c011.png	139.png
+iiumc05	Celestial Steel Chain  Ring G 	139	item-1-20_r004_c011.png	139.png
+iiumc06	Celestial Steel Chain  Ring H 	139	item-1-20_r004_c011.png	139.png
+iiumc07	Celestial Strength  Ring G 	139	item-1-20_r004_c011.png	139.png
+iiumc08	Celestial Strength  Ring H 	139	item-1-20_r004_c011.png	139.png
+iixqu01	Symbol of Novus Ring	159	item-1-20_r004_c031.png	159.png
+iixxx00	AmLo Ring	121	item-1-20_r003_c025.png	121.png
+iixxx01	CEO Ring	121	item-1-20_r003_c025.png	121.png
+iixxx02	Munggu Ring	121	item-1-20_r003_c025.png	121.png
+iixxx03	Wedding Ring	124	item-1-20_r003_c028.png	124.png
+iixxx04	Avoidance Ring for Adventurer	121	item-1-20_r003_c025.png	121.png
