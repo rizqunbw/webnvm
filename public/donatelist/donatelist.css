@@ -146,15 +146,31 @@
    +3 Levels promo rows share the same Rp500,000 — the USD bump in
    donatelist.js would push one of them to $35, so these rows carry no
    data-nvm-donate-price-cell / data-nvm-donate-idr and the JS leaves
-   them alone. Keep the three prices in sync with the patch log. */
-#nvm-donatelist .nvm-donate__bp{border:1px solid rgba(242,197,107,.55);background:linear-gradient(120deg,rgba(242,197,107,.12),rgba(21,36,52,.95) 55%,rgba(16,27,40,.92));box-shadow:0 0 0 1px rgba(242,197,107,.06),0 10px 24px rgba(0,0,0,.28)}
+   them alone. The Levels-only rows below are static too (same panel,
+   hand-set tiered prices). Keep the three prices in sync with the patch
+   log. Premium treatment: gold top accent bar, filled gold tags, a
+   featured BEST DEAL row, and a darker companion style for the
+   Levels-only rows so Golden stays the hero. */
+#nvm-donatelist .nvm-donate__bp{position:relative;border:1px solid rgba(242,197,107,.6);background:linear-gradient(120deg,rgba(242,197,107,.14),rgba(21,36,52,.96) 55%,rgba(16,27,40,.94));box-shadow:0 0 0 1px rgba(242,197,107,.08),0 14px 32px rgba(0,0,0,.35)}
+#nvm-donatelist .nvm-donate__bp::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:6px 6px 0 0;background:linear-gradient(90deg,transparent,#f2c56b 25%,#ffe1a1 50%,#f2c56b 75%,transparent)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__panel-head h3{color:#ffe9bd}
 #nvm-donatelist .nvm-donate__bp .nvm-donate__panel-head h3 i{color:var(--nvm-gold)}
-#nvm-donatelist .nvm-donate__tag--gold{border-color:rgba(242,197,107,.55);color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__tag--gold{border-color:transparent;background:linear-gradient(135deg,#f2c56b,#d9a441);color:#241a05;box-shadow:0 2px 8px rgba(242,197,107,.35)}
 #nvm-donatelist .nvm-donate__bp-lead{margin:0 0 8px;color:var(--nvm-muted);font-size:14px;line-height:1.55}
 #nvm-donatelist .nvm-donate__bp-lead strong{color:var(--nvm-text)}
-#nvm-donatelist .nvm-donate__bp-promo{margin:0 0 10px;padding:9px 12px;border:1px solid rgba(242,197,107,.4);border-radius:6px;background:rgba(242,197,107,.08);color:var(--nvm-text);font-size:14px;line-height:1.55}
+#nvm-donatelist .nvm-donate__bp-promo{margin:0 0 10px;padding:9px 12px;border:1px solid rgba(242,197,107,.45);border-radius:6px;background:linear-gradient(120deg,rgba(242,197,107,.14),rgba(242,197,107,.05));color:var(--nvm-text);font-size:14px;line-height:1.55}
 #nvm-donatelist .nvm-donate__bp-promo strong{color:var(--nvm-gold)}
 #nvm-donatelist .nvm-donate__bp .nvm-donate__tier{border-color:rgba(242,197,107,.35)}
 #nvm-donatelist .nvm-donate__bp .nvm-donate__tier:hover{border-color:var(--nvm-gold)}
 #nvm-donatelist .nvm-donate__bp .nvm-donate__tier-perks s{color:var(--nvm-muted)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier--featured{background:linear-gradient(120deg,rgba(242,197,107,.16),rgba(21,36,52,.95));border-color:rgba(242,197,107,.6)}
+#nvm-donatelist .nvm-donate__bp-divider{height:1px;margin:14px 0 12px;background:linear-gradient(90deg,transparent,rgba(242,197,107,.55),transparent)}
+#nvm-donatelist .nvm-donate__bp-subhead{display:flex;align-items:center;gap:8px;margin:0 0 6px;color:#ffe9bd;font-size:16px;font-weight:650;line-height:1.4}
+#nvm-donatelist .nvm-donate__bp-subhead i{color:var(--nvm-gold);font-size:13px}
+#nvm-donatelist .nvm-donate__bp-subhead .nvm-donate__tag--levels{margin-left:2px}
+#nvm-donatelist .nvm-donate__bp-levels-note{margin:0 0 10px;color:var(--nvm-muted);font-size:13px;line-height:1.55}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier--levels{background:#101c29;border-color:rgba(242,197,107,.22)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier--levels:hover{border-color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__row-buy-btn{border-color:rgba(242,197,107,.45);background:rgba(242,197,107,.1);color:#ffe9bd}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__row-buy-btn:hover{border-color:var(--nvm-gold);background:rgba(242,197,107,.2)}
 #nvm-donatelist .nvm-donate__bp-note{margin:10px 0 0;color:var(--nvm-muted);font-size:13px}
