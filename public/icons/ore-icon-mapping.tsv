@@ -1,0 +1,24 @@
+code	name	icon	png_source	png
+iobla01	Black Ore+1	15	item-1-8_r001_c007.png	15.png
+iobla02	Black Ore+2	14	item-1-8_r001_c006.png	14.png
+iobla03	Black Ore+3	13	item-1-8_r001_c005.png	13.png
+iobla04	Black Ore+4	20	item-1-8_r002_c004.png	20.png
+ioblu01	Blue Ore+1	3	item-1-8_r000_c003.png	3.png
+ioblu02	Blue Ore+2	2	item-1-8_r000_c002.png	2.png
+ioblu03	Blue Ore+3	1	item-1-8_r000_c001.png	1.png
+ioblu04	Blue Ore+4	16	item-1-8_r002_c000.png	16.png
+iogld01	Coupon box	21	item-1-8_r002_c005.png	21.png
+iogld02	Brilliant gold box	22	item-1-8_r002_c006.png	22.png
+iogld03	Event gold box	246	item-1-8_r030_c006.png	246.png
+iogre01	Green Ore+1	12	item-1-8_r001_c004.png	12.png
+iogre02	Green Ore+2	11	item-1-8_r001_c003.png	11.png
+iogre03	Green Ore+3	10	item-1-8_r001_c002.png	10.png
+iogre04	Green Ore+4	19	item-1-8_r002_c003.png	19.png
+iored01	Red Ore+1	6	item-1-8_r000_c006.png	6.png
+iored02	Red Ore+2	5	item-1-8_r000_c005.png	5.png
+iored03	Red Ore+3	4	item-1-8_r000_c004.png	4.png
+iored04	Red Ore+4	17	item-1-8_r002_c001.png	17.png
+ioyel01	Yellow Ore+1	9	item-1-8_r001_c001.png	9.png
+ioyel02	Yellow Ore+2	8	item-1-8_r001_c000.png	8.png
+ioyel03	Yellow Ore+3	7	item-1-8_r000_c007.png	7.png
+ioyel04	Yellow Ore+4	18	item-1-8_r002_c002.png	18.png
