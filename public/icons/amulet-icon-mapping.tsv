@@ -1,0 +1,1150 @@
+code	name	icon	png_source	png
+iaaaa01	Fire Normal HeadsetA	41	item-1-20_r001_c009.png	41.png
+iaaaa02	Fire Normal HeadsetB	41	item-1-20_r001_c009.png	41.png
+iaaaa03	Fire Normal HeadsetC	41	item-1-20_r001_c009.png	41.png
+iaaaa04	Fire Normal HeadsetD	41	item-1-20_r001_c009.png	41.png
+iaaaa05	Fire Normal HeadsetE	41	item-1-20_r001_c009.png	41.png
+iaaaa06	Fire Normal HeadsetF	41	item-1-20_r001_c009.png	41.png
+iaaaa07	Fire Normal HeadsetG	41	item-1-20_r001_c009.png	41.png
+iaaaa08	Aqua Normal HeadsetA	42	item-1-20_r001_c010.png	42.png
+iaaaa09	Aqua Normal HeadsetB	42	item-1-20_r001_c010.png	42.png
+iaaaa10	Aqua Normal HeadsetC	42	item-1-20_r001_c010.png	42.png
+iaaaa11	Aqua Normal HeadsetD	42	item-1-20_r001_c010.png	42.png
+iaaaa12	Aqua Normal HeadsetE	42	item-1-20_r001_c010.png	42.png
+iaaaa13	Aqua Normal HeadsetF	42	item-1-20_r001_c010.png	42.png
+iaaaa14	Aqua Normal HeadsetG	42	item-1-20_r001_c010.png	42.png
+iaaaa15	Tera Normal HeadsetA	43	item-1-20_r001_c011.png	43.png
+iaaaa16	Tera Normal HeadsetB	43	item-1-20_r001_c011.png	43.png
+iaaaa17	Tera Normal HeadsetC	43	item-1-20_r001_c011.png	43.png
+iaaaa18	Tera Normal HeadsetD	43	item-1-20_r001_c011.png	43.png
+iaaaa19	Tera Normal HeadsetE	43	item-1-20_r001_c011.png	43.png
+iaaaa20	Tera Normal HeadsetF	43	item-1-20_r001_c011.png	43.png
+iaaaa21	Tera Normal HeadsetG	43	item-1-20_r001_c011.png	43.png
+iaaaa22	Wind Normal HeadsetA	44	item-1-20_r001_c012.png	44.png
+iaaaa23	Wind Normal HeadsetB	44	item-1-20_r001_c012.png	44.png
+iaaaa24	Wind Normal HeadsetC	44	item-1-20_r001_c012.png	44.png
+iaaaa25	Wind Normal HeadsetD	44	item-1-20_r001_c012.png	44.png
+iaaaa26	Wind Normal HeadsetE	44	item-1-20_r001_c012.png	44.png
+iaaaa27	Wind Normal HeadsetF	44	item-1-20_r001_c012.png	44.png
+iaaaa28	Wind Normal HeadsetG	44	item-1-20_r001_c012.png	44.png
+iaaaa29	Fire Double HeadsetA	45	item-1-20_r001_c013.png	45.png
+iaaaa30	Fire Double HeadsetB	45	item-1-20_r001_c013.png	45.png
+iaaaa31	Fire Double HeadsetC	45	item-1-20_r001_c013.png	45.png
+iaaaa32	Fire Double HeadsetD	45	item-1-20_r001_c013.png	45.png
+iaaaa33	Fire Double HeadsetE	45	item-1-20_r001_c013.png	45.png
+iaaaa34	Fire Double HeadsetF	45	item-1-20_r001_c013.png	45.png
+iaaaa35	Fire Double HeadsetG	45	item-1-20_r001_c013.png	45.png
+iaaaa36	Fire Pliant HeadsetA	45	item-1-20_r001_c013.png	45.png
+iaaaa37	Fire Pliant HeadsetB	45	item-1-20_r001_c013.png	45.png
+iaaaa38	Fire Pliant HeadsetC	45	item-1-20_r001_c013.png	45.png
+iaaaa39	Fire Pliant HeadsetD	45	item-1-20_r001_c013.png	45.png
+iaaaa40	Fire Pliant HeadsetE	45	item-1-20_r001_c013.png	45.png
+iaaaa41	Fire Pliant HeadsetF	45	item-1-20_r001_c013.png	45.png
+iaaaa42	Fire Pliant HeadsetG	45	item-1-20_r001_c013.png	45.png
+iaaaa43	Fire Solid HeadsetA	45	item-1-20_r001_c013.png	45.png
+iaaaa44	Fire Solid HeadsetB	45	item-1-20_r001_c013.png	45.png
+iaaaa45	Fire Solid HeadsetC	45	item-1-20_r001_c013.png	45.png
+iaaaa46	Fire Solid HeadsetD	45	item-1-20_r001_c013.png	45.png
+iaaaa47	Fire Solid HeadsetE	45	item-1-20_r001_c013.png	45.png
+iaaaa48	Fire Solid HeadsetF	45	item-1-20_r001_c013.png	45.png
+iaaaa49	Fire Solid HeadsetG	45	item-1-20_r001_c013.png	45.png
+iaaaa50	Aqua Double HeadsetA	46	item-1-20_r001_c014.png	46.png
+iaaaa51	Aqua Double HeadsetB	46	item-1-20_r001_c014.png	46.png
+iaaaa52	Aqua Double HeadsetC	46	item-1-20_r001_c014.png	46.png
+iaaaa53	Aqua Double HeadsetD	46	item-1-20_r001_c014.png	46.png
+iaaaa54	Aqua Double HeadsetE	46	item-1-20_r001_c014.png	46.png
+iaaaa55	Aqua Double HeadsetF	46	item-1-20_r001_c014.png	46.png
+iaaaa56	Aqua Double HeadsetG	46	item-1-20_r001_c014.png	46.png
+iaaaa57	Aqua Pliant HeadsetA	46	item-1-20_r001_c014.png	46.png
+iaaaa58	Aqua Pliant HeadsetB	46	item-1-20_r001_c014.png	46.png
+iaaaa59	Aqua Pliant HeadsetC	46	item-1-20_r001_c014.png	46.png
+iaaaa60	Aqua Pliant HeadsetD	46	item-1-20_r001_c014.png	46.png
+iaaaa61	Aqua Pliant HeadsetE	46	item-1-20_r001_c014.png	46.png
+iaaaa62	Aqua Pliant HeadsetF	46	item-1-20_r001_c014.png	46.png
+iaaaa63	Aqua Pliant HeadsetG	46	item-1-20_r001_c014.png	46.png
+iaaaa64	Tera Double HeadsetA	47	item-1-20_r001_c015.png	47.png
+iaaaa65	Tera Double HeadsetB	47	item-1-20_r001_c015.png	47.png
+iaaaa66	Tera Double HeadsetC	47	item-1-20_r001_c015.png	47.png
+iaaaa67	Tera Double HeadsetD	47	item-1-20_r001_c015.png	47.png
+iaaaa68	Tera Double HeadsetE	47	item-1-20_r001_c015.png	47.png
+iaaaa69	Tera Double HeadsetF	47	item-1-20_r001_c015.png	47.png
+iaaaa70	Tera Double HeadsetG	47	item-1-20_r001_c015.png	47.png
+iaaaa71	Tera Hue HeadsetA	51	item-1-20_r001_c019.png	51.png
+iaaaa72	Tera Hue HeadsetB	51	item-1-20_r001_c019.png	51.png
+iaaaa73	Tera Hue HeadsetC	51	item-1-20_r001_c019.png	51.png
+iaaaa74	Tera Hue HeadsetD	51	item-1-20_r001_c019.png	51.png
+iaaaa75	Tera Hue HeadsetE	51	item-1-20_r001_c019.png	51.png
+iaaaa76	Tera Hue HeadsetF	51	item-1-20_r001_c019.png	51.png
+iaaaa77	Tera Hue HeadsetG	51	item-1-20_r001_c019.png	51.png
+iaaaa78	Fire Hue HeadsetA	49	item-1-20_r001_c017.png	49.png
+iaaaa79	Fire Hue HeadsetB	49	item-1-20_r001_c017.png	49.png
+iaaaa80	Fire Hue HeadsetC	49	item-1-20_r001_c017.png	49.png
+iaaaa81	Fire Hue HeadsetD	49	item-1-20_r001_c017.png	49.png
+iaaaa82	Fire Hue HeadsetE	49	item-1-20_r001_c017.png	49.png
+iaaaa83	Fire Hue HeadsetF	49	item-1-20_r001_c017.png	49.png
+iaaaa84	Fire Hue HeadsetG	49	item-1-20_r001_c017.png	49.png
+iaaaa85	Wind Hue HeadsetA	52	item-1-20_r001_c020.png	52.png
+iaaaa86	Wind Hue HeadsetB	52	item-1-20_r001_c020.png	52.png
+iaaaa87	Wind Hue HeadsetC	52	item-1-20_r001_c020.png	52.png
+iaaaa88	Wind Hue HeadsetD	52	item-1-20_r001_c020.png	52.png
+iaaaa89	Wind Hue HeadsetE	52	item-1-20_r001_c020.png	52.png
+iaaaa90	Wind Hue HeadsetF	52	item-1-20_r001_c020.png	52.png
+iaaaa91	Wind Hue HeadsetG	52	item-1-20_r001_c020.png	52.png
+iaaaa92	Aqua Hue HeadsetA	50	item-1-20_r001_c018.png	50.png
+iaaaa93	Aqua Hue HeadsetB	50	item-1-20_r001_c018.png	50.png
+iaaaa94	Aqua Hue HeadsetC	50	item-1-20_r001_c018.png	50.png
+iaaaa95	Aqua Hue HeadsetD	50	item-1-20_r001_c018.png	50.png
+iaaaa96	Aqua Hue HeadsetE	50	item-1-20_r001_c018.png	50.png
+iaaaa97	Aqua Hue HeadsetF	50	item-1-20_r001_c018.png	50.png
+iaaaa98	Aqua Hue HeadsetG	50	item-1-20_r001_c018.png	50.png
+iaaaa99	Wind Burn HeadsetA	56	item-1-20_r001_c024.png	56.png
+iaaab01	Wind Burn HeadsetB	56	item-1-20_r001_c024.png	56.png
+iaaab02	Wind Burn HeadsetC	56	item-1-20_r001_c024.png	56.png
+iaaab03	Wind Burn HeadsetD	56	item-1-20_r001_c024.png	56.png
+iaaab04	Wind Burn HeadsetE	56	item-1-20_r001_c024.png	56.png
+iaaab05	Wind Burn HeadsetF	56	item-1-20_r001_c024.png	56.png
+iaaab06	Wind Burn HeadsetG	56	item-1-20_r001_c024.png	56.png
+iaaab07	Aqua Burn HeadsetA	54	item-1-20_r001_c022.png	54.png
+iaaab08	Aqua Burn HeadsetB	54	item-1-20_r001_c022.png	54.png
+iaaab09	Aqua Burn HeadsetC	54	item-1-20_r001_c022.png	54.png
+iaaab10	Aqua Burn HeadsetD	54	item-1-20_r001_c022.png	54.png
+iaaab11	Aqua Burn HeadsetE	54	item-1-20_r001_c022.png	54.png
+iaaab12	Aqua Burn HeadsetF	54	item-1-20_r001_c022.png	54.png
+iaaab13	Aqua Burn HeadsetG	54	item-1-20_r001_c022.png	54.png
+iaaab14	Fire Power HeadsetA	57	item-1-20_r001_c025.png	57.png
+iaaab15	Fire Power HeadsetB	57	item-1-20_r001_c025.png	57.png
+iaaab16	Fire Power HeadsetC	57	item-1-20_r001_c025.png	57.png
+iaaab17	Fire Power HeadsetD	57	item-1-20_r001_c025.png	57.png
+iaaab18	Fire Power HeadsetE	57	item-1-20_r001_c025.png	57.png
+iaaab19	Fire Power HeadsetF	57	item-1-20_r001_c025.png	57.png
+iaaab20	Fire Power HeadsetG	57	item-1-20_r001_c025.png	57.png
+iaaab21	Aqua Power HeadsetA	58	item-1-20_r001_c026.png	58.png
+iaaab22	Aqua Power HeadsetB	58	item-1-20_r001_c026.png	58.png
+iaaab23	Aqua Power HeadsetC	58	item-1-20_r001_c026.png	58.png
+iaaab24	Aqua Power HeadsetD	58	item-1-20_r001_c026.png	58.png
+iaaab25	Aqua Power HeadsetE	58	item-1-20_r001_c026.png	58.png
+iaaab26	Aqua Power HeadsetF	58	item-1-20_r001_c026.png	58.png
+iaaab27	Aqua Power HeadsetG	58	item-1-20_r001_c026.png	58.png
+iaaab28	Fire Top HeadsetA	57	item-1-20_r001_c025.png	57.png
+iaaab29	Fire Top HeadsetB	57	item-1-20_r001_c025.png	57.png
+iaaab30	Fire Top HeadsetC	57	item-1-20_r001_c025.png	57.png
+iaaab31	Fire Top HeadsetD	57	item-1-20_r001_c025.png	57.png
+iaaab32	Fire Top HeadsetE	57	item-1-20_r001_c025.png	57.png
+iaaab33	Fire Top HeadsetF	57	item-1-20_r001_c025.png	57.png
+iaaab34	Fire Top HeadsetG	57	item-1-20_r001_c025.png	57.png
+iaaab35	Elemental Normal Headset	57	item-1-20_r001_c025.png	57.png
+iaaab36	Elemental Normal Headset	58	item-1-20_r001_c026.png	58.png
+iaaab37	Elemental Normal Headset	59	item-1-20_r001_c027.png	59.png
+iaaab38	Elemental Normal Headset	60	item-1-20_r001_c028.png	60.png
+iaaab39	Elemental Normal Headset	57	item-1-20_r001_c025.png	57.png
+iaaab40	Elemental Normal Headset	58	item-1-20_r001_c026.png	58.png
+iaaab41	Elemental Normal Headset	59	item-1-20_r001_c027.png	59.png
+iaaab42	Elemental Normal Headset	60	item-1-20_r001_c028.png	60.png
+iaaab43	Elemental Pliant Headset	57	item-1-20_r001_c025.png	57.png
+iaaab44	Elemental Pliant Headset	58	item-1-20_r001_c026.png	58.png
+iaaab45	Elemental Pliant Headset	59	item-1-20_r001_c027.png	59.png
+iaaab46	Elemental Pliant Headset	60	item-1-20_r001_c028.png	60.png
+iaaab47	Elemental Pliant Headset	57	item-1-20_r001_c025.png	57.png
+iaaab48	Elemental Pliant Headset	58	item-1-20_r001_c026.png	58.png
+iaaab49	Elemental Pliant Headset	59	item-1-20_r001_c027.png	59.png
+iaaab50	Elemental Pliant Headset	60	item-1-20_r001_c028.png	60.png
+iaaab51	Elemental Hue Headset	57	item-1-20_r001_c025.png	57.png
+iaaab52	Elemental Hue Headset	58	item-1-20_r001_c026.png	58.png
+iaaab53	Elemental Hue Headset	59	item-1-20_r001_c027.png	59.png
+iaaab54	Elemental Hue Headset	60	item-1-20_r001_c028.png	60.png
+iaaab55	Elemental Hue Headset	57	item-1-20_r001_c025.png	57.png
+iaaab56	Elemental Hue Headset	58	item-1-20_r001_c026.png	58.png
+iaaab57	Elemental Hue Headset	59	item-1-20_r001_c027.png	59.png
+iaaab58	Elemental Hue Headset	60	item-1-20_r001_c028.png	60.png
+iaaab59	Elemental Power Headset	57	item-1-20_r001_c025.png	57.png
+iaaab60	Elemental Power Headset	58	item-1-20_r001_c026.png	58.png
+iaaab61	Elemental Power Headset	59	item-1-20_r001_c027.png	59.png
+iaaab62	Elemental Power Headset	60	item-1-20_r001_c028.png	60.png
+iaaab63	Elemental Power Headset	57	item-1-20_r001_c025.png	57.png
+iaaab64	Elemental Power Headset	58	item-1-20_r001_c026.png	58.png
+iaaab65	Elemental Power Headset	59	item-1-20_r001_c027.png	59.png
+iaaab66	Elemental Power Headset	60	item-1-20_r001_c028.png	60.png
+iaaad01	Elemental Pliant EarmuffH11	60	item-1-20_r001_c028.png	60.png
+iaaad02	Elemental Pliant EarmuffH21	60	item-1-20_r001_c028.png	60.png
+iaaad03	Elemental Pliant EarmuffH31	60	item-1-20_r001_c028.png	60.png
+iaaad04	Elemental Pliant EarmuffH41	60	item-1-20_r001_c028.png	60.png
+iaaad05	Elemental Pliant EarmuffH51	60	item-1-20_r001_c028.png	60.png
+iaaad06	Elemental Pliant EarmuffH12	60	item-1-20_r001_c028.png	60.png
+iaaad07	Elemental Pliant EarmuffH22	60	item-1-20_r001_c028.png	60.png
+iaaad08	Elemental Pliant EarmuffH32	60	item-1-20_r001_c028.png	60.png
+iaaad09	Elemental Pliant EarmuffH42	60	item-1-20_r001_c028.png	60.png
+iaaad10	Elemental Pliant EarmuffH52	60	item-1-20_r001_c028.png	60.png
+iaaad11	Elemental Pliant EarmuffH13	60	item-1-20_r001_c028.png	60.png
+iaaad12	Elemental Pliant EarmuffH23	60	item-1-20_r001_c028.png	60.png
+iaaad13	Elemental Pliant EarmuffH33	60	item-1-20_r001_c028.png	60.png
+iaaad14	Elemental Pliant EarmuffH43	60	item-1-20_r001_c028.png	60.png
+iaaad15	Elemental Pliant EarmuffH53	60	item-1-20_r001_c028.png	60.png
+iaaad16	Elemental Pliant EarmuffH14	60	item-1-20_r001_c028.png	60.png
+iaaad17	Elemental Pliant EarmuffH24	60	item-1-20_r001_c028.png	60.png
+iaaad18	Elemental Pliant EarmuffH34	60	item-1-20_r001_c028.png	60.png
+iaaad19	Elemental Pliant EarmuffH44	60	item-1-20_r001_c028.png	60.png
+iaaad20	Elemental Pliant EarmuffH54	60	item-1-20_r001_c028.png	60.png
+iaaad21	Elemental Pliant EarmuffH15	60	item-1-20_r001_c028.png	60.png
+iaaad22	Elemental Pliant EarmuffH25	60	item-1-20_r001_c028.png	60.png
+iaaad23	Elemental Pliant EarmuffH35	60	item-1-20_r001_c028.png	60.png
+iaaad24	Elemental Pliant EarmuffH45	60	item-1-20_r001_c028.png	60.png
+iaaad25	Elemental Pliant EarmuffH55	60	item-1-20_r001_c028.png	60.png
+iaaad26	Elemental Hue EarmuffH11	60	item-1-20_r001_c028.png	60.png
+iaaad27	Elemental Hue EarmuffH21	60	item-1-20_r001_c028.png	60.png
+iaaad28	Elemental Hue EarmuffH31	60	item-1-20_r001_c028.png	60.png
+iaaad29	Elemental Hue EarmuffH41	60	item-1-20_r001_c028.png	60.png
+iaaad30	Elemental Hue EarmuffH51	60	item-1-20_r001_c028.png	60.png
+iaaad31	Elemental Hue EarmuffH12	60	item-1-20_r001_c028.png	60.png
+iaaad32	Elemental Hue EarmuffH22	60	item-1-20_r001_c028.png	60.png
+iaaad33	Elemental Hue EarmuffH32	60	item-1-20_r001_c028.png	60.png
+iaaad34	Elemental Hue EarmuffH42	60	item-1-20_r001_c028.png	60.png
+iaaad35	Elemental Hue EarmuffH52	60	item-1-20_r001_c028.png	60.png
+iaaad36	Elemental Hue EarmuffH13	60	item-1-20_r001_c028.png	60.png
+iaaad37	Elemental Hue EarmuffH23	60	item-1-20_r001_c028.png	60.png
+iaaad38	Elemental Hue EarmuffH33	60	item-1-20_r001_c028.png	60.png
+iaaad39	Elemental Hue EarmuffH43	60	item-1-20_r001_c028.png	60.png
+iaaad40	Elemental Hue EarmuffH53	60	item-1-20_r001_c028.png	60.png
+iaaad41	Elemental Hue EarmuffH14	60	item-1-20_r001_c028.png	60.png
+iaaad42	Elemental Hue EarmuffH24	60	item-1-20_r001_c028.png	60.png
+iaaad43	Elemental Hue EarmuffH34	60	item-1-20_r001_c028.png	60.png
+iaaad44	Elemental Hue EarmuffH44	60	item-1-20_r001_c028.png	60.png
+iaaad45	Elemental Hue EarmuffH54	60	item-1-20_r001_c028.png	60.png
+iaaad46	Elemental Hue EarmuffH15	60	item-1-20_r001_c028.png	60.png
+iaaad47	Elemental Hue EarmuffH25	60	item-1-20_r001_c028.png	60.png
+iaaad48	Elemental Hue EarmuffH35	60	item-1-20_r001_c028.png	60.png
+iaaad49	Elemental Hue EarmuffH45	60	item-1-20_r001_c028.png	60.png
+iaaad50	Elemental Hue EarmuffH55	60	item-1-20_r001_c028.png	60.png
+iaaad51	Elemental Power EarmuffH1	60	item-1-20_r001_c028.png	60.png
+iaaad52	Elemental Power EarmuffH2	60	item-1-20_r001_c028.png	60.png
+iaaad53	Elemental Power EarmuffH3	60	item-1-20_r001_c028.png	60.png
+iaaad54	Elemental Power EarmuffH4	60	item-1-20_r001_c028.png	60.png
+iaaad55	Elemental Power EarmuffH5	60	item-1-20_r001_c028.png	60.png
+iaaad56	KeeperSlayer Mammoth Earmuff	60	item-1-20_r001_c028.png	60.png
+iaaad57	KeeperSlayer Mammoth Earmuff	60	item-1-20_r001_c028.png	60.png
+iaaad58	KeeperSlayer Mammoth Earmuff	60	item-1-20_r001_c028.png	60.png
+iaaae01	Ancient Stamina  Talisman Orb  A	188	item-1-20_r005_c028.png	188.png
+iaaae02	Ancient Stamina  Talisman Orb  B	188	item-1-20_r005_c028.png	188.png
+iaaae03	Ancient Stamina  Talisman Orb  C	188	item-1-20_r005_c028.png	188.png
+iaaae04	Ancient Stamina  Talisman Orb  D	188	item-1-20_r005_c028.png	188.png
+iaaax56	Harvest Festival MoonRabit Earmuff	60	item-1-20_r001_c028.png	60.png
+iaaax57	Harvest Festival MoonRabit Earmuff	60	item-1-20_r001_c028.png	60.png
+iaaax58	Harvest Festival MoonRabit Earmuff	60	item-1-20_r001_c028.png	60.png
+iaahb01	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iaahb02	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iaahb03	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iaahb04	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iaahb05	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iaahb06	Vampiric Butcher's Necklace [No Trade]	170	item-1-20_r005_c010.png	170.png
+iaahd01	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iaahd02	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iaahd03	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iaahd04	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iaahd05	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iaahd06	Flame Predator's Necklace [No Trade]	169	item-1-20_r005_c009.png	169.png
+iaahs01	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iaahs02	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iaahs03	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iaahs04	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iaahs05	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iaahs06	Giant Mutant's Necklace [No Trade]	168	item-1-20_r005_c008.png	168.png
+iaaht01	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iaaht02	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iaaht03	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iaaht04	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iaaht05	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iaaht06	Stormknife Claw's Necklace [No Trade]	171	item-1-20_r005_c011.png	171.png
+iaaka01	Solidly engraved Khan's Sentence	192	item-1-20_r006_c000.png	192.png
+iaaka02	Fiercely engraved Khan's Sentence	192	item-1-20_r006_c000.png	192.png
+iaana01	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iaana02	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iaana03	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iaana04	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iaana05	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iaana06	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iaana07	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iaana08	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iaana09	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iaana10	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iaana11	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iaana12	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iaana13	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iaana14	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iaana15	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iaana16	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iaana17	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iaana18	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iaanw01	Starter Elemental Headset	57	item-1-20_r001_c025.png	57.png
+iaanw02	Elemental Pliant Headset [No Trade]	59	item-1-20_r001_c027.png	59.png
+iaanw03	Elemental Hue Headset [No Trade]	59	item-1-20_r001_c027.png	59.png
+iaanw04	Elemental Pliant Headset [No Trade]	60	item-1-20_r001_c028.png	60.png
+iaanw05	Elemental Hue Headset [No Trade]	60	item-1-20_r001_c028.png	60.png
+iaanw06	Elemental Pliant EarmuffH55 [No Trade]	60	item-1-20_r001_c028.png	60.png
+iaanw07	Elemental Hue EarmuffH55 [No Trade]	60	item-1-20_r001_c028.png	60.png
+iaaol01	2008 Beijing Olympic Commemoration Medal	214	item-1-20_r006_c022.png	214.png
+iaaol02	2008 Beijing Olympic Commemoration Medal	214	item-1-20_r006_c022.png	214.png
+iaapc01	Amulet for PC café only	211	item-1-20_r006_c019.png	211.png
+iaapc02	Amulet for PC café only	212	item-1-20_r006_c020.png	212.png
+iaapc03	Amulet for PC café only	213	item-1-20_r006_c021.png	213.png
+iabba01	Fire Parsal AppendixA	1	item-1-20_r000_c001.png	1.png
+iabba02	Fire Parsal AppendixB	1	item-1-20_r000_c001.png	1.png
+iabba03	Fire Parsal AppendixC	1	item-1-20_r000_c001.png	1.png
+iabba04	Fire Parsal AppendixD	1	item-1-20_r000_c001.png	1.png
+iabba05	Fire Parsal AppendixE	1	item-1-20_r000_c001.png	1.png
+iabba06	Fire Parsal AppendixF	1	item-1-20_r000_c001.png	1.png
+iabba07	Fire Parsal AppendixG	1	item-1-20_r000_c001.png	1.png
+iabba08	Aqua Parsal AppendixA	2	item-1-20_r000_c002.png	2.png
+iabba09	Aqua Parsal AppendixB	2	item-1-20_r000_c002.png	2.png
+iabba10	Aqua Parsal AppendixC	2	item-1-20_r000_c002.png	2.png
+iabba11	Aqua Parsal AppendixD	2	item-1-20_r000_c002.png	2.png
+iabba12	Aqua Parsal AppendixE	2	item-1-20_r000_c002.png	2.png
+iabba13	Aqua Parsal AppendixF	2	item-1-20_r000_c002.png	2.png
+iabba14	Aqua Parsal AppendixG	2	item-1-20_r000_c002.png	2.png
+iabba15	Tera Parsal AppendixA	3	item-1-20_r000_c003.png	3.png
+iabba16	Tera Parsal AppendixB	3	item-1-20_r000_c003.png	3.png
+iabba17	Tera Parsal AppendixC	3	item-1-20_r000_c003.png	3.png
+iabba18	Tera Parsal AppendixD	3	item-1-20_r000_c003.png	3.png
+iabba19	Tera Parsal AppendixE	3	item-1-20_r000_c003.png	3.png
+iabba20	Tera Parsal AppendixF	3	item-1-20_r000_c003.png	3.png
+iabba21	Tera Parsal AppendixG	3	item-1-20_r000_c003.png	3.png
+iabba22	Wind Parsal AppendixA	4	item-1-20_r000_c004.png	4.png
+iabba23	Wind Parsal AppendixB	4	item-1-20_r000_c004.png	4.png
+iabba24	Wind Parsal AppendixC	4	item-1-20_r000_c004.png	4.png
+iabba25	Wind Parsal AppendixD	4	item-1-20_r000_c004.png	4.png
+iabba26	Wind Parsal AppendixE	4	item-1-20_r000_c004.png	4.png
+iabba27	Wind Parsal AppendixF	4	item-1-20_r000_c004.png	4.png
+iabba28	Wind Parsal AppendixG	4	item-1-20_r000_c004.png	4.png
+iabba29	Fire Spirit AppendixA	5	item-1-20_r000_c005.png	5.png
+iabba30	Fire Spirit AppendixB	5	item-1-20_r000_c005.png	5.png
+iabba31	Fire Spirit AppendixC	5	item-1-20_r000_c005.png	5.png
+iabba32	Fire Spirit AppendixD	5	item-1-20_r000_c005.png	5.png
+iabba33	Fire Spirit AppendixE	5	item-1-20_r000_c005.png	5.png
+iabba34	Fire Spirit AppendixF	5	item-1-20_r000_c005.png	5.png
+iabba35	Fire Spirit AppendixG	5	item-1-20_r000_c005.png	5.png
+iabba36	Aqua Mind AppendixA	10	item-1-20_r000_c010.png	10.png
+iabba37	Aqua Mind AppendixB	10	item-1-20_r000_c010.png	10.png
+iabba38	Aqua Mind AppendixC	10	item-1-20_r000_c010.png	10.png
+iabba39	Aqua Mind AppendixD	10	item-1-20_r000_c010.png	10.png
+iabba40	Aqua Mind AppendixE	10	item-1-20_r000_c010.png	10.png
+iabba41	Aqua Mind AppendixF	10	item-1-20_r000_c010.png	10.png
+iabba42	Aqua Mind AppendixG	10	item-1-20_r000_c010.png	10.png
+iabba43	Fire Mind AppendixA	9	item-1-20_r000_c009.png	9.png
+iabba44	Fire Mind AppendixB	9	item-1-20_r000_c009.png	9.png
+iabba45	Fire Mind AppendixC	9	item-1-20_r000_c009.png	9.png
+iabba46	Fire Mind AppendixD	9	item-1-20_r000_c009.png	9.png
+iabba47	Fire Mind AppendixE	9	item-1-20_r000_c009.png	9.png
+iabba48	Fire Mind AppendixF	9	item-1-20_r000_c009.png	9.png
+iabba49	Fire Mind AppendixG	9	item-1-20_r000_c009.png	9.png
+iabba50	Tera Mind AppendixA	11	item-1-20_r000_c011.png	11.png
+iabba51	Tera Mind AppendixB	11	item-1-20_r000_c011.png	11.png
+iabba52	Tera Mind AppendixC	11	item-1-20_r000_c011.png	11.png
+iabba53	Tera Mind AppendixD	11	item-1-20_r000_c011.png	11.png
+iabba54	Tera Mind AppendixE	11	item-1-20_r000_c011.png	11.png
+iabba55	Tera Mind AppendixF	11	item-1-20_r000_c011.png	11.png
+iabba56	Tera Mind AppendixG	11	item-1-20_r000_c011.png	11.png
+iabba57	Wind Mind AppendixA	12	item-1-20_r000_c012.png	12.png
+iabba58	Wind Mind AppendixB	12	item-1-20_r000_c012.png	12.png
+iabba59	Wind Mind AppendixC	12	item-1-20_r000_c012.png	12.png
+iabba60	Wind Mind AppendixD	12	item-1-20_r000_c012.png	12.png
+iabba61	Wind Mind AppendixE	12	item-1-20_r000_c012.png	12.png
+iabba62	Wind Mind AppendixF	12	item-1-20_r000_c012.png	12.png
+iabba63	Wind Mind AppendixG	12	item-1-20_r000_c012.png	12.png
+iabba64	Aqua Ell AppendixA	14	item-1-20_r000_c014.png	14.png
+iabba65	Aqua Ell AppendixB	14	item-1-20_r000_c014.png	14.png
+iabba66	Aqua Ell AppendixC	14	item-1-20_r000_c014.png	14.png
+iabba67	Aqua Ell AppendixD	14	item-1-20_r000_c014.png	14.png
+iabba68	Aqua Ell AppendixE	14	item-1-20_r000_c014.png	14.png
+iabba69	Aqua Ell AppendixF	14	item-1-20_r000_c014.png	14.png
+iabba70	Aqua Ell AppendixG	14	item-1-20_r000_c014.png	14.png
+iabba71	Fire Ell AppendixA	17	item-1-20_r000_c017.png	17.png
+iabba72	Fire Ell AppendixB	17	item-1-20_r000_c017.png	17.png
+iabba73	Fire Ell AppendixC	17	item-1-20_r000_c017.png	17.png
+iabba74	Fire Ell AppendixD	17	item-1-20_r000_c017.png	17.png
+iabba75	Fire Ell AppendixE	17	item-1-20_r000_c017.png	17.png
+iabba76	Fire Ell AppendixF	17	item-1-20_r000_c017.png	17.png
+iabba77	Fire Ell AppendixG	17	item-1-20_r000_c017.png	17.png
+iabba78	Elemental Parsal Appendix	17	item-1-20_r000_c017.png	17.png
+iabba79	Elemental Parsal Appendix	18	item-1-20_r000_c018.png	18.png
+iabba80	Elemental Parsal Appendix	19	item-1-20_r000_c019.png	19.png
+iabba81	Elemental Parsal Appendix	20	item-1-20_r000_c020.png	20.png
+iabba82	Elemental Parsal Appendix	17	item-1-20_r000_c017.png	17.png
+iabba83	Elemental Parsal Appendix	18	item-1-20_r000_c018.png	18.png
+iabba84	Elemental Parsal Appendix	19	item-1-20_r000_c019.png	19.png
+iabba85	Elemental Parsal Appendix	20	item-1-20_r000_c020.png	20.png
+iabba86	Elemental Spirit Appendix	17	item-1-20_r000_c017.png	17.png
+iabba87	Elemental Spirit Appendix	18	item-1-20_r000_c018.png	18.png
+iabba88	Elemental Spirit Appendix	19	item-1-20_r000_c019.png	19.png
+iabba89	Elemental Spirit Appendix	20	item-1-20_r000_c020.png	20.png
+iabba90	Elemental Spirit Appendix	17	item-1-20_r000_c017.png	17.png
+iabba91	Elemental Spirit Appendix	18	item-1-20_r000_c018.png	18.png
+iabba92	Elemental Spirit Appendix	19	item-1-20_r000_c019.png	19.png
+iabba93	Elemental Spirit Appendix	20	item-1-20_r000_c020.png	20.png
+iabba94	Elemental Mind Appendix	17	item-1-20_r000_c017.png	17.png
+iabba95	Elemental Mind Appendix	18	item-1-20_r000_c018.png	18.png
+iabba96	Elemental Mind Appendix	19	item-1-20_r000_c019.png	19.png
+iabba97	Elemental Mind Appendix	20	item-1-20_r000_c020.png	20.png
+iabba98	Elemental Mind Appendix	17	item-1-20_r000_c017.png	17.png
+iabba99	Elemental Mind Appendix	18	item-1-20_r000_c018.png	18.png
+iabbb01	Elemental Mind Appendix	19	item-1-20_r000_c019.png	19.png
+iabbb02	Elemental Mind Appendix	20	item-1-20_r000_c020.png	20.png
+iabbb03	Elemental Ell Appendix	17	item-1-20_r000_c017.png	17.png
+iabbb04	Elemental Ell Appendix	18	item-1-20_r000_c018.png	18.png
+iabbb05	Elemental Ell Appendix	19	item-1-20_r000_c019.png	19.png
+iabbb06	Elemental Ell Appendix	20	item-1-20_r000_c020.png	20.png
+iabbb07	Elemental Ell Appendix	17	item-1-20_r000_c017.png	17.png
+iabbb08	Elemental Ell Appendix	18	item-1-20_r000_c018.png	18.png
+iabbb09	Elemental Ell Appendix	19	item-1-20_r000_c019.png	19.png
+iabbb10	Elemental Ell Appendix	20	item-1-20_r000_c020.png	20.png
+iabbb11	Elemental Tomb AppendixA	17	item-1-20_r000_c017.png	17.png
+iabbb12	Elemental Tomb AppendixB	18	item-1-20_r000_c018.png	18.png
+iabbb13	Elemental Tomb AppendixC	18	item-1-20_r000_c018.png	18.png
+iabbb14	Elemental Tomb AppendixD	18	item-1-20_r000_c018.png	18.png
+iabbb15	Elemental Tomb AppendixE	19	item-1-20_r000_c019.png	19.png
+iabbb16	Elemental Tomb AppendixF	19	item-1-20_r000_c019.png	19.png
+iabbb17	Elemental Tomb AppendixG	19	item-1-20_r000_c019.png	19.png
+iabbd01	Elemental Splitz AppendixH1	20	item-1-20_r000_c020.png	20.png
+iabbd02	Elemental Splitz AppendixH2	20	item-1-20_r000_c020.png	20.png
+iabbd03	Elemental Splitz AppendixH3	20	item-1-20_r000_c020.png	20.png
+iabbd04	Elemental Splitz AppendixH4	20	item-1-20_r000_c020.png	20.png
+iabbd05	Elemental Splitz AppendixH5	20	item-1-20_r000_c020.png	20.png
+iabbd06	Elemental Mind AppendixH1	20	item-1-20_r000_c020.png	20.png
+iabbd07	Elemental Mind AppendixH2	20	item-1-20_r000_c020.png	20.png
+iabbd08	Elemental Mind AppendixH3	20	item-1-20_r000_c020.png	20.png
+iabbd09	Elemental Mind AppendixH4	20	item-1-20_r000_c020.png	20.png
+iabbd10	Elemental Mind AppendixH5	20	item-1-20_r000_c020.png	20.png
+iabbd11	Elemental Tome AppendixH1	19	item-1-20_r000_c019.png	19.png
+iabbd12	Elemental Tome AppendixH2	19	item-1-20_r000_c019.png	19.png
+iabbd13	Elemental Tome AppendixH3	19	item-1-20_r000_c019.png	19.png
+iabbd14	Elemental Tome AppendixH4	19	item-1-20_r000_c019.png	19.png
+iabbd15	Elemental Tome AppendixH5	19	item-1-20_r000_c019.png	19.png
+iabbd16	KeeperSlayer Guard Appendix	20	item-1-20_r000_c020.png	20.png
+iabbd17	KeeperSlayer Guard Appendix	20	item-1-20_r000_c020.png	20.png
+iabbd18	KeeperSlayer Guard Appendix	20	item-1-20_r000_c020.png	20.png
+iabbd19	KeeperSlayer Courage Appendix	19	item-1-20_r000_c019.png	19.png
+iabbd20	KeeperSlayer Courage Appendix	19	item-1-20_r000_c019.png	19.png
+iabbd21	KeeperSlayer Courage Appendix	19	item-1-20_r000_c019.png	19.png
+iabbe01	Ancient Stamina  Necklace  A	188	item-1-20_r005_c028.png	188.png
+iabbe02	Ancient Stamina  Necklace  B	188	item-1-20_r005_c028.png	188.png
+iabbe03	Ancient Stamina  Necklace  C	188	item-1-20_r005_c028.png	188.png
+iabbe04	Ancient Stamina  Necklace  D	188	item-1-20_r005_c028.png	188.png
+iabbx16	Harvest Festival MoonRabit AppendixA	20	item-1-20_r000_c020.png	20.png
+iabbx17	Harvest Festival MoonRabit AppendixA	20	item-1-20_r000_c020.png	20.png
+iabbx18	Harvest Festival MoonRabit AppendixA	20	item-1-20_r000_c020.png	20.png
+iabbx19	Harvest Festival MoonRabit AppendixB	19	item-1-20_r000_c019.png	19.png
+iabbx20	Harvest Festival MoonRabit AppendixB	19	item-1-20_r000_c019.png	19.png
+iabbx21	Harvest Festival MoonRabit AppendixB	19	item-1-20_r000_c019.png	19.png
+iabhb01	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iabhb02	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iabhb03	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iabhb04	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iabhb05	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iabhb06	Vampiric Butcher's Necklace [No Trade]	170	item-1-20_r005_c010.png	170.png
+iabhd01	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iabhd02	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iabhd03	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iabhd04	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iabhd05	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iabhd06	Flame Predator's Necklace [No Trade]	169	item-1-20_r005_c009.png	169.png
+iabhs01	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iabhs02	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iabhs03	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iabhs04	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iabhs05	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iabhs06	Giant Mutant's Necklace [No Trade]	168	item-1-20_r005_c008.png	168.png
+iabht01	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iabht02	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iabht03	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iabht04	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iabht05	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iabht06	Stormknife Claw's Necklace [No Trade]	171	item-1-20_r005_c011.png	171.png
+iabka01	Solidly engraved Khan's Sentence	192	item-1-20_r006_c000.png	192.png
+iabka02	Fiercely engraved Khan's Sentence	192	item-1-20_r006_c000.png	192.png
+iabka03	Pliably engraved Sentence	192	item-1-20_r006_c000.png	192.png
+iabna01	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iabna02	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iabna03	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iabna04	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iabna05	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iabna06	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iabna07	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iabna08	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iabna09	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iabna10	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iabna11	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iabna12	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iabna13	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iabna14	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iabna15	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iabna16	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iabna17	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iabna18	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iabnw01	Starter Elemental Appendix	17	item-1-20_r000_c017.png	17.png
+iabnw02	Elemental Spirit Appendix [No Trade]	19	item-1-20_r000_c019.png	19.png
+iabnw03	Elemental Mind Appendix [No Trade]	19	item-1-20_r000_c019.png	19.png
+iabnw04	Elemental Tomb AppendixD [No Trade]	18	item-1-20_r000_c018.png	18.png
+iabnw05	Elemental Spirit Appendix [No Trade]	20	item-1-20_r000_c020.png	20.png
+iabnw06	Elemental Mind Appendix [No Trade]	20	item-1-20_r000_c020.png	20.png
+iabnw07	Elemental Tomb AppendixG [No Trade]	19	item-1-20_r000_c019.png	19.png
+iabnw08	Elemental Splitz AppendixH5 [No Trade]	20	item-1-20_r000_c020.png	20.png
+iabnw09	Elemental Mind AppendixH5 [No Trade]	20	item-1-20_r000_c020.png	20.png
+iabnw10	Elemental Tome AppendixH5 [No Trade]	19	item-1-20_r000_c019.png	19.png
+iabpa01	Worn Attack Necklace	147	item-1-20_r004_c019.png	147.png
+iabpa02	Worn Attack Necklace+1	147	item-1-20_r004_c019.png	147.png
+iabpa03	Worn Attack Necklace+2	147	item-1-20_r004_c019.png	147.png
+iabpa04	Worn Attack Necklace+3	147	item-1-20_r004_c019.png	147.png
+iabpa05	Worn Attack Necklace+4	147	item-1-20_r004_c019.png	147.png
+iabpa06	Worn Attack Necklace+5	147	item-1-20_r004_c019.png	147.png
+iabpa07	Worn Attack Necklace+6	147	item-1-20_r004_c019.png	147.png
+iabpa08	Worn Attack Necklace+7	147	item-1-20_r004_c019.png	147.png
+iabpa09	Worn Accuracy Necklace	148	item-1-20_r004_c020.png	148.png
+iabpa10	Worn Accuracy Necklace+1	148	item-1-20_r004_c020.png	148.png
+iabpa11	Worn Accuracy Necklace+2	148	item-1-20_r004_c020.png	148.png
+iabpa12	Worn Accuracy Necklace+3	148	item-1-20_r004_c020.png	148.png
+iabpa13	Worn Accuracy Necklace+4	148	item-1-20_r004_c020.png	148.png
+iabpa14	Worn Accuracy Necklace+5	148	item-1-20_r004_c020.png	148.png
+iabpa15	Worn Accuracy Necklace+6	148	item-1-20_r004_c020.png	148.png
+iabpa16	Worn Accuracy Necklace+7	148	item-1-20_r004_c020.png	148.png
+iabpa17	Worn Critical Necklace	123	item-1-20_r003_c027.png	123.png
+iabpa18	Worn Critical Necklace+1	123	item-1-20_r003_c027.png	123.png
+iabpa19	Worn Critical Necklace+2	123	item-1-20_r003_c027.png	123.png
+iabpa20	Worn Critical Necklace+3	123	item-1-20_r003_c027.png	123.png
+iabpa21	Worn Critical Necklace+4	123	item-1-20_r003_c027.png	123.png
+iabpa22	Worn Critical Necklace+5	123	item-1-20_r003_c027.png	123.png
+iabpa23	Worn Critical Necklace+6	123	item-1-20_r003_c027.png	123.png
+iabpa24	Worn Critical Necklace+7	123	item-1-20_r003_c027.png	123.png
+iabpa25	Worn Precision Necklace	160	item-1-20_r005_c000.png	160.png
+iabpa26	Worn Precision Necklace+1	160	item-1-20_r005_c000.png	160.png
+iabpa27	Worn Precision Necklace+2	160	item-1-20_r005_c000.png	160.png
+iabpa28	Worn Precision Necklace+3	160	item-1-20_r005_c000.png	160.png
+iabpa29	Worn Precision Necklace+4	160	item-1-20_r005_c000.png	160.png
+iabpa30	Worn Precision Necklace+5	160	item-1-20_r005_c000.png	160.png
+iabpa31	Worn Precision Necklace+6	160	item-1-20_r005_c000.png	160.png
+iabpa32	Worn Precision Necklace+7	160	item-1-20_r005_c000.png	160.png
+iabpb01	Polished Attack Necklace	147	item-1-20_r004_c019.png	147.png
+iabpb02	Polished Attack Necklace+1	147	item-1-20_r004_c019.png	147.png
+iabpb03	Polished Attack Necklace+2	147	item-1-20_r004_c019.png	147.png
+iabpb04	Polished Attack Necklace+3	147	item-1-20_r004_c019.png	147.png
+iabpb05	Polished Attack Necklace+4	147	item-1-20_r004_c019.png	147.png
+iabpb06	Polished Attack Necklace+5	147	item-1-20_r004_c019.png	147.png
+iabpb07	Polished Attack Necklace+6	147	item-1-20_r004_c019.png	147.png
+iabpb08	Polished Attack Necklace+7	147	item-1-20_r004_c019.png	147.png
+iabpb09	Polished Accuracy Necklace	148	item-1-20_r004_c020.png	148.png
+iabpb10	Polished Accuracy Necklace+1	148	item-1-20_r004_c020.png	148.png
+iabpb11	Polished Accuracy Necklace+2	148	item-1-20_r004_c020.png	148.png
+iabpb12	Polished Accuracy Necklace+3	148	item-1-20_r004_c020.png	148.png
+iabpb13	Polished Accuracy Necklace+4	148	item-1-20_r004_c020.png	148.png
+iabpb14	Polished Accuracy Necklace+5	148	item-1-20_r004_c020.png	148.png
+iabpb15	Polished Accuracy Necklace+6	148	item-1-20_r004_c020.png	148.png
+iabpb16	Polished Accuracy Necklace+7	148	item-1-20_r004_c020.png	148.png
+iabpb17	Polished Critical Necklace	123	item-1-20_r003_c027.png	123.png
+iabpb18	Polished Critical Necklace+1	123	item-1-20_r003_c027.png	123.png
+iabpb19	Polished Critical Necklace+2	123	item-1-20_r003_c027.png	123.png
+iabpb20	Polished Critical Necklace+3	123	item-1-20_r003_c027.png	123.png
+iabpb21	Polished Critical Necklace+4	123	item-1-20_r003_c027.png	123.png
+iabpb22	Polished Critical Necklace+5	123	item-1-20_r003_c027.png	123.png
+iabpb23	Polished Critical Necklace+6	123	item-1-20_r003_c027.png	123.png
+iabpb24	Polished Critical Necklace+7	123	item-1-20_r003_c027.png	123.png
+iabpb25	Polished Precision Necklace	160	item-1-20_r005_c000.png	160.png
+iabpb26	Polished Precision Necklace+1	160	item-1-20_r005_c000.png	160.png
+iabpb27	Polished Precision Necklace+2	160	item-1-20_r005_c000.png	160.png
+iabpb28	Polished Precision Necklace+3	160	item-1-20_r005_c000.png	160.png
+iabpb29	Polished Precision Necklace+4	160	item-1-20_r005_c000.png	160.png
+iabpb30	Polished Precision Necklace+5	160	item-1-20_r005_c000.png	160.png
+iabpb31	Polished Precision Necklace+6	160	item-1-20_r005_c000.png	160.png
+iabpb32	Polished Precision Necklace+7	160	item-1-20_r005_c000.png	160.png
+iabpc01	[PC Cafe Only] Amulet	205	item-1-20_r006_c013.png	205.png
+iabpc02	[PC Cafe Only] Amulet	206	item-1-20_r006_c014.png	206.png
+iabpc03	[PC Cafe Only] Amulet	207	item-1-20_r006_c015.png	207.png
+iacca01	Fire Stuff EarringA	21	item-1-20_r000_c021.png	21.png
+iacca02	Fire Stuff EarringB	21	item-1-20_r000_c021.png	21.png
+iacca03	Fire Stuff EarringC	21	item-1-20_r000_c021.png	21.png
+iacca04	Fire Stuff EarringD	21	item-1-20_r000_c021.png	21.png
+iacca05	Fire Stuff EarringE	21	item-1-20_r000_c021.png	21.png
+iacca06	Fire Stuff EarringF	21	item-1-20_r000_c021.png	21.png
+iacca07	Fire Stuff EarringG	21	item-1-20_r000_c021.png	21.png
+iacca08	Aqua Stuff EarringA	22	item-1-20_r000_c022.png	22.png
+iacca09	Aqua Stuff EarringB	22	item-1-20_r000_c022.png	22.png
+iacca10	Aqua Stuff EarringC	22	item-1-20_r000_c022.png	22.png
+iacca11	Aqua Stuff EarringD	22	item-1-20_r000_c022.png	22.png
+iacca12	Aqua Stuff EarringE	22	item-1-20_r000_c022.png	22.png
+iacca13	Aqua Stuff EarringF	22	item-1-20_r000_c022.png	22.png
+iacca14	Aqua Stuff EarringG	22	item-1-20_r000_c022.png	22.png
+iacca15	Tera Stuff EarringA	23	item-1-20_r000_c023.png	23.png
+iacca16	Tera Stuff EarringB	23	item-1-20_r000_c023.png	23.png
+iacca17	Tera Stuff EarringC	23	item-1-20_r000_c023.png	23.png
+iacca18	Tera Stuff EarringD	23	item-1-20_r000_c023.png	23.png
+iacca19	Tera Stuff EarringE	23	item-1-20_r000_c023.png	23.png
+iacca20	Tera Stuff EarringF	23	item-1-20_r000_c023.png	23.png
+iacca21	Tera Stuff EarringG	23	item-1-20_r000_c023.png	23.png
+iacca22	Wind Stuff EarringA	24	item-1-20_r000_c024.png	24.png
+iacca23	Wind Stuff EarringB	24	item-1-20_r000_c024.png	24.png
+iacca24	Wind Stuff EarringC	24	item-1-20_r000_c024.png	24.png
+iacca25	Wind Stuff EarringD	24	item-1-20_r000_c024.png	24.png
+iacca26	Wind Stuff EarringE	24	item-1-20_r000_c024.png	24.png
+iacca27	Wind Stuff EarringF	24	item-1-20_r000_c024.png	24.png
+iacca28	Wind Stuff EarringG	24	item-1-20_r000_c024.png	24.png
+iacca29	Fire Mild EarringA	25	item-1-20_r000_c025.png	25.png
+iacca30	Fire Mild EarringB	25	item-1-20_r000_c025.png	25.png
+iacca31	Fire Mild EarringC	25	item-1-20_r000_c025.png	25.png
+iacca32	Fire Mild EarringD	25	item-1-20_r000_c025.png	25.png
+iacca33	Fire Mild EarringE	25	item-1-20_r000_c025.png	25.png
+iacca34	Fire Mild EarringF	25	item-1-20_r000_c025.png	25.png
+iacca35	Fire Mild EarringG	25	item-1-20_r000_c025.png	25.png
+iacca36	Aqua Cus EarringA	30	item-1-20_r000_c030.png	30.png
+iacca37	Aqua Cus EarringB	30	item-1-20_r000_c030.png	30.png
+iacca38	Aqua Cus EarringC	30	item-1-20_r000_c030.png	30.png
+iacca39	Aqua Cus EarringD	30	item-1-20_r000_c030.png	30.png
+iacca40	Aqua Cus EarringE	30	item-1-20_r000_c030.png	30.png
+iacca41	Aqua Cus EarringF	30	item-1-20_r000_c030.png	30.png
+iacca42	Aqua Cus EarringG	30	item-1-20_r000_c030.png	30.png
+iacca43	Fire Cus EarringA	29	item-1-20_r000_c029.png	29.png
+iacca44	Fire Cus EarringB	29	item-1-20_r000_c029.png	29.png
+iacca45	Fire Cus EarringC	29	item-1-20_r000_c029.png	29.png
+iacca46	Fire Cus EarringD	29	item-1-20_r000_c029.png	29.png
+iacca47	Fire Cus EarringE	29	item-1-20_r000_c029.png	29.png
+iacca48	Fire Cus EarringF	29	item-1-20_r000_c029.png	29.png
+iacca49	Fire Cus EarringG	29	item-1-20_r000_c029.png	29.png
+iacca50	Fire Glow EarringA	37	item-1-20_r001_c005.png	37.png
+iacca51	Fire Glow EarringB	37	item-1-20_r001_c005.png	37.png
+iacca52	Fire Glow EarringC	37	item-1-20_r001_c005.png	37.png
+iacca53	Fire Glow EarringD	37	item-1-20_r001_c005.png	37.png
+iacca54	Fire Glow EarringE	37	item-1-20_r001_c005.png	37.png
+iacca55	Fire Glow EarringF	37	item-1-20_r001_c005.png	37.png
+iacca56	Fire Glow EarringG	37	item-1-20_r001_c005.png	37.png
+iacca57	Elemental Stuff Earring	37	item-1-20_r001_c005.png	37.png
+iacca58	Elemental Stuff Earring	40	item-1-20_r001_c008.png	40.png
+iacca59	Elemental Stuff Earring	39	item-1-20_r001_c007.png	39.png
+iacca60	Elemental Stuff Earring	38	item-1-20_r001_c006.png	38.png
+iacca61	Elemental Stuff Earring	37	item-1-20_r001_c005.png	37.png
+iacca62	Elemental Stuff Earring	40	item-1-20_r001_c008.png	40.png
+iacca63	Elemental Stuff Earring	39	item-1-20_r001_c007.png	39.png
+iacca64	Elemental Stuff Earring	38	item-1-20_r001_c006.png	38.png
+iacca65	Elemental Mild Earring	37	item-1-20_r001_c005.png	37.png
+iacca66	Elemental Mild Earring	40	item-1-20_r001_c008.png	40.png
+iacca67	Elemental Mild Earring	39	item-1-20_r001_c007.png	39.png
+iacca68	Elemental Mild Earring	38	item-1-20_r001_c006.png	38.png
+iacca69	Elemental Mild Earring	37	item-1-20_r001_c005.png	37.png
+iacca70	Elemental Mild Earring	40	item-1-20_r001_c008.png	40.png
+iacca71	Elemental Mild Earring	39	item-1-20_r001_c007.png	39.png
+iacca72	Elemental Mild Earring	38	item-1-20_r001_c006.png	38.png
+iacca73	Elemental Cus Earring	37	item-1-20_r001_c005.png	37.png
+iacca74	Elemental Cus Earring	40	item-1-20_r001_c008.png	40.png
+iacca75	Elemental Cus Earring	39	item-1-20_r001_c007.png	39.png
+iacca76	Elemental Cus Earring	38	item-1-20_r001_c006.png	38.png
+iacca77	Elemental Cus Earring	37	item-1-20_r001_c005.png	37.png
+iacca78	Elemental Cus Earring	40	item-1-20_r001_c008.png	40.png
+iacca79	Elemental Cus Earring	39	item-1-20_r001_c007.png	39.png
+iacca80	Elemental Cus Earring	38	item-1-20_r001_c006.png	38.png
+iacca81	Elemental Glow Earring	37	item-1-20_r001_c005.png	37.png
+iacca82	Elemental Glow Earring	40	item-1-20_r001_c008.png	40.png
+iacca83	Elemental Glow Earring	39	item-1-20_r001_c007.png	39.png
+iacca84	Elemental Glow Earring	38	item-1-20_r001_c006.png	38.png
+iacca85	Elemental Glow Earring	37	item-1-20_r001_c005.png	37.png
+iacca86	Elemental Glow Earring	40	item-1-20_r001_c008.png	40.png
+iacca87	Elemental Glow Earring	39	item-1-20_r001_c007.png	39.png
+iacca88	Elemental Glow Earring	38	item-1-20_r001_c006.png	38.png
+iacca89	Elemental Dan EarringA	37	item-1-20_r001_c005.png	37.png
+iacca90	Elemental Dan EarringB	40	item-1-20_r001_c008.png	40.png
+iacca91	Elemental Dan EarringC	39	item-1-20_r001_c007.png	39.png
+iacca92	Elemental Dan EarringD	38	item-1-20_r001_c006.png	38.png
+iacca93	Elemental Dan EarringE	37	item-1-20_r001_c005.png	37.png
+iacca94	Elemental Dan EarringF	40	item-1-20_r001_c008.png	40.png
+iacca95	Elemental Dan EarringG	39	item-1-20_r001_c007.png	39.png
+iacca96	Elemental Dan EarringH	38	item-1-20_r001_c006.png	38.png
+iacca97	Cora Earring97	146	item-1-20_r004_c018.png	146.png
+iacca98	Cora Earring98	147	item-1-20_r004_c019.png	147.png
+iacca99	Cora Earring99	148	item-1-20_r004_c020.png	148.png
+iaccd01	Elemental Mild EarringH11	38	item-1-20_r001_c006.png	38.png
+iaccd02	Elemental Mild EarringH21	38	item-1-20_r001_c006.png	38.png
+iaccd03	Elemental Mild EarringH31	38	item-1-20_r001_c006.png	38.png
+iaccd04	Elemental Mild EarringH41	38	item-1-20_r001_c006.png	38.png
+iaccd05	Elemental Mild EarringH51	38	item-1-20_r001_c006.png	38.png
+iaccd06	Elemental Mild EarringH12	38	item-1-20_r001_c006.png	38.png
+iaccd07	Elemental Mild EarringH22	38	item-1-20_r001_c006.png	38.png
+iaccd08	Elemental Mild EarringH32	38	item-1-20_r001_c006.png	38.png
+iaccd09	Elemental Mild EarringH42	38	item-1-20_r001_c006.png	38.png
+iaccd10	Elemental Mild EarringH52	38	item-1-20_r001_c006.png	38.png
+iaccd11	Elemental Mild EarringH13	38	item-1-20_r001_c006.png	38.png
+iaccd12	Elemental Mild EarringH23	38	item-1-20_r001_c006.png	38.png
+iaccd13	Elemental Mild EarringH33	38	item-1-20_r001_c006.png	38.png
+iaccd14	Elemental Mild EarringH43	38	item-1-20_r001_c006.png	38.png
+iaccd15	Elemental Mild EarringH53	38	item-1-20_r001_c006.png	38.png
+iaccd16	Elemental Mild EarringH14	38	item-1-20_r001_c006.png	38.png
+iaccd17	Elemental Mild EarringH24	38	item-1-20_r001_c006.png	38.png
+iaccd18	Elemental Mild EarringH34	38	item-1-20_r001_c006.png	38.png
+iaccd19	Elemental Mild EarringH44	38	item-1-20_r001_c006.png	38.png
+iaccd20	Elemental Mild EarringH54	38	item-1-20_r001_c006.png	38.png
+iaccd21	Elemental Mild EarringH15	38	item-1-20_r001_c006.png	38.png
+iaccd22	Elemental Mild EarringH25	38	item-1-20_r001_c006.png	38.png
+iaccd23	Elemental Mild EarringH35	38	item-1-20_r001_c006.png	38.png
+iaccd24	Elemental Mild EarringH45	38	item-1-20_r001_c006.png	38.png
+iaccd25	Elemental Mild EarringH55	38	item-1-20_r001_c006.png	38.png
+iaccd26	Elemental Curse EarringH11	38	item-1-20_r001_c006.png	38.png
+iaccd27	Elemental Curse EarringH21	38	item-1-20_r001_c006.png	38.png
+iaccd28	Elemental Curse EarringH31	38	item-1-20_r001_c006.png	38.png
+iaccd29	Elemental Curse EarringH41	38	item-1-20_r001_c006.png	38.png
+iaccd30	Elemental Curse EarringH51	38	item-1-20_r001_c006.png	38.png
+iaccd31	Elemental Curse EarringH12	38	item-1-20_r001_c006.png	38.png
+iaccd32	Elemental Curse EarringH22	38	item-1-20_r001_c006.png	38.png
+iaccd33	Elemental Curse EarringH32	38	item-1-20_r001_c006.png	38.png
+iaccd34	Elemental Curse EarringH42	38	item-1-20_r001_c006.png	38.png
+iaccd35	Elemental Curse EarringH52	38	item-1-20_r001_c006.png	38.png
+iaccd36	Elemental Curse EarringH13	38	item-1-20_r001_c006.png	38.png
+iaccd37	Elemental Curse EarringH23	38	item-1-20_r001_c006.png	38.png
+iaccd38	Elemental Curse EarringH33	38	item-1-20_r001_c006.png	38.png
+iaccd39	Elemental Curse EarringH43	38	item-1-20_r001_c006.png	38.png
+iaccd40	Elemental Curse EarringH53	38	item-1-20_r001_c006.png	38.png
+iaccd41	Elemental Curse EarringH14	38	item-1-20_r001_c006.png	38.png
+iaccd42	Elemental Curse EarringH24	38	item-1-20_r001_c006.png	38.png
+iaccd43	Elemental Curse EarringH34	38	item-1-20_r001_c006.png	38.png
+iaccd44	Elemental Curse EarringH44	38	item-1-20_r001_c006.png	38.png
+iaccd45	Elemental Curse EarringH54	38	item-1-20_r001_c006.png	38.png
+iaccd46	Elemental Curse EarringH15	38	item-1-20_r001_c006.png	38.png
+iaccd47	Elemental Curse EarringH25	38	item-1-20_r001_c006.png	38.png
+iaccd48	Elemental Curse EarringH35	38	item-1-20_r001_c006.png	38.png
+iaccd49	Elemental Curse EarringH45	38	item-1-20_r001_c006.png	38.png
+iaccd50	Elemental Curse EarringH55	38	item-1-20_r001_c006.png	38.png
+iaccd51	Elemental Glow EarringH1	38	item-1-20_r001_c006.png	38.png
+iaccd52	Elemental Glow EarringH2	38	item-1-20_r001_c006.png	38.png
+iaccd53	Elemental Glow EarringH3	38	item-1-20_r001_c006.png	38.png
+iaccd54	Elemental Glow EarringH4	38	item-1-20_r001_c006.png	38.png
+iaccd55	Elemental Glow EarringH5	38	item-1-20_r001_c006.png	38.png
+iaccd56	Elemental Den EarringH11	38	item-1-20_r001_c006.png	38.png
+iaccd57	Elemental Den EarringH21	38	item-1-20_r001_c006.png	38.png
+iaccd58	Elemental Den EarringH31	38	item-1-20_r001_c006.png	38.png
+iaccd59	Elemental Den EarringH41	38	item-1-20_r001_c006.png	38.png
+iaccd60	Elemental Den EarringH51	38	item-1-20_r001_c006.png	38.png
+iaccd61	Elemental Den EarringH12	38	item-1-20_r001_c006.png	38.png
+iaccd62	Elemental Den EarringH22	38	item-1-20_r001_c006.png	38.png
+iaccd63	Elemental Den EarringH32	38	item-1-20_r001_c006.png	38.png
+iaccd64	Elemental Den EarringH42	38	item-1-20_r001_c006.png	38.png
+iaccd65	Elemental Den EarringH52	38	item-1-20_r001_c006.png	38.png
+iaccd66	Elemental Den EarringH13	38	item-1-20_r001_c006.png	38.png
+iaccd67	Elemental Den EarringH23	38	item-1-20_r001_c006.png	38.png
+iaccd68	Elemental Den EarringH33	38	item-1-20_r001_c006.png	38.png
+iaccd69	Elemental Den EarringH43	38	item-1-20_r001_c006.png	38.png
+iaccd70	Elemental Den EarringH53	38	item-1-20_r001_c006.png	38.png
+iaccd71	Elemental Den EarringH14	38	item-1-20_r001_c006.png	38.png
+iaccd72	Elemental Den EarringH24	38	item-1-20_r001_c006.png	38.png
+iaccd73	Elemental Den EarringH34	38	item-1-20_r001_c006.png	38.png
+iaccd74	Elemental Den EarringH44	38	item-1-20_r001_c006.png	38.png
+iaccd75	Elemental Den EarringH54	38	item-1-20_r001_c006.png	38.png
+iaccd76	Elemental Den EarringH15	38	item-1-20_r001_c006.png	38.png
+iaccd77	Elemental Den EarringH25	38	item-1-20_r001_c006.png	38.png
+iaccd78	Elemental Den EarringH35	38	item-1-20_r001_c006.png	38.png
+iaccd79	Elemental Den EarringH45	38	item-1-20_r001_c006.png	38.png
+iaccd80	Elemental Den EarringH55	38	item-1-20_r001_c006.png	38.png
+iaccd81	KeeperSlayer Charge Earring	38	item-1-20_r001_c006.png	38.png
+iaccd82	KeeperSlayer Charge Earring	38	item-1-20_r001_c006.png	38.png
+iaccd83	KeeperSlayer Charge Earring	38	item-1-20_r001_c006.png	38.png
+iacce01	Ancient Stamina  Earring  A	160	item-1-20_r005_c000.png	160.png
+iacce02	Ancient Stamina  Earring  B	160	item-1-20_r005_c000.png	160.png
+iacce03	Ancient Stamina  Earring  C	160	item-1-20_r005_c000.png	160.png
+iacce04	Ancient Stamina  Earring  D	160	item-1-20_r005_c000.png	160.png
+iaccx81	Harvest Festival MoonRabit Earring	38	item-1-20_r001_c006.png	38.png
+iaccx82	Harvest Festival MoonRabit Earring	38	item-1-20_r001_c006.png	38.png
+iaccx83	Harvest Festival MoonRabit Earring	38	item-1-20_r001_c006.png	38.png
+iacda01	Nightwalker  Earring <50M-type>	146	item-1-20_r004_c018.png	146.png
+iacda02	Nightwalker  Earring <50R-type>	147	item-1-20_r004_c019.png	147.png
+iacda03	Nightwalker  Earring <50F-type>	148	item-1-20_r004_c020.png	148.png
+iacda04	Nightwalker  Earring <55M-type>	146	item-1-20_r004_c018.png	146.png
+iacda05	Nightwalker  Earring <55R-type>	147	item-1-20_r004_c019.png	147.png
+iacda06	Nightwalker  Earring <55F-type>	148	item-1-20_r004_c020.png	148.png
+iacev01	Winner's EarringA	161	item-1-20_r005_c001.png	161.png
+iacev02	Winner's EarringB	161	item-1-20_r005_c001.png	161.png
+iachb01	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iachb02	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iachb03	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iachb04	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iachb05	Vampiric Butcher's Necklace	170	item-1-20_r005_c010.png	170.png
+iachb06	Vampiric Butcher's Necklace [No Trade]	170	item-1-20_r005_c010.png	170.png
+iachd01	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iachd02	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iachd03	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iachd04	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iachd05	Flame Predator's Necklace	169	item-1-20_r005_c009.png	169.png
+iachd06	Flame Predator's Necklace [No Trade]	169	item-1-20_r005_c009.png	169.png
+iachr01	Christmas Elemental Amulet1	133	item-1-20_r004_c005.png	133.png
+iachr02	Christmas Elemental Amulet2	134	item-1-20_r004_c006.png	134.png
+iachr03	Christmas Elemental Amulet3	135	item-1-20_r004_c007.png	135.png
+iachr04	Christmas Elemental Amulet4	136	item-1-20_r004_c008.png	136.png
+iachr05	Christmas Elemental Amulet5	137	item-1-20_r004_c009.png	137.png
+iachr06	Christmas Elemental Amulet6	138	item-1-20_r004_c010.png	138.png
+iachs01	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iachs02	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iachs03	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iachs04	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iachs05	Giant Mutant's Necklace	168	item-1-20_r005_c008.png	168.png
+iachs06	Giant Mutant's Necklace [No Trade]	168	item-1-20_r005_c008.png	168.png
+iacht01	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iacht02	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iacht03	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iacht04	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iacht05	Stormknife Claw's Necklace	171	item-1-20_r005_c011.png	171.png
+iacht06	Stormknife Claw's Necklace [No Trade]	171	item-1-20_r005_c011.png	171.png
+iacka01	Solidly engraved Khan's Sentence	192	item-1-20_r006_c000.png	192.png
+iacka02	Fiercely engraved Khan's Sentence	192	item-1-20_r006_c000.png	192.png
+iacna01	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iacna02	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iacna03	Starved Beast's Earring	172	item-1-20_r005_c012.png	172.png
+iacna04	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iacna05	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iacna06	Violent Wild's Earring	173	item-1-20_r005_c013.png	173.png
+iacna07	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iacna08	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iacna09	Fluctuating Beast Vital's Earring	174	item-1-20_r005_c014.png	174.png
+iacna10	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iacna11	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iacna12	Outcasted Marauder's Earring	175	item-1-20_r005_c015.png	175.png
+iacna13	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iacna14	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iacna15	Liberated Outcast's Earring	176	item-1-20_r005_c016.png	176.png
+iacna16	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iacna17	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iacna18	Dead Outcast's Earring	177	item-1-20_r005_c017.png	177.png
+iacnw01	Starter Elemental Earring	37	item-1-20_r001_c005.png	37.png
+iacnw02	Elemental Mild Earring [No Trade]	39	item-1-20_r001_c007.png	39.png
+iacnw03	Elemental Cus Earring [No Trade]	39	item-1-20_r001_c007.png	39.png
+iacnw04	Elemental Dan EarringG [No Trade]	39	item-1-20_r001_c007.png	39.png
+iacnw05	Elemental Mild Earring [No Trade]	38	item-1-20_r001_c006.png	38.png
+iacnw06	Elemental Cus Earring [No Trade]	38	item-1-20_r001_c006.png	38.png
+iacnw07	Elemental Dan EarringH [No Trade]	38	item-1-20_r001_c006.png	38.png
+iacnw08	Elemental Mild EarringH55 [No Trade]	38	item-1-20_r001_c006.png	38.png
+iacnw09	Elemental Curse EarringH55 [No Trade]	38	item-1-20_r001_c006.png	38.png
+iacnw10	Elemental Den EarringH55 [No Trade]	38	item-1-20_r001_c006.png	38.png
+iacol01	2008 Beijing Olympic Commemoration Medal	214	item-1-20_r006_c022.png	214.png
+iacol02	2008 Beijing Olympic Commemoration Medal	214	item-1-20_r006_c022.png	214.png
+iacpc01	[PC Cafe Only] Amulet	208	item-1-20_r006_c016.png	208.png
+iacpc02	[PC Cafe Only] Amulet	209	item-1-20_r006_c017.png	209.png
+iacpc03	[PC Cafe Only] Amulet	210	item-1-20_r006_c018.png	210.png
+iacsa01	Beginners Amulet	158	item-1-20_r004_c030.png	158.png
+iacsa02	AmuletA of Middle Class	216	item-1-20_r006_c024.png	216.png
+iacsa03	AmuletB of Middle Class	216	item-1-20_r006_c024.png	216.png
+iacsa04	Beginners Amulet	158	item-1-20_r004_c030.png	158.png
+iacsa05	1	153	item-1-20_r004_c025.png	153.png
+iacsa06	1	153	item-1-20_r004_c025.png	153.png
+iacsa07	1	153	item-1-20_r004_c025.png	153.png
+iacsa08	1	195	item-1-20_r006_c003.png	195.png
+iacsa09	Beginner Talisman	123	item-1-20_r003_c027.png	123.png
+iacsa10	Selwin Talisman	172	item-1-20_r005_c012.png	172.png
+iacsa11	Selwin Talisman	148	item-1-20_r004_c020.png	148.png
+iacsa13	Intermediate TalismanA 7 [Cash]	216	item-1-20_r006_c024.png	216.png
+iacsa14	Intermediate TalismanB 7 [Cash]	216	item-1-20_r006_c024.png	216.png
+iacsa15	Beginner Talisman 7 [Cash]	158	item-1-20_r004_c030.png	158.png
+iacsa16	Translation	134	item-1-20_r004_c006.png	134.png
+iacsa17	Intermediate Talisman C	216	item-1-20_r006_c024.png	216.png
+iacsa18	Intermediate Talisman D	216	item-1-20_r006_c024.png	216.png
+iacsa19	Intermediate Talisman C	216	item-1-20_r006_c024.png	216.png
+iacsa20	Intermediate Talisman D	216	item-1-20_r006_c024.png	216.png
+iacsa21	Time  Earring 	137	item-1-20_r004_c009.png	137.png
+iacsa22	Time  Talisman	146	item-1-20_r004_c018.png	146.png
+iacsa23	Time  Earring [12 Hours]	137	item-1-20_r004_c009.png	137.png
+iacsa24	Time  Talisman[12 Hours]	146	item-1-20_r004_c018.png	146.png
+iadaa01	Ancient Normal Headset A	147	item-1-20_r004_c019.png	147.png
+iadaa02	Ancient Pliant Headset A	148	item-1-20_r004_c020.png	148.png
+iadaa03	Ancient Hue Headset A	123	item-1-20_r003_c027.png	123.png
+iadaa04	Ancient Power Headset A	160	item-1-20_r005_c000.png	160.png
+iadaa05	Ancient Mighty Headset A	188	item-1-20_r005_c028.png	188.png
+iadaa06	Ancient Normal Headset B	147	item-1-20_r004_c019.png	147.png
+iadaa07	Ancient Pliant Headset B	148	item-1-20_r004_c020.png	148.png
+iadaa08	Ancient Hue Headset B	123	item-1-20_r003_c027.png	123.png
+iadaa09	Ancient Power Headset B	160	item-1-20_r005_c000.png	160.png
+iadaa10	Ancient Mighty Headset B	188	item-1-20_r005_c028.png	188.png
+iadaa11	Ancient Normal Headset C	147	item-1-20_r004_c019.png	147.png
+iadaa12	Ancient Pliant Headset C	148	item-1-20_r004_c020.png	148.png
+iadaa13	Ancient Hue Headset C	123	item-1-20_r003_c027.png	123.png
+iadaa14	Ancient Power Headset C	160	item-1-20_r005_c000.png	160.png
+iadaa15	Ancient Mighty Headset C	188	item-1-20_r005_c028.png	188.png
+iadaa16	Ancient Normal Headset D	147	item-1-20_r004_c019.png	147.png
+iadaa17	Ancient Pliant Headset D	148	item-1-20_r004_c020.png	148.png
+iadaa18	Ancient Hue Headset D	123	item-1-20_r003_c027.png	123.png
+iadaa19	Ancient Power Headset D	160	item-1-20_r005_c000.png	160.png
+iadaa20	Ancient Mighty Headset D	188	item-1-20_r005_c028.png	188.png
+iadaa21	Ancient Normal Headset E	147	item-1-20_r004_c019.png	147.png
+iadaa22	Ancient Pliant Headset E	148	item-1-20_r004_c020.png	148.png
+iadaa23	Ancient Hue Headset E	123	item-1-20_r003_c027.png	123.png
+iadaa24	Ancient Power Headset E	160	item-1-20_r005_c000.png	160.png
+iadaa25	Ancient Mighty Headset E	188	item-1-20_r005_c028.png	188.png
+iadaa26	Ancient Normal Headset F	147	item-1-20_r004_c019.png	147.png
+iadaa27	Ancient Pliant Headset F	148	item-1-20_r004_c020.png	148.png
+iadaa28	Ancient Hue Headset F	123	item-1-20_r003_c027.png	123.png
+iadaa29	Ancient Power Headset F	160	item-1-20_r005_c000.png	160.png
+iadaa30	Ancient Mighty Headset F	188	item-1-20_r005_c028.png	188.png
+iadaa31	Ancient Normal Headset G	147	item-1-20_r004_c019.png	147.png
+iadaa32	Ancient Pliant Headset G	148	item-1-20_r004_c020.png	148.png
+iadaa33	Ancient Hue Headset G	123	item-1-20_r003_c027.png	123.png
+iadaa34	Ancient Power Headset G	160	item-1-20_r005_c000.png	160.png
+iadaa35	Ancient Mighty Headset G	188	item-1-20_r005_c028.png	188.png
+iadaa36	Ancient Normal Headset H	147	item-1-20_r004_c019.png	147.png
+iadaa37	Ancient Pliant Headset H	148	item-1-20_r004_c020.png	148.png
+iadaa38	Ancient Hue Headset H	123	item-1-20_r003_c027.png	123.png
+iadaa39	Ancient Power Headset H	160	item-1-20_r005_c000.png	160.png
+iadaa40	Ancient Mighty Headset H	188	item-1-20_r005_c028.png	188.png
+iadaa41	Ancient Normal Headset I	147	item-1-20_r004_c019.png	147.png
+iadaa42	Ancient Pliant Headset I	148	item-1-20_r004_c020.png	148.png
+iadaa43	Ancient Hue Headset I	123	item-1-20_r003_c027.png	123.png
+iadaa44	Ancient Power Headset I	160	item-1-20_r005_c000.png	160.png
+iadaa45	Ancient Mighty Headset I	188	item-1-20_r005_c028.png	188.png
+iadaa46	Ancient Normal Headset J	147	item-1-20_r004_c019.png	147.png
+iadaa47	Ancient Pliant Headset J	148	item-1-20_r004_c020.png	148.png
+iadaa48	Ancient Hue Headset J	123	item-1-20_r003_c027.png	123.png
+iadaa49	Ancient Power Headset J	160	item-1-20_r005_c000.png	160.png
+iadaa50	Ancient Mighty Headset J	188	item-1-20_r005_c028.png	188.png
+iadaa51	Ancient Normal Headset K	147	item-1-20_r004_c019.png	147.png
+iadaa52	Ancient Pliant Headset K	148	item-1-20_r004_c020.png	148.png
+iadaa53	Ancient Hue Headset K	123	item-1-20_r003_c027.png	123.png
+iadaa54	Ancient Power Headset K	160	item-1-20_r005_c000.png	160.png
+iadaa55	Ancient Mighty Headset K	188	item-1-20_r005_c028.png	188.png
+iadaa56	Ancient Normal Headset L	147	item-1-20_r004_c019.png	147.png
+iadaa57	Ancient Pliant Headset L	148	item-1-20_r004_c020.png	148.png
+iadaa58	Ancient Hue Headset L	123	item-1-20_r003_c027.png	123.png
+iadaa59	Ancient Power Headset L	160	item-1-20_r005_c000.png	160.png
+iadaa60	Ancient Mighty Headset L	188	item-1-20_r005_c028.png	188.png
+iadaa61	Ancient Normal Headset M	147	item-1-20_r004_c019.png	147.png
+iadaa62	Ancient Pliant Headset M	148	item-1-20_r004_c020.png	148.png
+iadaa63	Ancient Hue Headset M	123	item-1-20_r003_c027.png	123.png
+iadaa64	Ancient Power Headset M	160	item-1-20_r005_c000.png	160.png
+iadaa65	Ancient Mighty Headset M	188	item-1-20_r005_c028.png	188.png
+iadaa66	Ancient Normal Headset N	147	item-1-20_r004_c019.png	147.png
+iadaa67	Ancient Pliant Headset N	148	item-1-20_r004_c020.png	148.png
+iadaa68	Ancient Hue Headset N	123	item-1-20_r003_c027.png	123.png
+iadaa69	Ancient Power Headset N	160	item-1-20_r005_c000.png	160.png
+iadaa70	Ancient Mighty Headset N	188	item-1-20_r005_c028.png	188.png
+iadaa71	Ancient Normal Headset O	147	item-1-20_r004_c019.png	147.png
+iadaa72	Ancient Pliant Headset O	148	item-1-20_r004_c020.png	148.png
+iadaa73	Ancient Hue Headset O	123	item-1-20_r003_c027.png	123.png
+iadaa74	Ancient Power Headset O	160	item-1-20_r005_c000.png	160.png
+iadaa75	Ancient Mighty Headset O	188	item-1-20_r005_c028.png	188.png
+iadab01	Ancient Partial Appendix A	147	item-1-20_r004_c019.png	147.png
+iadab02	Ancient Spirit Appendix A	148	item-1-20_r004_c020.png	148.png
+iadab03	Ancient Mind Appendix A	123	item-1-20_r003_c027.png	123.png
+iadab04	Ancient Elle Appendix A	160	item-1-20_r005_c000.png	160.png
+iadab05	Ancient Tome Appendix A	188	item-1-20_r005_c028.png	188.png
+iadab06	Ancient Partial Appendix B	147	item-1-20_r004_c019.png	147.png
+iadab07	Ancient Spirit Appendix B	148	item-1-20_r004_c020.png	148.png
+iadab08	Ancient Mind Appendix B	123	item-1-20_r003_c027.png	123.png
+iadab09	Ancient Elle Appendix B	160	item-1-20_r005_c000.png	160.png
+iadab10	Ancient Tome Appendix B	188	item-1-20_r005_c028.png	188.png
+iadab11	Ancient Partial Appendix C	147	item-1-20_r004_c019.png	147.png
+iadab12	Ancient Spirit Appendix C	148	item-1-20_r004_c020.png	148.png
+iadab13	Ancient Mind Appendix C	123	item-1-20_r003_c027.png	123.png
+iadab14	Ancient Elle Appendix C	160	item-1-20_r005_c000.png	160.png
+iadab15	Ancient Tome Appendix C	188	item-1-20_r005_c028.png	188.png
+iadab16	Ancient Partial Appendix D	147	item-1-20_r004_c019.png	147.png
+iadab17	Ancient Spirit Appendix D	148	item-1-20_r004_c020.png	148.png
+iadab18	Ancient Mind Appendix D	123	item-1-20_r003_c027.png	123.png
+iadab19	Ancient Elle Appendix D	160	item-1-20_r005_c000.png	160.png
+iadab20	Ancient Tome Appendix D	188	item-1-20_r005_c028.png	188.png
+iadab21	Ancient Partial Appendix E	147	item-1-20_r004_c019.png	147.png
+iadab22	Ancient Spirit Appendix E	148	item-1-20_r004_c020.png	148.png
+iadab23	Ancient Mind Appendix E	123	item-1-20_r003_c027.png	123.png
+iadab24	Ancient Elle Appendix E	160	item-1-20_r005_c000.png	160.png
+iadab25	Ancient Tome Appendix E	188	item-1-20_r005_c028.png	188.png
+iadab26	Ancient Partial Appendix F	147	item-1-20_r004_c019.png	147.png
+iadab27	Ancient Spirit Appendix F	148	item-1-20_r004_c020.png	148.png
+iadab28	Ancient Mind Appendix F	123	item-1-20_r003_c027.png	123.png
+iadab29	Ancient Elle Appendix F	160	item-1-20_r005_c000.png	160.png
+iadab30	Ancient Tome Appendix F	188	item-1-20_r005_c028.png	188.png
+iadab31	Ancient Partial Appendix G	147	item-1-20_r004_c019.png	147.png
+iadab32	Ancient Spirit Appendix G	148	item-1-20_r004_c020.png	148.png
+iadab33	Ancient Mind Appendix G	123	item-1-20_r003_c027.png	123.png
+iadab34	Ancient Elle Appendix G	160	item-1-20_r005_c000.png	160.png
+iadab35	Ancient Tome Appendix G	188	item-1-20_r005_c028.png	188.png
+iadab36	Ancient Partial Appendix H	147	item-1-20_r004_c019.png	147.png
+iadab37	Ancient Spirit Appendix H	148	item-1-20_r004_c020.png	148.png
+iadab38	Ancient Mind Appendix H	123	item-1-20_r003_c027.png	123.png
+iadab39	Ancient Elle Appendix H	160	item-1-20_r005_c000.png	160.png
+iadab40	Ancient Tome Appendix H	188	item-1-20_r005_c028.png	188.png
+iadab41	Ancient Partial Appendix I	147	item-1-20_r004_c019.png	147.png
+iadab42	Ancient Spirit Appendix I	148	item-1-20_r004_c020.png	148.png
+iadab43	Ancient Mind Appendix I	123	item-1-20_r003_c027.png	123.png
+iadab44	Ancient Elle Appendix I	160	item-1-20_r005_c000.png	160.png
+iadab45	Ancient Tome Appendix I	188	item-1-20_r005_c028.png	188.png
+iadab46	Ancient Partial Appendix J	147	item-1-20_r004_c019.png	147.png
+iadab47	Ancient Spirit Appendix J	148	item-1-20_r004_c020.png	148.png
+iadab48	Ancient Mind Appendix J	123	item-1-20_r003_c027.png	123.png
+iadab49	Ancient Elle Appendix J	160	item-1-20_r005_c000.png	160.png
+iadab50	Ancient Tome Appendix J	188	item-1-20_r005_c028.png	188.png
+iadab51	Ancient Partial Appendix K	147	item-1-20_r004_c019.png	147.png
+iadab52	Ancient Spirit Appendix K	148	item-1-20_r004_c020.png	148.png
+iadab53	Ancient Mind Appendix K	123	item-1-20_r003_c027.png	123.png
+iadab54	Ancient Elle Appendix K	160	item-1-20_r005_c000.png	160.png
+iadab55	Ancient Tome Appendix K	188	item-1-20_r005_c028.png	188.png
+iadab56	Ancient Partial Appendix L	147	item-1-20_r004_c019.png	147.png
+iadab57	Ancient Spirit Appendix L	148	item-1-20_r004_c020.png	148.png
+iadab58	Ancient Mind Appendix L	123	item-1-20_r003_c027.png	123.png
+iadab59	Ancient Elle Appendix L	160	item-1-20_r005_c000.png	160.png
+iadab60	Ancient Tome Appendix L	188	item-1-20_r005_c028.png	188.png
+iadab61	Ancient Partial Appendix M	147	item-1-20_r004_c019.png	147.png
+iadab62	Ancient Spirit Appendix M	148	item-1-20_r004_c020.png	148.png
+iadab63	Ancient Mind Appendix M	123	item-1-20_r003_c027.png	123.png
+iadab64	Ancient Elle Appendix M	160	item-1-20_r005_c000.png	160.png
+iadab65	Ancient Tome Appendix M	188	item-1-20_r005_c028.png	188.png
+iadab66	Ancient Partial Appendix N	147	item-1-20_r004_c019.png	147.png
+iadab67	Ancient Spirit Appendix N	148	item-1-20_r004_c020.png	148.png
+iadab68	Ancient Mind Appendix N	123	item-1-20_r003_c027.png	123.png
+iadab69	Ancient Elle Appendix N	160	item-1-20_r005_c000.png	160.png
+iadab70	Ancient Tome Appendix N	188	item-1-20_r005_c028.png	188.png
+iadab71	Ancient Partial Appendix O	147	item-1-20_r004_c019.png	147.png
+iadab72	Ancient Spirit Appendix O	148	item-1-20_r004_c020.png	148.png
+iadab73	Ancient Mind Appendix O	123	item-1-20_r003_c027.png	123.png
+iadab74	Ancient Elle Appendix O	160	item-1-20_r005_c000.png	160.png
+iadab75	Ancient Tome Appendix O	188	item-1-20_r005_c028.png	188.png
+iadac01	Ancient Stuffed Earring A	147	item-1-20_r004_c019.png	147.png
+iadac02	Ancient Mild Earring A	148	item-1-20_r004_c020.png	148.png
+iadac03	Ancient Cursed Earring A	123	item-1-20_r003_c027.png	123.png
+iadac04	Ancient Glowing Earring A	160	item-1-20_r005_c000.png	160.png
+iadac05	Ancient Den Earring A	188	item-1-20_r005_c028.png	188.png
+iadac06	Ancient Stuffed Earring B	147	item-1-20_r004_c019.png	147.png
+iadac07	Ancient Mild Earring B	148	item-1-20_r004_c020.png	148.png
+iadac08	Ancient Cursed Earring B	123	item-1-20_r003_c027.png	123.png
+iadac09	Ancient Glowing Earring B	160	item-1-20_r005_c000.png	160.png
+iadac10	Ancient Den Earring B	188	item-1-20_r005_c028.png	188.png
+iadac11	Ancient Stuffed Earring C	147	item-1-20_r004_c019.png	147.png
+iadac12	Ancient Mild Earring C	148	item-1-20_r004_c020.png	148.png
+iadac13	Ancient Cursed Earring C	123	item-1-20_r003_c027.png	123.png
+iadac14	Ancient Glowing Earring C	160	item-1-20_r005_c000.png	160.png
+iadac15	Ancient Den Earring C	188	item-1-20_r005_c028.png	188.png
+iadac16	Ancient Stuffed Earring D	147	item-1-20_r004_c019.png	147.png
+iadac17	Ancient Mild Earring D	148	item-1-20_r004_c020.png	148.png
+iadac18	Ancient Cursed Earring D	123	item-1-20_r003_c027.png	123.png
+iadac19	Ancient Glowing Earring D	160	item-1-20_r005_c000.png	160.png
+iadac20	Ancient Den Earring D	188	item-1-20_r005_c028.png	188.png
+iadac21	Ancient Stuffed Earring E	147	item-1-20_r004_c019.png	147.png
+iadac22	Ancient Mild Earring E	148	item-1-20_r004_c020.png	148.png
+iadac23	Ancient Cursed Earring E	123	item-1-20_r003_c027.png	123.png
+iadac24	Ancient Glowing Earring E	160	item-1-20_r005_c000.png	160.png
+iadac25	Ancient Den Earring E	188	item-1-20_r005_c028.png	188.png
+iadac26	Ancient Stuffed Earring F	147	item-1-20_r004_c019.png	147.png
+iadac27	Ancient Mild Earring F	148	item-1-20_r004_c020.png	148.png
+iadac28	Ancient Cursed Earring F	123	item-1-20_r003_c027.png	123.png
+iadac29	Ancient Glowing Earring F	160	item-1-20_r005_c000.png	160.png
+iadac30	Ancient Den Earring F	188	item-1-20_r005_c028.png	188.png
+iadac31	Ancient Stuffed Earring G	147	item-1-20_r004_c019.png	147.png
+iadac32	Ancient Mild Earring G	148	item-1-20_r004_c020.png	148.png
+iadac33	Ancient Cursed Earring G	123	item-1-20_r003_c027.png	123.png
+iadac34	Ancient Glowing Earring G	160	item-1-20_r005_c000.png	160.png
+iadac35	Ancient Den Earring G	188	item-1-20_r005_c028.png	188.png
+iadac36	Ancient Stuffed Earring H	147	item-1-20_r004_c019.png	147.png
+iadac37	Ancient Mild Earring H	148	item-1-20_r004_c020.png	148.png
+iadac38	Ancient Cursed Earring H	123	item-1-20_r003_c027.png	123.png
+iadac39	Ancient Glowing Earring H	160	item-1-20_r005_c000.png	160.png
+iadac40	Ancient Den Earring H	188	item-1-20_r005_c028.png	188.png
+iadac41	Ancient Stuffed Earring I	147	item-1-20_r004_c019.png	147.png
+iadac42	Ancient Mild Earring I	148	item-1-20_r004_c020.png	148.png
+iadac43	Ancient Cursed Earring I	123	item-1-20_r003_c027.png	123.png
+iadac44	Ancient Glowing Earring I	160	item-1-20_r005_c000.png	160.png
+iadac45	Ancient Den Earring I	188	item-1-20_r005_c028.png	188.png
+iadac46	Ancient Stuffed Earring J	147	item-1-20_r004_c019.png	147.png
+iadac47	Ancient Mild Earring J	148	item-1-20_r004_c020.png	148.png
+iadac48	Ancient Cursed Earring J	123	item-1-20_r003_c027.png	123.png
+iadac49	Ancient Glowing Earring J	160	item-1-20_r005_c000.png	160.png
+iadac50	Ancient Den Earring J	188	item-1-20_r005_c028.png	188.png
+iadac51	Ancient Stuffed Earring K	147	item-1-20_r004_c019.png	147.png
+iadac52	Ancient Mild Earring K	148	item-1-20_r004_c020.png	148.png
+iadac53	Ancient Cursed Earring K	123	item-1-20_r003_c027.png	123.png
+iadac54	Ancient Glowing Earring K	160	item-1-20_r005_c000.png	160.png
+iadac55	Ancient Den Earring K	188	item-1-20_r005_c028.png	188.png
+iadac56	Ancient Stuffed Earring L	147	item-1-20_r004_c019.png	147.png
+iadac57	Ancient Mild Earring L	148	item-1-20_r004_c020.png	148.png
+iadac58	Ancient Cursed Earring L	123	item-1-20_r003_c027.png	123.png
+iadac59	Ancient Glowing Earring L	160	item-1-20_r005_c000.png	160.png
+iadac60	Ancient Den Earring L	188	item-1-20_r005_c028.png	188.png
+iadac61	Ancient Stuffed Earring M	147	item-1-20_r004_c019.png	147.png
+iadac62	Ancient Mild Earring M	148	item-1-20_r004_c020.png	148.png
+iadac63	Ancient Cursed Earring M	123	item-1-20_r003_c027.png	123.png
+iadac64	Ancient Glowing Earring M	160	item-1-20_r005_c000.png	160.png
+iadac65	Ancient Den Earring M	188	item-1-20_r005_c028.png	188.png
+iadac66	Ancient Stuffed Earring N	147	item-1-20_r004_c019.png	147.png
+iadac67	Ancient Mild Earring N	148	item-1-20_r004_c020.png	148.png
+iadac68	Ancient Cursed Earring N	123	item-1-20_r003_c027.png	123.png
+iadac69	Ancient Glowing Earring N	160	item-1-20_r005_c000.png	160.png
+iadac70	Ancient Den Earring N	188	item-1-20_r005_c028.png	188.png
+iadac71	Ancient Stuffed Earring O	147	item-1-20_r004_c019.png	147.png
+iadac72	Ancient Mild Earring O	148	item-1-20_r004_c020.png	148.png
+iadac73	Ancient Cursed Earring O	123	item-1-20_r003_c027.png	123.png
+iadac74	Ancient Glowing Earring O	160	item-1-20_r005_c000.png	160.png
+iadac75	Ancient Den Earring O	188	item-1-20_r005_c028.png	188.png
+iadgn01	Dagon's Leash	188	item-1-20_r005_c028.png	188.png
+iadgn02	BlackBlood Brother's Leash	189	item-1-20_r005_c029.png	189.png
+iadgn03	Queen Karianna's Necklace	123	item-1-20_r003_c027.png	123.png
+iadgn04	Pit Boss Necklace2	189	item-1-20_r005_c029.png	189.png
+iadgn05	Dagon's Leash [No Trade]	188	item-1-20_r005_c028.png	188.png
+iadgn06	BlackBlood Brother's Leash [No Trade]	189	item-1-20_r005_c029.png	189.png
+iadna01	Earring of Beast	172	item-1-20_r005_c012.png	172.png
+iadna02	Earring of Beast's life	174	item-1-20_r005_c014.png	174.png
+iadna03	Earring of Wild Nature	173	item-1-20_r005_c013.png	173.png
+iadna04	Earring of Plunderer	175	item-1-20_r005_c015.png	175.png
+iadna05	Earring of Exile	176	item-1-20_r005_c016.png	176.png
+iadna06	Earring of Dead Exile	177	item-1-20_r005_c017.png	177.png
+iaetw01	Chang'e Necklace[12 Hours]	123	item-1-20_r003_c027.png	123.png
+iaetw02	Chang'e Necklace	123	item-1-20_r003_c027.png	123.png
+iahro01	Hero I Necklace	216	item-1-20_r006_c024.png	216.png
+iahro02	Hero II Necklace	216	item-1-20_r006_c024.png	216.png
+iahro03	Hero III Necklace	216	item-1-20_r006_c024.png	216.png
+iahro04	Hero IV Necklace	216	item-1-20_r006_c024.png	216.png
+iahro05	Hero V Necklace	216	item-1-20_r006_c024.png	216.png
+iahro06	Hero VI Necklace	216	item-1-20_r006_c024.png	216.png
+iahro07	Hero VII Necklace	216	item-1-20_r006_c024.png	216.png
+iahro08	Hero VIII Necklace	216	item-1-20_r006_c024.png	216.png
+iamin01	Miner I Necklace	216	item-1-20_r006_c024.png	216.png
+iamin02	Miner II Necklace	216	item-1-20_r006_c024.png	216.png
+iamin03	Miner III Necklace	216	item-1-20_r006_c024.png	216.png
+iamin04	Miner IV Necklace	216	item-1-20_r006_c024.png	216.png
+iamin05	Miner V Necklace	216	item-1-20_r006_c024.png	216.png
+iamin06	Miner VI Necklace	216	item-1-20_r006_c024.png	216.png
+iamin07	Miner VII Necklace	216	item-1-20_r006_c024.png	216.png
+iamin08	Miner VIII Necklace	216	item-1-20_r006_c024.png	216.png
+iaplu01	Supply Officer I Necklace	216	item-1-20_r006_c024.png	216.png
+iaplu02	Supply Officer II Necklace	216	item-1-20_r006_c024.png	216.png
+iaplu03	Supply Officer III Necklace	216	item-1-20_r006_c024.png	216.png
+iaplu04	Supply Officer IV Necklace	216	item-1-20_r006_c024.png	216.png
+iaplu05	Supply Officer V Necklace	216	item-1-20_r006_c024.png	216.png
+iaplu06	Supply Officer VI Necklace	216	item-1-20_r006_c024.png	216.png
+iaplu07	Supply Officer VII Necklace	216	item-1-20_r006_c024.png	216.png
+iaplu08	Supply Officer VIII Necklace	216	item-1-20_r006_c024.png	216.png
+iapvp01	Slayer I Necklace	216	item-1-20_r006_c024.png	216.png
+iapvp02	Slayer II Necklace	216	item-1-20_r006_c024.png	216.png
+iapvp03	Slayer III Necklace	216	item-1-20_r006_c024.png	216.png
+iapvp04	Slayer IV Necklace	216	item-1-20_r006_c024.png	216.png
+iapvp05	Slayer V Necklace	216	item-1-20_r006_c024.png	216.png
+iapvp06	Slayer VI Necklace	216	item-1-20_r006_c024.png	216.png
+iapvp07	Slayer VII Necklace	216	item-1-20_r006_c024.png	216.png
+iapvp08	Slayer VIII Necklace	216	item-1-20_r006_c024.png	216.png
+iaqsa01	Volcano Expedition Commemoration Amulet	195	item-1-20_r006_c003.png	195.png
+iaqsa02	Novas Expedition Commemoration Amulet	196	item-1-20_r006_c004.png	196.png
+iaqsa03	Seal of Novajan	197	item-1-20_r006_c005.png	197.png
+iaqsa04	Honor of Nazaal	201	item-1-20_r006_c009.png	201.png
+iaqsa05	Stigma of Nazaal	201	item-1-20_r006_c009.png	201.png
+iaqsa06	Glory of Nazaal	201	item-1-20_r006_c009.png	201.png
+iaqsa07	Bless of Nazaal	201	item-1-20_r006_c009.png	201.png
+iaqua01	Empire's Amulet	160	item-1-20_r005_c000.png	160.png
+iaqub01	Freedom's Amulet	160	item-1-20_r005_c000.png	160.png
+iared01	4800 Red Roar Amulet[B-A]	153	item-1-20_r004_c025.png	153.png
+iared02	4800 Red Roar Amulet[B-B]	153	item-1-20_r004_c025.png	153.png
+iared03	4800 Red Roar Amulet[B-C]	153	item-1-20_r004_c025.png	153.png
+iared04	4800 Red Roar Amulet[C-A]	153	item-1-20_r004_c025.png	153.png
+iared05	4800 Red Roar Amulet[C-B]	153	item-1-20_r004_c025.png	153.png
+iared06	4800 Red Roar Amulet[C-C]	153	item-1-20_r004_c025.png	153.png
+iared07	4800 Red Roar Amulet[A-A]	153	item-1-20_r004_c025.png	153.png
+iared08	4800 Red Roar Amulet[A-B]	153	item-1-20_r004_c025.png	153.png
+iared09	Red Shout Talisman[A-B]	153	item-1-20_r004_c025.png	153.png
+iaumb01	Celestial Will NecklaceG 	133	item-1-20_r004_c005.png	133.png
+iaumb02	Celestial Will NecklaceH 	133	item-1-20_r004_c005.png	133.png
+iaumb03	Celestial Spry NecklaceG 	133	item-1-20_r004_c005.png	133.png
+iaumb04	Celestial Spry NecklaceH 	133	item-1-20_r004_c005.png	133.png
+iaumb05	Celestial Death NecklaceG 	133	item-1-20_r004_c005.png	133.png
+iaumb06	Celestial Death NecklaceH 	133	item-1-20_r004_c005.png	133.png
+iaumb07	Celestial Strength NecklaceG 	133	item-1-20_r004_c005.png	133.png
+iaumb08	Celestial Strength NecklaceH 	133	item-1-20_r004_c005.png	133.png
+iaxqu01	Symbol of Novus Amulet	160	item-1-20_r005_c000.png	160.png
+iaxxx00	AmLo Headset	1	item-1-20_r000_c001.png	1.png
+iaxxx01	CEO Headset	1	item-1-20_r000_c001.png	1.png
+iaxxx02	Munggu Headset	1	item-1-20_r000_c001.png	1.png
+iaxxx03	Odin Pendant	121	item-1-20_r003_c025.png	121.png
+iaxxx04	Odin Pendant	121	item-1-20_r003_c025.png	121.png
+iaxxx05	Deeper Odin Pendant	122	item-1-20_r003_c026.png	122.png
+iaxxx06	Odin Pendant	121	item-1-20_r003_c025.png	121.png
+iaxxx07	Odin Pendant	121	item-1-20_r003_c025.png	121.png
+iaxxx08	Wedding Necklace	123	item-1-20_r003_c027.png	123.png
+iaxxx09	Encourage Accessory	122	item-1-20_r003_c026.png	122.png
+iaxxx10	Differ Odin PandentJ	122	item-1-20_r003_c026.png	122.png
