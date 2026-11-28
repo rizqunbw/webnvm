@@ -1,0 +1,1895 @@
+code	name	icon	png_source	png
+idaaa04	Solid Shield	22	item-1-19_r002_c006.png	22.png
+idaaa07	Cross Shield	23	item-1-19_r002_c007.png	23.png
+idaaa10	Protector	24	item-1-19_r003_c000.png	24.png
+idaaa13	Spacer	25	item-1-19_r003_c001.png	25.png
+idaaa16	So Protector	26	item-1-19_r003_c002.png	26.png
+idaaa19	Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idaaa21	Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idaaa23	Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idaaa25	Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idaaa27	Tower Protector	31	item-1-19_r003_c007.png	31.png
+idaaa29	Dual Protector	32	item-1-19_r004_c000.png	32.png
+idaaa31	Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idaaa33	Beam Protector	34	item-1-19_r004_c002.png	34.png
+idaaa35	Large Protector	35	item-1-19_r004_c003.png	35.png
+idaaa37	Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idaaa39	Round Protector	37	item-1-19_r004_c005.png	37.png
+idaaa41	Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaaa43	Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaaa45	Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaaa47	Sic Protector	41	item-1-19_r005_c001.png	41.png
+idaaa50	Platium Protector	42	item-1-19_r005_c002.png	42.png
+idaaa53	Dark Round Protector	39	item-1-19_r004_c007.png	39.png
+idaaa55	Black Thick Protector	43	item-1-19_r005_c003.png	43.png
+idaaa57	Spika Protector	47	item-1-19_r005_c007.png	47.png
+idaaa60	Acrooks Protector	47	item-1-19_r005_c007.png	47.png
+idaaa63	Pekda Protector	47	item-1-19_r005_c007.png	47.png
+idaaa65	Sirius Protector	47	item-1-19_r005_c007.png	47.png
+idaaa67	Advanced Sirius Protector	47	item-1-19_r005_c007.png	47.png
+idaaa70	Patron Sirius Protector	47	item-1-19_r005_c007.png	47.png
+idaaa75	Beelzebub Sirius Protector	51	item-1-19_r006_c003.png	51.png
+idaaa76	Starter Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaab04	Intense Solid Shield	22	item-1-19_r002_c006.png	22.png
+idaab07	Intense Cross Shield	23	item-1-19_r002_c007.png	23.png
+idaab10	Intense Protector	24	item-1-19_r003_c000.png	24.png
+idaab13	Intense Spacer	25	item-1-19_r003_c001.png	25.png
+idaab16	Intense So Protector	26	item-1-19_r003_c002.png	26.png
+idaab19	Intense Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idaab21	Intense Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idaab23	Intense Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idaab25	Intense Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idaab27	Intense Tower Protector	31	item-1-19_r003_c007.png	31.png
+idaab29	Intense Dual Protector	32	item-1-19_r004_c000.png	32.png
+idaab31	Intense Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idaab33	Intense Beam Protector	34	item-1-19_r004_c002.png	34.png
+idaab35	Intense Large Protector	35	item-1-19_r004_c003.png	35.png
+idaab37	Intense Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idaab39	Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaab41	Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaab43	Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaab45	Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaab47	Intense Sic Protector	41	item-1-19_r005_c001.png	41.png
+idaab50	Intense Platium Protector	42	item-1-19_r005_c002.png	42.png
+idaab53	Intense Dark Round Protector	39	item-1-19_r004_c007.png	39.png
+idaab55	Intense Black Thick Protector	43	item-1-19_r005_c003.png	43.png
+idaab57	Spika Protector [Rare B]	47	item-1-19_r005_c007.png	47.png
+idaab60	Acrooks Protector [Rare B]	47	item-1-19_r005_c007.png	47.png
+idaab63	Pekda Protector [Rare B]	47	item-1-19_r005_c007.png	47.png
+idaab65	Sirius Protector [Rare B]	47	item-1-19_r005_c007.png	47.png
+idaab67	Intense Advanced Sirius Protector	47	item-1-19_r005_c007.png	47.png
+idaab70	Intense Patron Sirius Protector	47	item-1-19_r005_c007.png	47.png
+idaab75	Beelzebub Sirius Protector [Rare B]	51	item-1-19_r006_c003.png	51.png
+idaab77	Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idaab78	Intense Platium Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idaab79	Acrooks Protector [Rare B] [No Trade]	47	item-1-19_r005_c007.png	47.png
+idaac67	Solid Advanced Sirius Protector [Type C]	47	item-1-19_r005_c007.png	47.png
+idaac70	Solid Patron Sirius Protector [Type C]	47	item-1-19_r005_c007.png	47.png
+idaac75	Solid Beelzebub Sirius Protector [Rare C]	51	item-1-19_r006_c003.png	51.png
+idaad67	Advanced Procyon Shield [Rare D]	47	item-1-19_r005_c007.png	47.png
+idaad70	Patron Procyon Shield [Rare D]	47	item-1-19_r005_c007.png	47.png
+idaad75	Beelzebub Sirius Protector [Rare D]	51	item-1-19_r006_c003.png	51.png
+idaaf75	White Dragon Bone Protector	50	item-1-19_r006_c002.png	50.png
+idaah50	Platinum Protector [Rare D]	42	item-1-19_r005_c002.png	42.png
+idaah53	Dark Round Protector [Rare D]	39	item-1-19_r004_c007.png	39.png
+idaah55	Black Thick Protector [Rare D]	43	item-1-19_r005_c003.png	43.png
+idaah57	Spica Protector [Rare D]	47	item-1-19_r005_c007.png	47.png
+idaah60	Acrux Protector [Rare D]	47	item-1-19_r005_c007.png	47.png
+idaah63	Phecda Protector [Rare D]	47	item-1-19_r005_c007.png	47.png
+idaah65	Sirius Protector [Rare D]	47	item-1-19_r005_c007.png	47.png
+idaah83	Spica Protector [Rare D] [Rent 7 Days]	47	item-1-19_r005_c007.png	47.png
+idaah84	Acrux Protector [Rare D] [Rent 7 Days]	47	item-1-19_r005_c007.png	47.png
+idaah85	Phecda Protector [Rare D] [Rent 14 Days]	47	item-1-19_r005_c007.png	47.png
+idaha04	Advanced Strength Solid Shield	22	item-1-19_r002_c006.png	22.png
+idaha07	Advanced Strength Cross Shield	23	item-1-19_r002_c007.png	23.png
+idaha10	Advanced Strength Protector	24	item-1-19_r003_c000.png	24.png
+idaha13	Advanced Strength Spacer	25	item-1-19_r003_c001.png	25.png
+idaha16	Advanced Strength So Protector	26	item-1-19_r003_c002.png	26.png
+idaha19	Advanced Strength Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idaha21	Advanced Strength Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idaha23	Advanced Strength Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idaha25	Advanced Strength Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idaha27	Advanced Strength Tower Protector	31	item-1-19_r003_c007.png	31.png
+idaha29	Advanced Strength Dual Protector	32	item-1-19_r004_c000.png	32.png
+idaha31	Advanced Strength Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idaha33	Advanced Strength Beam Protector	34	item-1-19_r004_c002.png	34.png
+idaha35	Advanced Strength Large Protector	35	item-1-19_r004_c003.png	35.png
+idaha37	Advanced Strength Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idaha39	Advanced Strength Round Protector	37	item-1-19_r004_c005.png	37.png
+idaha41	Advanced Strength Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaha43	Advanced Strength Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaha45	Advanced Strength Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaha47	Advanced Strength Sic Protector	41	item-1-19_r005_c001.png	41.png
+idaha50	Advanced Strength Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahb04	Saving Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahb07	Saving Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahb10	Saving Protector	24	item-1-19_r003_c000.png	24.png
+idahb13	Saving Spacer	25	item-1-19_r003_c001.png	25.png
+idahb16	Saving So Protector	26	item-1-19_r003_c002.png	26.png
+idahb19	Saving Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahb21	Saving Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahb23	Saving Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahb25	Saving Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahb27	Saving Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahb29	Saving Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahb31	Saving Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahb33	Saving Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahb35	Saving Large Protector	35	item-1-19_r004_c003.png	35.png
+idahb37	Saving Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahb39	Saving Round Protector	37	item-1-19_r004_c005.png	37.png
+idahb41	Saving Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahb43	Saving Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahb45	Saving Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahb47	Saving Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahb50	Saving Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahc04	Fine Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahc07	Fine Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahc10	Fine Protector	24	item-1-19_r003_c000.png	24.png
+idahc13	Fine Spacer	25	item-1-19_r003_c001.png	25.png
+idahc16	Fine So Protector	26	item-1-19_r003_c002.png	26.png
+idahc19	Fine Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahc21	Fine Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahc23	Fine Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahc25	Fine Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahc27	Fine Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahc29	Fine Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahc31	Fine Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahc33	Fine Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahc35	Fine Large Protector	35	item-1-19_r004_c003.png	35.png
+idahc37	Fine Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahc39	Fine Round Protector	37	item-1-19_r004_c005.png	37.png
+idahc41	Fine Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahc43	Fine Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahc45	Fine Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahc47	Fine Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahc50	Fine Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahd04	Anti Sharp Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahd07	Anti Sharp Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahd10	Anti Sharp Protector	24	item-1-19_r003_c000.png	24.png
+idahd13	Anti Sharp Spacer	25	item-1-19_r003_c001.png	25.png
+idahd16	Anti Sharp So Protector	26	item-1-19_r003_c002.png	26.png
+idahd19	Anti Sharp Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahd21	Anti Sharp Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahd23	Anti Sharp Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahd25	Anti Sharp Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahd27	Anti Sharp Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahd29	Anti Sharp Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahd31	Anti Sharp Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahd33	Anti Sharp Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahd35	Anti Sharp Large Protector	35	item-1-19_r004_c003.png	35.png
+idahd37	Anti Sharp Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahd39	Anti Sharp Round Protector	37	item-1-19_r004_c005.png	37.png
+idahd41	Anti Sharp Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahd43	Anti Sharp Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahd45	Anti Sharp Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahd47	Anti Sharp Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahd50	Anti Sharp Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahe04	Strong Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahe07	Strong Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahe10	Strong Protector	24	item-1-19_r003_c000.png	24.png
+idahe13	Strong Spacer	25	item-1-19_r003_c001.png	25.png
+idahe16	Strong So Protector	26	item-1-19_r003_c002.png	26.png
+idahe19	Strong Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahe21	Strong Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahe23	Strong Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahe25	Strong Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahe27	Strong Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahe29	Strong Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahe31	Strong Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahe33	Strong Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahe35	Strong Large Protector	35	item-1-19_r004_c003.png	35.png
+idahe37	Strong Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahe39	Strong Round Protector	37	item-1-19_r004_c005.png	37.png
+idahe41	Strong Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahe43	Strong Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahe45	Strong Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahe47	Strong Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahe50	Strong Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahf04	Solid Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahf07	Solid Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahf10	Solid Protector	24	item-1-19_r003_c000.png	24.png
+idahf13	Solid Spacer	25	item-1-19_r003_c001.png	25.png
+idahf16	Solid So Protector	26	item-1-19_r003_c002.png	26.png
+idahf19	Solid Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahf21	Solid Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahf23	Solid Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahf25	Solid Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahf27	Solid Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahf29	Solid Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahf31	Solid Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahf33	Solid Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahf35	Solid Large Protector	35	item-1-19_r004_c003.png	35.png
+idahf37	Solid Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahf39	Solid Round Protector	37	item-1-19_r004_c005.png	37.png
+idahf41	Solid Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahf43	Solid Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahf45	Solid Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahf47	Solid Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahf50	Solid Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahg04	Strength Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahg07	Strength Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahg10	Strength Protector	24	item-1-19_r003_c000.png	24.png
+idahg13	Strength Spacer	25	item-1-19_r003_c001.png	25.png
+idahg16	Strength So Protector	26	item-1-19_r003_c002.png	26.png
+idahg19	Strength Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahg21	Strength Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahg23	Strength Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahg25	Strength Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahg27	Strength Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahg29	Strength Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahg31	Strength Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahg33	Strength Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahg35	Strength Large Protector	35	item-1-19_r004_c003.png	35.png
+idahg37	Strength Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahg39	Strength Round Protector	37	item-1-19_r004_c005.png	37.png
+idahg41	Strength Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahg43	Strength Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahg45	Strength Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahg47	Strength Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahg50	Strength Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahh04	Protection Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahh07	Protection Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahh10	Protection Protector	24	item-1-19_r003_c000.png	24.png
+idahh13	Protection Spacer	25	item-1-19_r003_c001.png	25.png
+idahh16	Protection So Protector	26	item-1-19_r003_c002.png	26.png
+idahh19	Protection Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahh21	Protection Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahh23	Protection Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahh25	Protection Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahh27	Protection Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahh29	Protection Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahh31	Protection Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahh33	Protection Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahh35	Protection Large Protector	35	item-1-19_r004_c003.png	35.png
+idahh37	Protection Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahh39	Protection Round Protector	37	item-1-19_r004_c005.png	37.png
+idahh41	Protection Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahh43	Protection Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahh45	Protection Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahh47	Protection Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahh50	Protection Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahi04	Vampire Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahi07	Vampire Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahi10	Vampire Protector	24	item-1-19_r003_c000.png	24.png
+idahi13	Vampire Spacer	25	item-1-19_r003_c001.png	25.png
+idahi16	Vampire So Protector	26	item-1-19_r003_c002.png	26.png
+idahi19	Vampire Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahi21	Vampire Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahi23	Vampire Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahi25	Vampire Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahi27	Vampire Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahi29	Vampire Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahi31	Vampire Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahi33	Vampire Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahi35	Vampire Large Protector	35	item-1-19_r004_c003.png	35.png
+idahi37	Vampire Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahi39	Vampire Round Protector	37	item-1-19_r004_c005.png	37.png
+idahi41	Vampire Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahi43	Vampire Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahi45	Vampire Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahi47	Vampire Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahi50	Vampire Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahj04	Guardian Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahj07	Guardian Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahj10	Guardian Protector	24	item-1-19_r003_c000.png	24.png
+idahj13	Guardian Spacer	25	item-1-19_r003_c001.png	25.png
+idahj16	Guardian So Protector	26	item-1-19_r003_c002.png	26.png
+idahj19	Guardian Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahj21	Guardian Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahj23	Guardian Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahj25	Guardian Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahj27	Guardian Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahj29	Guardian Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahj31	Guardian Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahj33	Guardian Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahj35	Guardian Large Protector	35	item-1-19_r004_c003.png	35.png
+idahj37	Guardian Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahj39	Guardian Round Protector	37	item-1-19_r004_c005.png	37.png
+idahj41	Guardian Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahj43	Guardian Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahj45	Guardian Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahj47	Guardian Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahj50	Guardian Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahk04	Sharp Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahk07	Sharp Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahk10	Sharp Protector	24	item-1-19_r003_c000.png	24.png
+idahk13	Sharp Spacer	25	item-1-19_r003_c001.png	25.png
+idahk16	Sharp So Protector	26	item-1-19_r003_c002.png	26.png
+idahk19	Sharp Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahk21	Sharp Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahk23	Sharp Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahk25	Sharp Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahk27	Sharp Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahk29	Sharp Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahk31	Sharp Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahk33	Sharp Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahk35	Sharp Large Protector	35	item-1-19_r004_c003.png	35.png
+idahk37	Sharp Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahk39	Sharp Round Protector	37	item-1-19_r004_c005.png	37.png
+idahk41	Sharp Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahk43	Sharp Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahk45	Sharp Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahk47	Sharp Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahk50	Sharp Platium Protector	42	item-1-19_r005_c002.png	42.png
+idahl04	Grand Solid Shield	22	item-1-19_r002_c006.png	22.png
+idahl07	Grand Cross Shield	23	item-1-19_r002_c007.png	23.png
+idahl10	Grand Protector	24	item-1-19_r003_c000.png	24.png
+idahl13	Grand Spacer	25	item-1-19_r003_c001.png	25.png
+idahl16	Grand So Protector	26	item-1-19_r003_c002.png	26.png
+idahl19	Grand Pierce Protector	27	item-1-19_r003_c003.png	27.png
+idahl21	Grand Lapith Protector	28	item-1-19_r003_c004.png	28.png
+idahl23	Grand Cerato Protector	29	item-1-19_r003_c005.png	29.png
+idahl25	Grand Laser Aspis	30	item-1-19_r003_c006.png	30.png
+idahl27	Grand Tower Protector	31	item-1-19_r003_c007.png	31.png
+idahl29	Grand Dual Protector	32	item-1-19_r004_c000.png	32.png
+idahl31	Grand Shadow Protector	33	item-1-19_r004_c001.png	33.png
+idahl33	Grand Beam Protector	34	item-1-19_r004_c002.png	34.png
+idahl35	Grand Large Protector	35	item-1-19_r004_c003.png	35.png
+idahl37	Grand Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idahl39	Grand Round Protector	37	item-1-19_r004_c005.png	37.png
+idahl41	Grand Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idahl43	Grand Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idahl45	Grand Golden Protector	40	item-1-19_r005_c000.png	40.png
+idahl47	Grand Sic Protector	41	item-1-19_r005_c001.png	41.png
+idahl50	Grand Platium Protector	42	item-1-19_r005_c002.png	42.png
+idata39	Advanced Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idata41	Advanced Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idata43	Advanced Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idata45	Advanced Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idata47	Advanced Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idata50	Advanced Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idata51	Advanced Strength Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idata54	Advanced Strength Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idata56	Advanced Strength Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idata77	Advanced Strength Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idata78	Advanced Strength Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idatb39	Saving Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idatb41	Saving Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idatb43	Saving Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idatb45	Saving Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idatb47	Saving Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idatb50	Saving Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatb51	Saving Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatb54	Saving Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idatb56	Saving Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idatb77	Saving Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idatb78	Saving Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idatc39	Fine Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idatc41	Fine Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idatc43	Fine Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idatc45	Fine Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idatc47	Fine Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idatc50	Fine Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatc51	Fine Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatc54	Fine Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idatc56	Fine Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idatc77	Fine Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idatc78	Fine Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idatd39	Anti-Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idatd41	Anti-Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idatd43	Anti-Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idatd45	Anti-Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idatd47	Anti-Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idatd50	Anti-Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatd51	Anti-Sharp Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatd54	Anti-Sharp Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idatd56	Anti-Sharp Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idatd77	Anti-Sharp Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idatd78	Anti-Sharp Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idate39	Strong Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idate41	Strong Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idate43	Strong Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idate45	Strong Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idate47	Strong Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idate50	Strong Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idate51	Strong Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idate54	Strong Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idate56	Strong Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idate77	Strong Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idate78	Strong Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idatf39	Solid Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idatf41	Solid Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idatf43	Solid Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idatf45	Solid Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idatf47	Solid Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idatf50	Solid Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatf51	Solid Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatf54	Solid Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idatf56	Solid Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idatf77	Solid Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idatf78	Solid Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idatg39	Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idatg41	Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idatg43	Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idatg45	Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idatg47	Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idatg50	Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatg51	Strength Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatg54	Strength Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idatg56	Strength Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idatg77	Strength Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idatg78	Strength Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idath39	Protection Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idath41	Protection Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idath43	Protection Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idath45	Protection Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idath47	Protection Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idath50	Protection Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idath51	Protection Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idath54	Protection Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idath56	Protection Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idath77	Protection Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idath78	Protection Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idati39	Vampire Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idati41	Vampire Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idati43	Vampire Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idati45	Vampire Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idati47	Vampire Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idati50	Vampire Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idati51	Vampire Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idati54	Vampire Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idati56	Vampire Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idati77	Vampire Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idati78	Vampire Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idatj39	Guardian Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idatj41	Guardian Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idatj43	Guardian Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idatj45	Guardian Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idatj47	Guardian Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idatj50	Guardian Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatj51	Guardian Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatj54	Guardian Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idatj56	Guardian Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idatj77	Guardian Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idatj78	Guardian Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idatk39	Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idatk41	Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idatk43	Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idatk45	Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idatk47	Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idatk50	Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatk51	Sharp Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatk54	Sharp Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idatk56	Sharp Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idatk77	Sharp Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idatk78	Sharp Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idatl39	Grand Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idatl41	Grand Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idatl43	Grand Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idatl45	Grand Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idatl47	Grand Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idatl50	Grand Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatl51	Grand Superior Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idatl54	Grand Superior Round Protector	39	item-1-19_r004_c007.png	39.png
+idatl56	Grand Superior Type Protector	43	item-1-19_r005_c003.png	43.png
+idatl77	Grand Intense Golden Protector [No Trade]	40	item-1-19_r005_c000.png	40.png
+idatl78	Grand Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idaua39	Advanced Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaua41	Advanced Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaua43	Advanced Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaua45	Advanced Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaua47	Advanced Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaua50	Advanced Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaub39	Saving Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaub41	Saving Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaub43	Saving Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaub45	Saving Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaub47	Saving Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaub50	Saving Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idauc39	Fine Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idauc41	Fine Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idauc43	Fine Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idauc45	Fine Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idauc47	Fine Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idauc50	Fine Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaud39	Anti-Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaud41	Anti-Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaud43	Anti-Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaud45	Anti-Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaud47	Anti-Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaud50	Anti-Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaue39	Strong Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaue41	Strong Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaue43	Strong Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaue45	Strong Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaue47	Strong Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaue50	Strong Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idauf39	Solid Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idauf41	Solid Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idauf43	Solid Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idauf45	Solid Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idauf47	Solid Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idauf50	Solid Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaug39	Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaug41	Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaug43	Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaug45	Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaug47	Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaug50	Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idauh39	Protection Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idauh41	Protection Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idauh43	Protection Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idauh45	Protection Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idauh47	Protection Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idauh50	Protection Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaui39	Vampire Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaui41	Vampire Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaui43	Vampire Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaui45	Vampire Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaui47	Vampire Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaui50	Vampire Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idauj39	Guardian Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idauj41	Guardian Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idauj43	Guardian Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idauj45	Guardian Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idauj47	Guardian Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idauj50	Guardian Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idauk39	Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idauk41	Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idauk43	Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idauk45	Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idauk47	Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idauk50	Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaul39	Grand Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaul41	Grand Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaul43	Grand Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaul45	Grand Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaul47	Grand Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaul50	Grand Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idava39	Advanced Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idava41	Advanced Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idava43	Advanced Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idava45	Advanced Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idava47	Advanced Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idava50	Advanced Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavb39	Saving Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavb41	Saving Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavb43	Saving Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavb45	Saving Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavb47	Saving Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavb50	Saving Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavc39	Fine Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavc41	Fine Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavc43	Fine Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavc45	Fine Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavc47	Fine Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavc50	Fine Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavd39	Anti-Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavd41	Anti-Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavd43	Anti-Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavd45	Anti-Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavd47	Anti-Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavd50	Anti-Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idave39	Strong Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idave41	Strong Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idave43	Strong Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idave45	Strong Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idave47	Strong Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idave50	Strong Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavf39	Solid Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavf41	Solid Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavf43	Solid Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavf45	Solid Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavf47	Solid Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavf50	Solid Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavg39	Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavg41	Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavg43	Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavg45	Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavg47	Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavg50	Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavh39	Protection Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavh41	Protection Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavh43	Protection Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavh45	Protection Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavh47	Protection Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavh50	Protection Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavi39	Vampire Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavi41	Vampire Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavi43	Vampire Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavi45	Vampire Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavi47	Vampire Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavi50	Vampire Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavj39	Guardian Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavj41	Guardian Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavj43	Guardian Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavj45	Guardian Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavj47	Guardian Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavj50	Guardian Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavk39	Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavk41	Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavk43	Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavk45	Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavk47	Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavk50	Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idavl39	Grand Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idavl41	Grand Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idavl43	Grand Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idavl45	Grand Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idavl47	Grand Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idavl50	Grand Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawa39	Advanced Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawa41	Advanced Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawa43	Advanced Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawa45	Advanced Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawa47	Advanced Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawa50	Advanced Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawb39	Saving Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawb41	Saving Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawb43	Saving Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawb45	Saving Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawb47	Saving Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawb50	Saving Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawc39	Fine Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawc41	Fine Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawc43	Fine Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawc45	Fine Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawc47	Fine Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawc50	Fine Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawd39	Anti-Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawd41	Anti-Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawd43	Anti-Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawd45	Anti-Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawd47	Anti-Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawd50	Anti-Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawe39	Strong Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawe41	Strong Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawe43	Strong Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawe45	Strong Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawe47	Strong Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawe50	Strong Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawf39	Solid Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawf41	Solid Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawf43	Solid Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawf45	Solid Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawf47	Solid Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawf50	Solid Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawg39	Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawg41	Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawg43	Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawg45	Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawg47	Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawg50	Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawh39	Protection Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawh41	Protection Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawh43	Protection Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawh45	Protection Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawh47	Protection Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawh50	Protection Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawi39	Vampire Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawi41	Vampire Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawi43	Vampire Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawi45	Vampire Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawi47	Vampire Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawi50	Vampire Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawj39	Guardian Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawj41	Guardian Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawj43	Guardian Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawj45	Guardian Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawj47	Guardian Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawj50	Guardian Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawk39	Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawk41	Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawk43	Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawk45	Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawk47	Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawk50	Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idawl39	Grand Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idawl41	Grand Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idawl43	Grand Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idawl45	Grand Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idawl47	Grand Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idawl50	Grand Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxa39	Advanced Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxa41	Advanced Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxa43	Advanced Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxa45	Advanced Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxa47	Advanced Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxa50	Advanced Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxb39	Saving Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxb41	Saving Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxb43	Saving Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxb45	Saving Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxb47	Saving Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxb50	Saving Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxc39	Fine Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxc41	Fine Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxc43	Fine Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxc45	Fine Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxc47	Fine Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxc50	Fine Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxd39	Anti-Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxd41	Anti-Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxd43	Anti-Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxd45	Anti-Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxd47	Anti-Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxd50	Anti-Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxe39	Strong Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxe41	Strong Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxe43	Strong Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxe45	Strong Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxe47	Strong Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxe50	Strong Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxf39	Solid Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxf41	Solid Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxf43	Solid Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxf45	Solid Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxf47	Solid Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxf50	Solid Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxg39	Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxg41	Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxg43	Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxg45	Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxg47	Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxg50	Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxh39	Protection Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxh41	Protection Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxh43	Protection Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxh45	Protection Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxh47	Protection Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxh50	Protection Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxi39	Vampire Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxi41	Vampire Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxi43	Vampire Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxi45	Vampire Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxi47	Vampire Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxi50	Vampire Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxj39	Guardian Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxj41	Guardian Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxj43	Guardian Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxj45	Guardian Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxj47	Guardian Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxj50	Guardian Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxk39	Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxk41	Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxk43	Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxk45	Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxk47	Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxk50	Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaxl39	Grand Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaxl41	Grand Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaxl43	Grand Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaxl45	Grand Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaxl47	Grand Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaxl50	Grand Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaya39	Advanced Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaya41	Advanced Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaya43	Advanced Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaya45	Advanced Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaya47	Advanced Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaya50	Advanced Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaya80	Advanced Strength Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idaya81	Advanced Strength Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idaya82	Advanced Strength Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayb39	Saving Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayb41	Saving Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayb43	Saving Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayb45	Saving Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayb47	Saving Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayb50	Saving Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayb80	Saving Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayb81	Saving Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayb82	Saving Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayc39	Fine Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayc41	Fine Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayc43	Fine Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayc45	Fine Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayc47	Fine Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayc50	Fine Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayc80	Fine Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayc81	Fine Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayc82	Fine Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayd39	Anti-Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayd41	Anti-Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayd43	Anti-Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayd45	Anti-Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayd47	Anti-Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayd50	Anti-Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayd80	Anti-Sharp Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayd81	Anti-Sharp Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayd82	Anti-Sharp Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idaye39	Strong Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaye41	Strong Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaye43	Strong Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaye45	Strong Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaye47	Strong Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaye50	Strong Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaye80	Strong Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idaye81	Strong Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idaye82	Strong Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayf39	Solid Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayf41	Solid Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayf43	Solid Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayf45	Solid Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayf47	Solid Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayf50	Solid Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayf80	Solid Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayf81	Solid Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayf82	Solid Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayg39	Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayg41	Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayg43	Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayg45	Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayg47	Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayg50	Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayg80	Strength Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayg81	Strength Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayg82	Strength Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayh39	Protection Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayh41	Protection Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayh43	Protection Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayh45	Protection Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayh47	Protection Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayh50	Protection Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayh80	Protection Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayh81	Protection Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayh82	Protection Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayi39	Vampire Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayi41	Vampire Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayi43	Vampire Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayi45	Vampire Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayi47	Vampire Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayi50	Vampire Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayi80	Vampire Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayi81	Vampire Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayi82	Vampire Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayj39	Guardian Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayj41	Guardian Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayj43	Guardian Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayj45	Guardian Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayj47	Guardian Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayj50	Guardian Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayj80	Guardian Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayj81	Guardian Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayj82	Guardian Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayk39	Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayk41	Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayk43	Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayk45	Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayk47	Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayk50	Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayk80	Sharp Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayk81	Sharp Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayk82	Sharp Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idayl39	Grand Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idayl41	Grand Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idayl43	Grand Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idayl45	Grand Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idayl47	Grand Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idayl50	Grand Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idayl80	Grand Intense Platinum Protector [No Trade]	42	item-1-19_r005_c002.png	42.png
+idayl81	Grand Intense Platinum Protector [Rent 7 Days]	42	item-1-19_r005_c002.png	42.png
+idayl82	Grand Intense Platinum Protector [Rent 14 Days]	42	item-1-19_r005_c002.png	42.png
+idaza39	Advanced Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaza41	Advanced Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaza43	Advanced Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaza45	Advanced Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaza47	Advanced Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaza50	Advanced Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazb39	Saving Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazb41	Saving Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazb43	Saving Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazb45	Saving Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazb47	Saving Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazb50	Saving Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazc39	Fine Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazc41	Fine Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazc43	Fine Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazc45	Fine Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazc47	Fine Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazc50	Fine Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazd39	Anti-Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazd41	Anti-Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazd43	Anti-Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazd45	Anti-Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazd47	Anti-Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazd50	Anti-Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idaze39	Strong Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idaze41	Strong Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idaze43	Strong Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idaze45	Strong Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idaze47	Strong Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idaze50	Strong Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazf39	Solid Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazf41	Solid Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazf43	Solid Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazf45	Solid Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazf47	Solid Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazf50	Solid Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazg39	Strength Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazg41	Strength Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazg43	Strength Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazg45	Strength Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazg47	Strength Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazg50	Strength Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazh39	Protection Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazh41	Protection Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazh43	Protection Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazh45	Protection Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazh47	Protection Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazh50	Protection Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazi39	Vampire Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazi41	Vampire Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazi43	Vampire Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazi45	Vampire Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazi47	Vampire Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazi50	Vampire Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazj39	Guardian Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazj41	Guardian Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazj43	Guardian Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazj45	Guardian Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazj47	Guardian Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazj50	Guardian Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazk39	Sharp Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazk41	Sharp Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazk43	Sharp Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazk45	Sharp Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazk47	Sharp Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazk50	Sharp Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idazl39	Grand Intense Round Protector	37	item-1-19_r004_c005.png	37.png
+idazl41	Grand Intense Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idazl43	Grand Intense Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idazl45	Grand Intense Golden Protector	40	item-1-19_r005_c000.png	40.png
+idazl47	Grand Intense Thick Protector	41	item-1-19_r005_c001.png	41.png
+idazl50	Grand Intense Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idbca04	Round Shield	1	item-1-19_r000_c001.png	1.png
+idbca07	Buckler	2	item-1-19_r000_c002.png	2.png
+idbca10	Targe	3	item-1-19_r000_c003.png	3.png
+idbca13	Large Shield	4	item-1-19_r000_c004.png	4.png
+idbca16	Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbca19	Defender	6	item-1-19_r000_c006.png	6.png
+idbca21	Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbca23	Scutum	8	item-1-19_r001_c000.png	8.png
+idbca25	Aspis	9	item-1-19_r001_c001.png	9.png
+idbca27	Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbca29	Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbca31	Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbca33	Rondache	13	item-1-19_r001_c005.png	13.png
+idbca35	Hopron	14	item-1-19_r001_c006.png	14.png
+idbca37	Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbca39	Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbca41	Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbca43	Adarga	18	item-1-19_r002_c002.png	18.png
+idbca45	Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbca47	Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbca50	Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbca53	Black Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbca55	Black Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbca57	Ligel Shield	48	item-1-19_r006_c000.png	48.png
+idbca60	Beckrooks Shield	48	item-1-19_r006_c000.png	48.png
+idbca63	Merak Shield	48	item-1-19_r006_c000.png	48.png
+idbca65	Prokion Shield	48	item-1-19_r006_c000.png	48.png
+idbca67	Advanced Procyon Shield	48	item-1-19_r006_c000.png	48.png
+idbca70	Patron Procyon Shield	48	item-1-19_r006_c000.png	48.png
+idbca75	Beelzebub Procyon Shield	52	item-1-19_r006_c004.png	52.png
+idbca76	Starter Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbcb04	Intense Round Shield	1	item-1-19_r000_c001.png	1.png
+idbcb07	Intense Buckler	2	item-1-19_r000_c002.png	2.png
+idbcb10	Intense Targe	3	item-1-19_r000_c003.png	3.png
+idbcb13	Intense Large Shield	4	item-1-19_r000_c004.png	4.png
+idbcb16	Intense Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbcb19	Intense Defender	6	item-1-19_r000_c006.png	6.png
+idbcb21	Intense Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbcb23	Intense Scutum	8	item-1-19_r001_c000.png	8.png
+idbcb25	Intense Aspis	9	item-1-19_r001_c001.png	9.png
+idbcb27	Intense Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbcb29	Intense Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbcb31	Intense Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbcb33	Intense Rondache	13	item-1-19_r001_c005.png	13.png
+idbcb35	Intense Hopron	14	item-1-19_r001_c006.png	14.png
+idbcb37	Intense Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbcb39	Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbcb41	Intense Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbcb43	Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbcb45	Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbcb47	Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbcb50	Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbcb53	Intense Black Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbcb55	Intense Black Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbcb57	Ligel Shield [Rare B]	48	item-1-19_r006_c000.png	48.png
+idbcb60	Beckrooks Shield [Rare B]	48	item-1-19_r006_c000.png	48.png
+idbcb63	Merak Shield [Rare B]	48	item-1-19_r006_c000.png	48.png
+idbcb65	Prokion Shield [Rare B]	48	item-1-19_r006_c000.png	48.png
+idbcb67	Intense Advanced Procyon Shield	48	item-1-19_r006_c000.png	48.png
+idbcb70	Intense Patron Procyon Shield	48	item-1-19_r006_c000.png	48.png
+idbcb75	Beelzebub Procyon Shield [Rare B]	52	item-1-19_r006_c004.png	52.png
+idbcb77	Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbcb78	Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbcb79	Beckrooks Shield [Rare B] [No Trade]	48	item-1-19_r006_c000.png	48.png
+idbcc67	Solid Advanced Sirus Protector [Type C]	48	item-1-19_r006_c000.png	48.png
+idbcc70	Solid Patron Sirius Protector [Type C]	48	item-1-19_r006_c000.png	48.png
+idbcc75	Solid Beelzebub Procyon Shield [Rare C]	52	item-1-19_r006_c004.png	52.png
+idbcd67	Advanced Procyon Shield [Rare D]	48	item-1-19_r006_c000.png	48.png
+idbcd70	Patron Procyon Shield [Rare D]	48	item-1-19_r006_c000.png	48.png
+idbcd75	Beelzebub Procyon Shield [Rare D]	52	item-1-19_r006_c004.png	52.png
+idbcf75	White Dragon Bone Shield	49	item-1-19_r006_c001.png	49.png
+idbch50	Hora Shield [Rare D]	21	item-1-19_r002_c005.png	21.png
+idbch53	Black Adarga Shield [Rare D]	18	item-1-19_r002_c002.png	18.png
+idbch55	Black Heater Shield [Rare D]	44	item-1-19_r005_c004.png	44.png
+idbch57	Rigel Shield [Rare D]	48	item-1-19_r006_c000.png	48.png
+idbch60	Becrux Shield [Rare D]	48	item-1-19_r006_c000.png	48.png
+idbch63	Merak Shield [Rare D]	48	item-1-19_r006_c000.png	48.png
+idbch65	Procyon Shield [Rare D]	48	item-1-19_r006_c000.png	48.png
+idbch83	Rigel Shield [Rare D] [Rent 7 Days]	48	item-1-19_r006_c000.png	48.png
+idbch84	Becrux Shield [Rare D] [Rent 7 Days]	48	item-1-19_r006_c000.png	48.png
+idbch85	Merak Shield [Rare D] [Rent 14 Days]	48	item-1-19_r006_c000.png	48.png
+idbha04	Advanced Strength Round Shield	1	item-1-19_r000_c001.png	1.png
+idbha07	Advanced Strength Buckler	2	item-1-19_r000_c002.png	2.png
+idbha10	Advanced Strength Targe	3	item-1-19_r000_c003.png	3.png
+idbha13	Advanced Strength Large Shield	4	item-1-19_r000_c004.png	4.png
+idbha16	Advanced Strength Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbha19	Advanced Strength Defender	6	item-1-19_r000_c006.png	6.png
+idbha21	Advanced Strength Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbha23	Advanced Strength Scutum	8	item-1-19_r001_c000.png	8.png
+idbha25	Advanced Strength Aspis	9	item-1-19_r001_c001.png	9.png
+idbha27	Advanced Strength Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbha29	Advanced Strength Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbha31	Advanced Strength Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbha33	Advanced Strength Rondache	13	item-1-19_r001_c005.png	13.png
+idbha35	Advanced Strength Hopron	14	item-1-19_r001_c006.png	14.png
+idbha37	Advanced Strength Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbha39	Advanced Strength Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbha41	Advanced Strength Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbha43	Advanced Strength Adarga	18	item-1-19_r002_c002.png	18.png
+idbha45	Advanced Strength Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbha47	Advanced Strength Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbha50	Advanced Strength Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhb04	Saving Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhb07	Saving Buckler	2	item-1-19_r000_c002.png	2.png
+idbhb10	Saving Targe	3	item-1-19_r000_c003.png	3.png
+idbhb13	Saving Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhb16	Saving Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhb19	Saving Defender	6	item-1-19_r000_c006.png	6.png
+idbhb21	Saving Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhb23	Saving Scutum	8	item-1-19_r001_c000.png	8.png
+idbhb25	Saving Aspis	9	item-1-19_r001_c001.png	9.png
+idbhb27	Saving Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhb29	Saving Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhb31	Saving Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhb33	Saving Rondache	13	item-1-19_r001_c005.png	13.png
+idbhb35	Saving Hopron	14	item-1-19_r001_c006.png	14.png
+idbhb37	Saving Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhb39	Saving Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhb41	Saving Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhb43	Saving Adarga	18	item-1-19_r002_c002.png	18.png
+idbhb45	Saving Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhb47	Saving Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhb50	Saving Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhc04	Fine Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhc07	Fine Buckler	2	item-1-19_r000_c002.png	2.png
+idbhc10	Fine Targe	3	item-1-19_r000_c003.png	3.png
+idbhc13	Fine Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhc16	Fine Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhc19	Fine Defender	6	item-1-19_r000_c006.png	6.png
+idbhc21	Fine Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhc23	Fine Scutum	8	item-1-19_r001_c000.png	8.png
+idbhc25	Fine Aspis	9	item-1-19_r001_c001.png	9.png
+idbhc27	Fine Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhc29	Fine Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhc31	Fine Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhc33	Fine Rondache	13	item-1-19_r001_c005.png	13.png
+idbhc35	Fine Hopron	14	item-1-19_r001_c006.png	14.png
+idbhc37	Fine Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhc39	Fine Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhc41	Fine Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhc43	Fine Adarga	18	item-1-19_r002_c002.png	18.png
+idbhc45	Fine Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhc47	Fine Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhc50	Fine Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhd04	Anti Sharp Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhd07	Anti Sharp Buckler	2	item-1-19_r000_c002.png	2.png
+idbhd10	Anti Sharp Targe	3	item-1-19_r000_c003.png	3.png
+idbhd13	Anti Sharp Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhd16	Anti Sharp Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhd19	Anti Sharp Defender	6	item-1-19_r000_c006.png	6.png
+idbhd21	Anti Sharp Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhd23	Anti Sharp Scutum	8	item-1-19_r001_c000.png	8.png
+idbhd25	Anti Sharp Aspis	9	item-1-19_r001_c001.png	9.png
+idbhd27	Anti Sharp Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhd29	Anti Sharp Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhd31	Anti Sharp Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhd33	Anti Sharp Rondache	13	item-1-19_r001_c005.png	13.png
+idbhd35	Anti Sharp Hopron	14	item-1-19_r001_c006.png	14.png
+idbhd37	Anti Sharp Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhd39	Anti Sharp Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhd41	Anti Sharp Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhd43	Anti Sharp Adarga	18	item-1-19_r002_c002.png	18.png
+idbhd45	Anti Sharp Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhd47	Anti Sharp Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhd50	Anti Sharp Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhe04	Strong Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhe07	Strong Buckler	2	item-1-19_r000_c002.png	2.png
+idbhe10	Strong Targe	3	item-1-19_r000_c003.png	3.png
+idbhe13	Strong Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhe16	Strong Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhe19	Strong Defender	6	item-1-19_r000_c006.png	6.png
+idbhe21	Strong Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhe23	Strong Scutum	8	item-1-19_r001_c000.png	8.png
+idbhe25	Strong Aspis	9	item-1-19_r001_c001.png	9.png
+idbhe27	Strong Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhe29	Strong Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhe31	Strong Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhe33	Strong Rondache	13	item-1-19_r001_c005.png	13.png
+idbhe35	Strong Hopron	14	item-1-19_r001_c006.png	14.png
+idbhe37	Strong Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhe39	Strong Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhe41	Strong Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhe43	Strong Adarga	18	item-1-19_r002_c002.png	18.png
+idbhe45	Strong Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhe47	Strong Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhe50	Strong Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhf04	Solid Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhf07	Solid Buckler	2	item-1-19_r000_c002.png	2.png
+idbhf10	Solid Targe	3	item-1-19_r000_c003.png	3.png
+idbhf13	Solid Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhf16	Solid Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhf19	Solid Defender	6	item-1-19_r000_c006.png	6.png
+idbhf21	Solid Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhf23	Solid Scutum	8	item-1-19_r001_c000.png	8.png
+idbhf25	Solid Aspis	9	item-1-19_r001_c001.png	9.png
+idbhf27	Solid Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhf29	Solid Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhf31	Solid Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhf33	Solid Rondache	13	item-1-19_r001_c005.png	13.png
+idbhf35	Solid Hopron	14	item-1-19_r001_c006.png	14.png
+idbhf37	Solid Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhf39	Solid Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhf41	Solid Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhf43	Solid Adarga	18	item-1-19_r002_c002.png	18.png
+idbhf45	Solid Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhf47	Solid Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhf50	Solid Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhg04	Strength Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhg07	Strength Buckler	2	item-1-19_r000_c002.png	2.png
+idbhg10	Strength Targe	3	item-1-19_r000_c003.png	3.png
+idbhg13	Strength Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhg16	Strength Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhg19	Strength Defender	6	item-1-19_r000_c006.png	6.png
+idbhg21	Strength Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhg23	Strength Scutum	8	item-1-19_r001_c000.png	8.png
+idbhg25	Strength Aspis	9	item-1-19_r001_c001.png	9.png
+idbhg27	Strength Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhg29	Strength Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhg31	Strength Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhg33	Strength Rondache	13	item-1-19_r001_c005.png	13.png
+idbhg35	Strength Hopron	14	item-1-19_r001_c006.png	14.png
+idbhg37	Strength Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhg39	Strength Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhg41	Strength Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhg43	Strength Adarga	18	item-1-19_r002_c002.png	18.png
+idbhg45	Strength Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhg47	Strength Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhg50	Strength Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhh04	Protection Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhh07	Protection Buckler	2	item-1-19_r000_c002.png	2.png
+idbhh10	Protection Targe	3	item-1-19_r000_c003.png	3.png
+idbhh13	Protection Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhh16	Protection Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhh19	Protection Defender	6	item-1-19_r000_c006.png	6.png
+idbhh21	Protection Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhh23	Protection Scutum	8	item-1-19_r001_c000.png	8.png
+idbhh25	Protection Aspis	9	item-1-19_r001_c001.png	9.png
+idbhh27	Protection Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhh29	Protection Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhh31	Protection Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhh33	Protection Rondache	13	item-1-19_r001_c005.png	13.png
+idbhh35	Protection Hopron	14	item-1-19_r001_c006.png	14.png
+idbhh37	Protection Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhh39	Protection Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhh41	Protection Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhh43	Protection Adarga	18	item-1-19_r002_c002.png	18.png
+idbhh45	Protection Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhh47	Protection Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhh50	Protection Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhi04	Vampire Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhi07	Vampire Buckler	2	item-1-19_r000_c002.png	2.png
+idbhi10	Vampire Targe	3	item-1-19_r000_c003.png	3.png
+idbhi13	Vampire Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhi16	Vampire Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhi19	Vampire Defender	6	item-1-19_r000_c006.png	6.png
+idbhi21	Vampire Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhi23	Vampire Scutum	8	item-1-19_r001_c000.png	8.png
+idbhi25	Vampire Aspis	9	item-1-19_r001_c001.png	9.png
+idbhi27	Vampire Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhi29	Vampire Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhi31	Vampire Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhi33	Vampire Rondache	13	item-1-19_r001_c005.png	13.png
+idbhi35	Vampire Hopron	14	item-1-19_r001_c006.png	14.png
+idbhi37	Vampire Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhi39	Vampire Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhi41	Vampire Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhi43	Vampire Adarga	18	item-1-19_r002_c002.png	18.png
+idbhi45	Vampire Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhi47	Vampire Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhi50	Vampire Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhj04	Guardian Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhj07	Guardian Buckler	2	item-1-19_r000_c002.png	2.png
+idbhj10	Guardian Targe	3	item-1-19_r000_c003.png	3.png
+idbhj13	Guardian Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhj16	Guardian Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhj19	Guardian Defender	6	item-1-19_r000_c006.png	6.png
+idbhj21	Guardian Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhj23	Guardian Scutum	8	item-1-19_r001_c000.png	8.png
+idbhj25	Guardian Aspis	9	item-1-19_r001_c001.png	9.png
+idbhj27	Guardian Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhj29	Guardian Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhj31	Guardian Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhj33	Guardian Rondache	13	item-1-19_r001_c005.png	13.png
+idbhj35	Guardian Hopron	14	item-1-19_r001_c006.png	14.png
+idbhj37	Guardian Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhj39	Guardian Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhj41	Guardian Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhj43	Guardian Adarga	18	item-1-19_r002_c002.png	18.png
+idbhj45	Guardian Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhj47	Guardian Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhj50	Guardian Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhk04	Sharp Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhk07	Sharp Buckler	2	item-1-19_r000_c002.png	2.png
+idbhk10	Sharp Targe	3	item-1-19_r000_c003.png	3.png
+idbhk13	Sharp Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhk16	Sharp Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhk19	Sharp Defender	6	item-1-19_r000_c006.png	6.png
+idbhk21	Sharp Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhk23	Sharp Scutum	8	item-1-19_r001_c000.png	8.png
+idbhk25	Sharp Aspis	9	item-1-19_r001_c001.png	9.png
+idbhk27	Sharp Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhk29	Sharp Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhk31	Sharp Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhk33	Sharp Rondache	13	item-1-19_r001_c005.png	13.png
+idbhk35	Sharp Hopron	14	item-1-19_r001_c006.png	14.png
+idbhk37	Sharp Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhk39	Sharp Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhk41	Sharp Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhk43	Sharp Adarga	18	item-1-19_r002_c002.png	18.png
+idbhk45	Sharp Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhk47	Sharp Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhk50	Sharp Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbhl04	Grand Round Shield	1	item-1-19_r000_c001.png	1.png
+idbhl07	Grand Buckler	2	item-1-19_r000_c002.png	2.png
+idbhl10	Grand Targe	3	item-1-19_r000_c003.png	3.png
+idbhl13	Grand Large Shield	4	item-1-19_r000_c004.png	4.png
+idbhl16	Grand Kite Shield	5	item-1-19_r000_c005.png	5.png
+idbhl19	Grand Defender	6	item-1-19_r000_c006.png	6.png
+idbhl21	Grand Tower Shield	7	item-1-19_r000_c007.png	7.png
+idbhl23	Grand Scutum	8	item-1-19_r001_c000.png	8.png
+idbhl25	Grand Aspis	9	item-1-19_r001_c001.png	9.png
+idbhl27	Grand Beam Shield	10	item-1-19_r001_c002.png	10.png
+idbhl29	Grand Beam Large Shield	11	item-1-19_r001_c003.png	11.png
+idbhl31	Grand Scale Shield	12	item-1-19_r001_c004.png	12.png
+idbhl33	Grand Rondache	13	item-1-19_r001_c005.png	13.png
+idbhl35	Grand Hopron	14	item-1-19_r001_c006.png	14.png
+idbhl37	Grand Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idbhl39	Grand Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbhl41	Grand Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idbhl43	Grand Adarga	18	item-1-19_r002_c002.png	18.png
+idbhl45	Grand Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbhl47	Grand Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbhl50	Grand Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbrd50	Crimson SubShield[Rare D]	45	item-1-19_r005_c005.png	45.png
+idbrd55	Crimson Hora SubShield[Rare D]	46	item-1-19_r005_c006.png	46.png
+idbre50	Infinity SubShield[Rare E]	45	item-1-19_r005_c005.png	45.png
+idbre55	Infinity Hora SubShield[Rare E]	46	item-1-19_r005_c006.png	46.png
+idbta39	Advanced Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbta41	Advanced Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbta43	Advanced Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbta45	Advanced Strength Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbta47	Advanced Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbta50	Advanced Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbta51	Advanced Strength Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbta54	Advanced Strength Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbta56	Advanced Strength Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbta77	Advanced Strength Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbta78	Advanced Strength Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbtb39	Saving Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbtb41	Saving Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbtb43	Saving Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbtb45	Saving Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbtb47	Saving Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbtb50	Saving Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtb51	Saving Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtb54	Saving Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbtb56	Saving Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbtb77	Saving Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbtb78	Saving Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbtc39	Fine Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbtc41	Fine Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbtc43	Fine Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbtc45	Fine Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbtc47	Fine Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbtc50	Fine Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtc51	Fine Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtc54	Fine Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbtc56	Fine Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbtc77	Fine Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbtc78	Fine Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbtd39	Anti-Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbtd41	Anti-Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbtd43	Anti-Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbtd45	Anti-Sharp Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbtd47	Anti-Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbtd50	Anti-Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtd51	Anti-Sharp Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtd54	Anti-Sharp Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbtd56	Anti-Sharp Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbtd77	Anti-Sharp Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbtd78	Anti-Sharp Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbte39	Strong Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbte41	Strong Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbte43	Strong Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbte45	Strong Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbte47	Strong Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbte50	Strong Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbte51	Strong Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbte54	Strong Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbte56	Strong Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbte77	Strong Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbte78	Strong Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbtf39	Solid Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbtf41	Solid Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbtf43	Solid Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbtf45	Solid Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbtf47	Solid Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbtf50	Solid Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtf51	Solid Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtf54	Solid Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbtf56	Solid Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbtf77	Solid Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbtf78	Solid Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbtg39	Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbtg41	Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbtg43	Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbtg45	Strength Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbtg47	Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbtg50	Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtg51	Strength Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtg54	Strength Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbtg56	Strength Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbtg77	Strength Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbtg78	Strength Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbth39	Protection Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbth41	Protection Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbth43	Protection Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbth45	Protection Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbth47	Protection Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbth50	Protection Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbth51	Protection Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbth54	Protection Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbth56	Protection Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbth77	Protection Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbth78	Protection Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbti39	Vampire Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbti41	Vampire Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbti43	Vampire Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbti45	Vampire Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbti47	Vampire Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbti50	Vampire Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbti51	Vampire Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbti54	Vampire Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbti56	Vampire Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbti77	Vampire Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbti78	Vampire Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbtj39	Guardian Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbtj41	Guardian Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbtj43	Guardian Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbtj45	Guardian Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbtj47	Guardian Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbtj50	Guardian Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtj51	Guardian Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtj54	Guardian Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbtj56	Guardian Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbtj77	Guardian Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbtj78	Guardian Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbtk39	Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbtk41	Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbtk43	Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbtk45	Sharp Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbtk47	Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbtk50	Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtk51	Sharp Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtk54	Sharp Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbtk56	Sharp Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbtk77	Sharp Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbtk78	Sharp Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbtl39	Grand Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbtl41	Grand Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbtl43	Grand Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbtl45	Grand Intense Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idbtl47	Grand Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbtl50	Grand Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtl51	Grand Superior Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbtl54	Grand Superior Adarga Shield	18	item-1-19_r002_c002.png	18.png
+idbtl56	Grand Superior Heater Shield	44	item-1-19_r005_c004.png	44.png
+idbtl77	Grand Intense Beam Parvise Shield [No Trade]	19	item-1-19_r002_c003.png	19.png
+idbtl78	Grand Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbua39	Advanced Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbua41	Advanced Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbua43	Advanced Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbua45	Advanced Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbua47	Advanced Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbua50	Advanced Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbub39	Saving Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbub41	Saving Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbub43	Saving Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbub45	Saving Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbub47	Saving Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbub50	Saving Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbuc39	Fine Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbuc41	Fine Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbuc43	Fine Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbuc45	Fine Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbuc47	Fine Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbuc50	Fine Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbud39	Anti-Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbud41	Anti-Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbud43	Anti-Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbud45	Anti-Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbud47	Anti-Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbud50	Anti-Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbue39	Strong Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbue41	Strong Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbue43	Strong Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbue45	Strong Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbue47	Strong Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbue50	Strong Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbuf39	Solid Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbuf41	Solid Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbuf43	Solid Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbuf45	Solid Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbuf47	Solid Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbuf50	Solid Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbug39	Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbug41	Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbug43	Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbug45	Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbug47	Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbug50	Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbuh39	Protection Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbuh41	Protection Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbuh43	Protection Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbuh45	Protection Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbuh47	Protection Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbuh50	Protection Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbui39	Vampire Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbui41	Vampire Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbui43	Vampire Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbui45	Vampire Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbui47	Vampire Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbui50	Vampire Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbuj39	Guardian Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbuj41	Guardian Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbuj43	Guardian Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbuj45	Guardian Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbuj47	Guardian Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbuj50	Guardian Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbuk39	Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbuk41	Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbuk43	Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbuk45	Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbuk47	Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbuk50	Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbul39	Grand Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbul41	Grand Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbul43	Grand Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbul45	Grand Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbul47	Grand Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbul50	Grand Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbva39	Advanced Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbva41	Advanced Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbva43	Advanced Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbva45	Advanced Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbva47	Advanced Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbva50	Advanced Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvb39	Saving Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvb41	Saving Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvb43	Saving Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvb45	Saving Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvb47	Saving Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvb50	Saving Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvc39	Fine Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvc41	Fine Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvc43	Fine Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvc45	Fine Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvc47	Fine Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvc50	Fine Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvd39	Anti-Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvd41	Anti-Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvd43	Anti-Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvd45	Anti-Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvd47	Anti-Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvd50	Anti-Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbve39	Strong Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbve41	Strong Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbve43	Strong Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbve45	Strong Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbve47	Strong Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbve50	Strong Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvf39	Solid Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvf41	Solid Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvf43	Solid Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvf45	Solid Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvf47	Solid Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvf50	Solid Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvg39	Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvg41	Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvg43	Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvg45	Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvg47	Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvg50	Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvh39	Protection Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvh41	Protection Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvh43	Protection Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvh45	Protection Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvh47	Protection Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvh50	Protection Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvi39	Vampire Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvi41	Vampire Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvi43	Vampire Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvi45	Vampire Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvi47	Vampire Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvi50	Vampire Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvj39	Guardian Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvj41	Guardian Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvj43	Guardian Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvj45	Guardian Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvj47	Guardian Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvj50	Guardian Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvk39	Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvk41	Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvk43	Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvk45	Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvk47	Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvk50	Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbvl39	Grand Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbvl41	Grand Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbvl43	Grand Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbvl45	Grand Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbvl47	Grand Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbvl50	Grand Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwa39	Advanced Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwa41	Advanced Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwa43	Advanced Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwa45	Advanced Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwa47	Advanced Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwa50	Advanced Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwb39	Saving Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwb41	Saving Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwb43	Saving Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwb45	Saving Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwb47	Saving Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwb50	Saving Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwc39	Fine Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwc41	Fine Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwc43	Fine Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwc45	Fine Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwc47	Fine Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwc50	Fine Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwd39	Anti-Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwd41	Anti-Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwd43	Anti-Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwd45	Anti-Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwd47	Anti-Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwd50	Anti-Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwe39	Strong Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwe41	Strong Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwe43	Strong Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwe45	Strong Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwe47	Strong Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwe50	Strong Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwf39	Solid Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwf41	Solid Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwf43	Solid Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwf45	Solid Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwf47	Solid Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwf50	Solid Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwg39	Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwg41	Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwg43	Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwg45	Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwg47	Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwg50	Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwh39	Protection Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwh41	Protection Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwh43	Protection Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwh45	Protection Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwh47	Protection Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwh50	Protection Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwi39	Vampire Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwi41	Vampire Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwi43	Vampire Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwi45	Vampire Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwi47	Vampire Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwi50	Vampire Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwj39	Guardian Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwj41	Guardian Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwj43	Guardian Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwj45	Guardian Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwj47	Guardian Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwj50	Guardian Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwk39	Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwk41	Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwk43	Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwk45	Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwk47	Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwk50	Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbwl39	Grand Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbwl41	Grand Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbwl43	Grand Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbwl45	Grand Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbwl47	Grand Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbwl50	Grand Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxa39	Advanced Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxa41	Advanced Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxa43	Advanced Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxa45	Advanced Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxa47	Advanced Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxa50	Advanced Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxb39	Saving Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxb41	Saving Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxb43	Saving Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxb45	Saving Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxb47	Saving Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxb50	Saving Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxc39	Fine Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxc41	Fine Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxc43	Fine Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxc45	Fine Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxc47	Fine Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxc50	Fine Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxd39	Anti-Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxd41	Anti-Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxd43	Anti-Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxd45	Anti-Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxd47	Anti-Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxd50	Anti-Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxe39	Strong Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxe41	Strong Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxe43	Strong Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxe45	Strong Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxe47	Strong Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxe50	Strong Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxf39	Solid Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxf41	Solid Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxf43	Solid Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxf45	Solid Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxf47	Solid Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxf50	Solid Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxg39	Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxg41	Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxg43	Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxg45	Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxg47	Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxg50	Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxh39	Protection Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxh41	Protection Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxh43	Protection Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxh45	Protection Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxh47	Protection Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxh50	Protection Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxi39	Vampire Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxi41	Vampire Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxi43	Vampire Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxi45	Vampire Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxi47	Vampire Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxi50	Vampire Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxj39	Guardian Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxj41	Guardian Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxj43	Guardian Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxj45	Guardian Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxj47	Guardian Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxj50	Guardian Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxk39	Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxk41	Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxk43	Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxk45	Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxk47	Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxk50	Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbxl39	Grand Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbxl41	Grand Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbxl43	Grand Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbxl45	Grand Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbxl47	Grand Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbxl50	Grand Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbya39	Advanced Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbya41	Advanced Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbya43	Advanced Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbya45	Advanced Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbya47	Advanced Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbya50	Advanced Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbya80	Advanced Strength Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbya81	Advanced Strength Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbya82	Advanced Strength Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyb39	Saving Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyb41	Saving Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyb43	Saving Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyb45	Saving Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyb47	Saving Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyb50	Saving Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyb80	Saving Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyb81	Saving Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyb82	Saving Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyc39	Fine Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyc41	Fine Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyc43	Fine Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyc45	Fine Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyc47	Fine Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyc50	Fine Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyc80	Fine Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyc81	Fine Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyc82	Fine Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyd39	Anti-Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyd41	Anti-Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyd43	Anti-Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyd45	Anti-Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyd47	Anti-Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyd50	Anti-Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyd80	Anti-Sharp Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyd81	Anti-Sharp Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyd82	Anti-Sharp Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbye39	Strong Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbye41	Strong Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbye43	Strong Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbye45	Strong Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbye47	Strong Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbye50	Strong Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbye80	Strong Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbye81	Strong Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbye82	Strong Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyf39	Solid Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyf41	Solid Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyf43	Solid Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyf45	Solid Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyf47	Solid Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyf50	Solid Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyf80	Solid Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyf81	Solid Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyf82	Solid Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyg39	Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyg41	Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyg43	Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyg45	Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyg47	Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyg50	Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyg80	Strength Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyg81	Strength Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyg82	Strength Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyh39	Protection Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyh41	Protection Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyh43	Protection Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyh45	Protection Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyh47	Protection Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyh50	Protection Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyh80	Protection Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyh81	Protection Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyh82	Protection Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyi39	Vampire Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyi41	Vampire Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyi43	Vampire Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyi45	Vampire Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyi47	Vampire Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyi50	Vampire Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyi80	Vampire Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyi81	Vampire Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyi82	Vampire Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyj39	Guardian Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyj41	Guardian Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyj43	Guardian Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyj45	Guardian Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyj47	Guardian Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyj50	Guardian Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyj80	Guardian Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyj81	Guardian Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyj82	Guardian Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyk39	Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyk41	Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyk43	Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyk45	Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyk47	Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyk50	Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyk80	Sharp Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyk81	Sharp Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyk82	Sharp Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbyl39	Grand Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbyl41	Grand Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbyl43	Grand Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbyl45	Grand Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbyl47	Grand Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbyl50	Grand Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbyl80	Grand Intense Hora Shield [No Trade]	21	item-1-19_r002_c005.png	21.png
+idbyl81	Grand Intense Hora Shield [Rent 7 Days]	21	item-1-19_r002_c005.png	21.png
+idbyl82	Grand Intense Hora Shield [Rent 14 Days]	21	item-1-19_r002_c005.png	21.png
+idbza39	Advanced Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbza41	Advanced Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbza43	Advanced Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbza45	Advanced Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbza47	Advanced Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbza50	Advanced Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzb39	Saving Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzb41	Saving Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzb43	Saving Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzb45	Saving Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzb47	Saving Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzb50	Saving Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzc39	Fine Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzc41	Fine Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzc43	Fine Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzc45	Fine Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzc47	Fine Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzc50	Fine Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzd39	Anti-Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzd41	Anti-Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzd43	Anti-Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzd45	Anti-Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzd47	Anti-Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzd50	Anti-Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbze39	Strong Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbze41	Strong Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbze43	Strong Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbze45	Strong Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbze47	Strong Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbze50	Strong Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzf39	Solid Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzf41	Solid Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzf43	Solid Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzf45	Solid Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzf47	Solid Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzf50	Solid Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzg39	Strength Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzg41	Strength Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzg43	Strength Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzg45	Strength Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzg47	Strength Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzg50	Strength Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzh39	Protection Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzh41	Protection Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzh43	Protection Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzh45	Protection Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzh47	Protection Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzh50	Protection Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzi39	Vampire Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzi41	Vampire Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzi43	Vampire Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzi45	Vampire Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzi47	Vampire Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzi50	Vampire Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzj39	Guardian Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzj41	Guardian Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzj43	Guardian Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzj45	Guardian Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzj47	Guardian Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzj50	Guardian Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzk39	Sharp Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzk41	Sharp Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzk43	Sharp Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzk45	Sharp Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzk47	Sharp Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzk50	Sharp Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idbzl39	Grand Intense Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idbzl41	Grand Intense Farvis Shield	17	item-1-19_r002_c001.png	17.png
+idbzl43	Grand Intense Adarga	18	item-1-19_r002_c002.png	18.png
+idbzl45	Grand Beam Farvis Shield	19	item-1-19_r002_c003.png	19.png
+idbzl47	Grand Intense Heater Shield	20	item-1-19_r002_c004.png	20.png
+idbzl50	Grand Intense Hora Shield	21	item-1-19_r002_c005.png	21.png
+idesb55	Ancient Elven Shield	46	item-1-19_r005_c006.png	46.png
+idetw01	Translation	45	item-1-19_r005_c005.png	45.png
+idetw02	Translation	45	item-1-19_r005_c005.png	45.png
+idetw03	Translation	45	item-1-19_r005_c005.png	45.png
+idmsb55	Ancient Metal Elven Shield	45	item-1-19_r005_c005.png	45.png
+idqsa01	DarkRay HopeLoan	14	item-1-19_r001_c006.png	14.png
+idqsa02	DarkRay Mirror Shield	15	item-1-19_r001_c007.png	15.png
+idqsa03	DarkRay Gothic Shield	16	item-1-19_r002_c000.png	16.png
+idqsa04	DarkRay Parvise Shield	17	item-1-19_r002_c001.png	17.png
+idqsa05	DarkRay Adarga	18	item-1-19_r002_c002.png	18.png
+idqsa06	DarkRay Beam Parvise Shield	19	item-1-19_r002_c003.png	19.png
+idqsa07	DarkRay Heater Shield	20	item-1-19_r002_c004.png	20.png
+idqsa08	DarkRay Hora Shield	21	item-1-19_r002_c005.png	21.png
+idqsa09	DarkRay Black Heater Shield	44	item-1-19_r005_c004.png	44.png
+idqsa10	DarkRay Large Protector	35	item-1-19_r004_c003.png	35.png
+idqsa11	DarkRay Crystal Protector	36	item-1-19_r004_c004.png	36.png
+idqsa12	DarkRay Round Protector	37	item-1-19_r004_c005.png	37.png
+idqsa13	DarkRay Beam Cross Protector	38	item-1-19_r004_c006.png	38.png
+idqsa14	DarkRay Beam Round Protector	39	item-1-19_r004_c007.png	39.png
+idqsa15	DarkRay Golden Protector	40	item-1-19_r005_c000.png	40.png
+idqsa16	DarkRay Seek Protector	41	item-1-19_r005_c001.png	41.png
+idqsa17	DarkRay Platinum Protector	42	item-1-19_r005_c002.png	42.png
+idqsa18	DarkRay Black Seek Protector	43	item-1-19_r005_c003.png	43.png
+idxxx01	Blocking Shield for Adventurers	46	item-1-19_r005_c006.png	46.png
