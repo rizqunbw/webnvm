@@ -11,6 +11,10 @@
      Black +1/+2/+3 = 15/14/13, Blue = 3/2/1, Green = 12/11/10,
      Red = 6/5/4, Yellow = 9/8/7.
    To add a category later, add its combos to COMBOS and a pill in combine.html.
+   v2 (2026-11-28): redesign — centered hero, icon tiles, gradient modal header.
+   The modal is moved to <body> on open: inside the article an ancestor
+   transform breaks position:fixed and the dialog lands cut off. Its CSS
+   is scoped under its own id #nvm-combine-modal, so the move is safe.
 */
 (function () {
   "use strict";
@@ -164,6 +168,10 @@
     for (var i = 0; i < COMBOS.length; i++) if (COMBOS[i].id === id) { c = COMBOS[i]; break; }
     if (!c) return;
     current = c; currentMode = "ore";
+    /* Move the dialog to <body>: inside the article, an ancestor transform
+       makes position:fixed relative to that ancestor, so the dialog lands
+       offset / cut off instead of centered on the viewport. */
+    if (modal.parentNode !== document.body) document.body.appendChild(modal);
     modalBody.innerHTML = detailHtml(c, "ore");
     modal.hidden = false;
     document.body.style.overflow = "hidden";
