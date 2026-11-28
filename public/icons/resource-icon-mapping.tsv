@@ -35,6 +35,9 @@ irani01	Animus Blessing [Rent 4 Hours]	295	item-1-9_r009_c007.png	295.png
 irara55	Coupon Armor Lv. 55 Intense +6	580	item-1-9_r018_c004.png	580.png
 irara57	Coupon Armor Lv. 57 [Rare B] +6	588	item-1-9_r018_c012.png	588.png
 irara60	Coupon Armor Lv. 60 [Rare B] +6	596	item-1-9_r018_c020.png	596.png
+irarr57	Coupon Armor Lv. 57 [Rare D] +6 [Rent 7 Days]	625	item-1-9_r019_c017.png	625.png
+irarr60	Coupon Armor Lv. 60 [Rare D] +6 [Rent 7 Days]	626	item-1-9_r019_c018.png	626.png
+irarr63	Coupon Armor Lv. 63 [Rare D] +6 [Rent 14 Days]	627	item-1-9_r019_c019.png	627.png
 iratk01	Lv. 1 Attack Power Catalyst	322	item-1-9_r010_c002.png	322.png
 iratk02	Lv. 2 Attack Power Catalyst	322	item-1-9_r010_c002.png	322.png
 iratk03	Lv. 3 Attack Power Catalyst	322	item-1-9_r010_c002.png	322.png
@@ -122,6 +125,9 @@ irboc70	Coupon Material Patron Siege Bow (Recipe C)	451	item-1-9_r014_c003.png	4
 irbod65	Coupon Material Saint Siege Bow (Recipe D)	368	item-1-9_r011_c016.png	368.png
 irbod67	Coupon Material Advanced Saint Siege Bow (Recipe D)	408	item-1-9_r012_c024.png	408.png
 irbod70	Coupon Material Patron Siege Bow (Recipe D)	452	item-1-9_r014_c004.png	452.png
+irbpm57	Coupon Battlepass Lv. 57 [Rare D] Fullset +6 [Rent 7 Days]	631	item-1-9_r019_c023.png	631.png
+irbpm60	Coupon Battlepass Lv. 60 [Rare D] Fullset +6 [Rent 7 Days]	632	item-1-9_r019_c024.png	632.png
+irbpm63	Coupon Battlepass Lv. 63 [Rare D] Fullset +6 [Rent 14 Days]	633	item-1-9_r019_c025.png	633.png
 irbud01	Lucky Beads 1Hr	82	item-1-9_r002_c018.png	82.png
 irbud02	Blessed Beads 10Mins	83	item-1-9_r002_c019.png	83.png
 irbud03	Blessed Beads 30Mins	83	item-1-9_r002_c019.png	83.png
@@ -532,6 +538,9 @@ ireyl01	Yellow ExcelSiar Piece	56	item-1-9_r001_c024.png	56.png
 irfaa55	Coupon Force/Launcher Armor Lv. 55 Intense +6	583	item-1-9_r018_c007.png	583.png
 irfaa57	Coupon Force/Launcher Armor Lv. 57 [Rare B] +6	591	item-1-9_r018_c015.png	591.png
 irfaa60	Coupon Force/Launcher Armor Lv. 60 [Rare B] +6	599	item-1-9_r018_c023.png	599.png
+irfar57	Coupon Force/Launcher Armor Lv. 57 [Rare D] +6 [Rent 7 Days]	614	item-1-9_r019_c006.png	614.png
+irfar60	Coupon Force/Launcher Armor Lv. 60 [Rare D] +6 [Rent 7 Days]	617	item-1-9_r019_c009.png	617.png
+irfar63	Coupon Force/Launcher Armor Lv. 63 [Rare D] +6 [Rent 14 Days]	620	item-1-9_r019_c012.png	620.png
 irfia65	Coupon Material Saint Gettling (Ore)	369	item-1-9_r011_c017.png	369.png
 irfia67	Coupon Material Advanced Saint Gettling (Ore)	409	item-1-9_r012_c025.png	409.png
 irfia70	Coupon Material Patron Gettling (Ore)	453	item-1-9_r014_c005.png	453.png
@@ -950,6 +959,9 @@ irqsa19	Berserker Certificate[Cash]	214	item-1-9_r006_c022.png	214.png
 irraa55	Coupon Long-Range Armor Lv. 55 Intense +6	582	item-1-9_r018_c006.png	582.png
 irraa57	Coupon Long-Range Armor Lv. 57 [Rare B] +6	590	item-1-9_r018_c014.png	590.png
 irraa60	Coupon Long-Range Armor Lv. 60 [Rare B] +6	598	item-1-9_r018_c022.png	598.png
+irrar57	Coupon Long-Range Armor Lv. 57 [Rare D] +6 [Rent 7 Days]	613	item-1-9_r019_c005.png	613.png
+irrar60	Coupon Long-Range Armor Lv. 60 [Rare D] +6 [Rent 7 Days]	616	item-1-9_r019_c008.png	616.png
+irrar63	Coupon Long-Range Armor Lv. 63 [Rare D] +6 [Rent 14 Days]	619	item-1-9_r019_c011.png	619.png
 irres01	Red Stone	75	item-1-9_r002_c011.png	75.png
 irres02	Red Stone Piece	75	item-1-9_r002_c011.png	75.png
 irres03	Blue Gift Fragment[A]	204	item-1-9_r006_c012.png	204.png
@@ -1037,6 +1049,9 @@ irshp08	Coupon Material Shoes Lv. 65 (Recipe D)	572	item-1-9_r017_c028.png	572.p
 irshp09	Coupon Material Shoes Lv. 70 (Recipe C)	573	item-1-9_r017_c029.png	573.png
 irshp10	Coupon Material Shoes Lv. 67 (Recipe D)	574	item-1-9_r017_c030.png	574.png
 irshp11	Coupon Material Shoes Lv. 70 (Recipe D)	575	item-1-9_r017_c031.png	575.png
+irshr57	Coupon Shield Lv. 50>45 [Type C] / Lv. 57 [Rare D] [7 Days] +6	628	item-1-9_r019_c020.png	628.png
+irshr60	Coupon Shield Lv. 50>45 [Type C] / Lv. 60 [Rare D] [7 Days] +6	629	item-1-9_r019_c021.png	629.png
+irshr63	Coupon Shield Lv. 50>45 [Type C] / Lv. 63 [Rare D] [14 Days] +6	630	item-1-9_r019_c022.png	630.png
 irslg01	[T6] Shiny Luck Jewel Coupon	608	item-1-9_r019_c000.png	608.png
 irsoa65	Coupon Material Close-Range Shoes Lv. 65 (Ore)	565	item-1-9_r017_c021.png	565.png
 irsoa67	Coupon Material Close-Range Shoes Lv. 67 (Ore)	566	item-1-9_r017_c022.png	566.png
@@ -1160,6 +1175,9 @@ iruwd70	Coupon Material Close-Range Upper Lv. 70 (Recipe D)	542	item-1-9_r016_c0
 irwaa55	Coupon Close-Range Armor Lv. 55 Intense +6	581	item-1-9_r018_c005.png	581.png
 irwaa57	Coupon Close-Range Armor Lv. 57 [Rare B] +6	589	item-1-9_r018_c013.png	589.png
 irwaa60	Coupon Close-Range Armor Lv. 60 [Rare B] +6	597	item-1-9_r018_c021.png	597.png
+irwar57	Coupon Close-Range Armor Lv. 57 [Rare D] +6 [Rent 7 Days]	612	item-1-9_r019_c004.png	612.png
+irwar60	Coupon Close-Range Armor Lv. 60 [Rare D] +6 [Rent 7 Days]	615	item-1-9_r019_c007.png	615.png
+irwar63	Coupon Close-Range Armor Lv. 63 [Rare D] +6 [Rent 14 Days]	618	item-1-9_r019_c010.png	618.png
 irwav01	Halomental Wave	134	item-1-9_r004_c006.png	134.png
 irwcp01	Coupon Material Weapon Lv. 65 (Ore)	469	item-1-9_r014_c021.png	469.png
 irwcp02	Coupon Material Weapon Lv. 67 (Ore)	470	item-1-9_r014_c022.png	470.png
@@ -1175,3 +1193,6 @@ irwcp11	Coupon Material Weapon Lv. 70 (Recipe D)	479	item-1-9_r014_c031.png	479.
 irwpa55	Coupon Weapon Lv. 55 Intense +6	579	item-1-9_r018_c003.png	579.png
 irwpa57	Coupon Weapon Lv. 57 [Rare B] +6	587	item-1-9_r018_c011.png	587.png
 irwpa60	Coupon Weapon Lv. 60 [Rare B] +6	595	item-1-9_r018_c019.png	595.png
+irwra57	Coupon Weapon Lv. 57 [Rare D] +6 [Rent 7 Days]	609	item-1-9_r019_c001.png	609.png
+irwra60	Coupon Weapon Lv. 60 [Rare D] +6 [Rent 7 Days]	610	item-1-9_r019_c002.png	610.png
+irwra63	Coupon Weapon Lv. 63 [Rare D] +6 [Rent 14 Days]	611	item-1-9_r019_c003.png	611.png
