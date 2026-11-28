@@ -1,0 +1,23 @@
+code	name	icon	png_source	png
+lknpc00	UMT Disposable Pager	1	item-1-36_r000_c001.png	1.png
+lknpc01	UMT Pager	2	item-1-36_r000_c002.png	2.png
+lknpc02	UMT Disposable Pager	1	item-1-36_r000_c001.png	1.png
+lknpc03	UMT Pager	2	item-1-36_r000_c002.png	2.png
+lknpc04	UMT Disposable Pager	1	item-1-36_r000_c001.png	1.png
+lknpc05	UMT Pager	2	item-1-36_r000_c002.png	2.png
+lknpc06	Storage Disposable Beeper	4	item-1-36_r000_c004.png	4.png
+lknpc07	Storage Beeper	4	item-1-36_r000_c004.png	4.png
+lknpc08	Storage Disposable Beeper	5	item-1-36_r000_c005.png	5.png
+lknpc09	Storage Beeper	5	item-1-36_r000_c005.png	5.png
+lknpc10	Storage Disposable Beeper	6	item-1-36_r000_c006.png	6.png
+lknpc11	Warehouse Beeper	6	item-1-36_r000_c006.png	6.png
+lknpc12	Combination Disposable Beeper	13	item-1-36_r000_c013.png	13.png
+lknpc13	Combination Beeper	14	item-1-36_r000_c014.png	14.png
+lknpc14	Combination Disposable Beeper	15	item-1-36_r000_c015.png	15.png
+lknpc15	Combination Beeper	16	item-1-36_r001_c000.png	16.png
+lknpc16	Combination DisposableBeeper	17	item-1-36_r001_c001.png	17.png
+lknpc17	Combination Beeper	18	item-1-36_r001_c002.png	18.png
+lknpc18	Expensive Consumable Merchant Beeper	19	item-1-36_r001_c003.png	19.png
+lknpc19	Expensive Consumable Merchant Beeper	20	item-1-36_r001_c004.png	20.png
+lknpc20	Expensive Consumable Merchant Beeper	21	item-1-36_r001_c005.png	21.png
+lknpc21	Unit Merchant Beeper	22	item-1-36_r001_c006.png	22.png
