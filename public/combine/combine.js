@@ -136,38 +136,27 @@
       slots.push(slotHtml(iconUrl("resource", c.oreB.icon), m.ore, c.oreB.name, oreSourceHtml(c.oreB)));
     }
 
-    /* Chance line: only the outcomes of the ACTIVE route.
-       Recipe D yields fail + D only (never B/C) — fail = 100 - success.
-       Each outcome is colored: Fail red, B yellow, C orange, D blue. */
+    /* Result list: one row per Excel outcome. Each row shows its % chance
+       (colored: Fail red, B yellow, C green, D blue), the result name
+       (colored by grade; the Normal/fail name stays white) and the +/slot
+       note. No grade labels — the grade is in the name and its color.
+       Fail returns the Normal item (same + and slots); success is the
+       grade result at +0, 7 Slots. */
     var ch = isRecipe ? c.chances.recipe : c.chances.ore;
-    var chanceLine = "";
-    if (isRecipe) {
-      chanceLine = '<span class="nvm-combine__chance-fail">Fail: ' + pct(100 - ch[grade]) + '%</span> &nbsp;•&nbsp; <span class="nvm-combine__chance-' + grade.toLowerCase() + '">Grade ' + grade + ': ' + pct(ch[grade]) + '%</span>';
-    } else {
-      var parts = ['<span class="nvm-combine__chance-fail">Fail: ' + pct(ch.fail) + '%</span>'];
-      if (ch.B !== undefined) parts.push('<span class="nvm-combine__chance-b">Grade B: ' + pct(ch.B) + '%</span>');
-      if (ch.C !== undefined) parts.push('<span class="nvm-combine__chance-c">Grade C: ' + pct(ch.C) + '%</span>');
-      if (ch.D !== undefined) parts.push('<span class="nvm-combine__chance-d">Grade D: ' + pct(ch.D) + '%</span>');
-      chanceLine = parts.join(" &nbsp;•&nbsp; ");
-    }
-
-    /* Result list: one row per Excel outcome, each with its own icon,
-       % chance, result name and +/slot note. Fail returns the Normal item
-       (same + and slots); success is the grade result at +0, 7 Slots. */
-    function resultRow(pctVal, gradeLabel, gradeClass, name, note) {
+    function resultRow(pctVal, gradeClass, name, note) {
       return '<div class="nvm-combine__result ' + gradeClass + '"><img src="' + iconUrl(c.iconCat, c.icon) + '" alt="" width="42" height="42" loading="lazy"><div class="nvm-combine__result-body">'
-        + '<span class="nvm-combine__result-line"><span class="nvm-combine__result-pct">' + pct(pctVal) + '%</span><span class="nvm-combine__result-grade">' + gradeLabel + '</span></span>'
+        + '<span class="nvm-combine__result-pct">' + pct(pctVal) + '%</span>'
         + '<span class="nvm-combine__result-name">' + name + '</span>'
         + '<span class="nvm-combine__result-note">' + note + '</span></div></div>';
     }
     var results = [];
     if (isRecipe) {
-      results.push(resultRow(100 - ch[grade], "Fail", "nvm-combine__result--fail", c.name, "Normal — same + and slots"));
-      results.push(resultRow(ch[grade], "Grade " + grade, GRADE_CLASS[grade], c.results[grade], "+0, 7 Slots"));
+      results.push(resultRow(100 - ch[grade], "nvm-combine__result--fail", c.name, "Normal — same + and slots"));
+      results.push(resultRow(ch[grade], GRADE_CLASS[grade], c.results[grade], "+0, 7 Slots"));
     } else {
-      results.push(resultRow(ch.fail, "Fail", "nvm-combine__result--fail", c.name, "Normal — same + and slots"));
+      results.push(resultRow(ch.fail, "nvm-combine__result--fail", c.name, "Normal — same + and slots"));
       Object.keys(c.results).forEach(function (g) {
-        results.push(resultRow(ch[g], "Grade " + g, GRADE_CLASS[g], c.results[g], "+0, 7 Slots"));
+        results.push(resultRow(ch[g], GRADE_CLASS[g], c.results[g], "+0, 7 Slots"));
       });
     }
 
@@ -185,7 +174,6 @@
       + '<div class="nvm-combine__tabs" role="tablist">' + tabs.join("") + '</div>'
       + '<div class="nvm-combine__modal-cols"><div class="nvm-combine__mats"><h4>Material Needed</h4><div class="nvm-combine__slots">' + slots.join("") + '</div></div>'
       + '<div class="nvm-combine__side"><h4>Combination Fee</h4><p class="nvm-combine__fee">' + money(m.fee) + ' Money</p>'
-      + '<h4>Combination Chance</h4><p class="nvm-combine__chance">' + chanceLine + '</p>'
       + '<h4>Combination Result</h4><div class="nvm-combine__results">' + results.join("") + '</div>'
       + '</div></div>';
   }
