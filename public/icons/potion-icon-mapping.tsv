@@ -1,0 +1,797 @@
+code	name	icon	png_source	png
+ipaad00	Over Drive Charger	63	item-1-6_r001_c031.png	63.png
+ipaad01	Advanced Over Drive Charger	63	item-1-6_r001_c031.png	63.png
+ipaad02	Maximum Adrenalin Charger	236	item-1-6_r007_c012.png	236.png
+ipabc01	Elf's Blood	298	item-1-6_r009_c010.png	298.png
+ipabc02	Elf's Tear	299	item-1-6_r009_c011.png	299.png
+ipach01	AidHPPotion 4000	119	item-1-6_r003_c023.png	119.png
+ipaco01	Composed Charger	77	item-1-6_r002_c013.png	77.png
+ipaco02	JikNeoSacredWater	77	item-1-6_r002_c013.png	77.png
+ipacu00	Cure Charger 	66	item-1-6_r002_c002.png	66.png
+ipacu01	Cure Charger	66	item-1-6_r002_c002.png	66.png
+ipaff01	FP Electrolyte+50	41	item-1-6_r001_c009.png	41.png
+ipaff02	FP Electrolyte+125	42	item-1-6_r001_c010.png	42.png
+ipaff03	FP Electrolyte+250	43	item-1-6_r001_c011.png	43.png
+ipaff04	FP Electrolyte+500	44	item-1-6_r001_c012.png	44.png
+ipaff05	FP Electrolyte+1000	45	item-1-6_r001_c013.png	45.png
+ipaff06	FP Electrolyte+1500	46	item-1-6_r001_c014.png	46.png
+ipaff07	FP Electrolyte+2000	47	item-1-6_r001_c015.png	47.png
+ipaff08	FP Electrolyte+2500	48	item-1-6_r001_c016.png	48.png
+ipafp00	Training Mirror FP Charger 50	41	item-1-6_r001_c009.png	41.png
+ipafp01	Mirror FP Charger 50	41	item-1-6_r001_c009.png	41.png
+ipafp02	Mirror FP Charger 125	42	item-1-6_r001_c010.png	42.png
+ipafp03	Mirror FP Charger 250	43	item-1-6_r001_c011.png	43.png
+ipafp04	Mirror FP Charger 500	44	item-1-6_r001_c012.png	44.png
+ipafp05	Mirror FP Charger 1000	45	item-1-6_r001_c013.png	45.png
+ipafp06	Mirror FP Charger 1500	46	item-1-6_r001_c014.png	46.png
+ipafp07	Mirror FP Charger 2000	47	item-1-6_r001_c015.png	47.png
+ipafp08	Mirror FP Charger 2500	48	item-1-6_r001_c016.png	48.png
+ipafp09	MirrorFPCharger+50	41	item-1-6_r001_c009.png	41.png
+ipafp10	MirrorFPCharger+125	42	item-1-6_r001_c010.png	42.png
+ipafp11	MirrorFPCharger+250	43	item-1-6_r001_c011.png	43.png
+ipafp12	MirrorFPCharger+500	44	item-1-6_r001_c012.png	44.png
+ipafp13	MirrorFPCharger+1000	45	item-1-6_r001_c013.png	45.png
+ipafp14	MirrorFPCharger+1500	46	item-1-6_r001_c014.png	46.png
+ipafp15	MirrorFPCharger+2000	47	item-1-6_r001_c015.png	47.png
+ipafp16	MirrorFPCharger+2500	48	item-1-6_r001_c016.png	48.png
+ipafp21	Infinity Mirror FP Charger 2500 [Rent 8 Hours]	48	item-1-6_r001_c016.png	48.png
+ipafp22	Infinity Mirror FP Charger 2500 [Rent 1 Day]	48	item-1-6_r001_c016.png	48.png
+ipafp23	Infinity Mirror FP Charger 2500 [Rent 7 Days]	48	item-1-6_r001_c016.png	48.png
+ipafp24	Infinity Mirror FP Charger 2500 [Rent 30 Days]	48	item-1-6_r001_c016.png	48.png
+ipahd21	Infinity Offense Charger[Premium] [Rent 8 Hours]	136	item-1-6_r004_c008.png	136.png
+ipahh01	Support HP Electrolyte+100	17	item-1-6_r000_c017.png	17.png
+ipahh02	Support HP Electrolyte+250	18	item-1-6_r000_c018.png	18.png
+ipahh03	Support HP Electrolyte+500	19	item-1-6_r000_c019.png	19.png
+ipahh04	Support HP Electrolyte+1000	20	item-1-6_r000_c020.png	20.png
+ipahh05	Support HP Electrolyte+2000	21	item-1-6_r000_c021.png	21.png
+ipahh06	Support HP Electrolyte+3000	22	item-1-6_r000_c022.png	22.png
+ipahh07	Support HP Electrolyte+4000	23	item-1-6_r000_c023.png	23.png
+ipahh08	Support HP Electrolyte+5000	24	item-1-6_r000_c024.png	24.png
+ipahp00	Training Venom HP Charger 100	17	item-1-6_r000_c017.png	17.png
+ipahp01	Aid HP Charger 100	17	item-1-6_r000_c017.png	17.png
+ipahp02	Aid HP Charger 250	18	item-1-6_r000_c018.png	18.png
+ipahp03	Aid HP Charger 500	19	item-1-6_r000_c019.png	19.png
+ipahp04	Aid HP Charger 1000	20	item-1-6_r000_c020.png	20.png
+ipahp05	Aid HP Charger 2000	21	item-1-6_r000_c021.png	21.png
+ipahp06	Aid HP Charger 3000	22	item-1-6_r000_c022.png	22.png
+ipahp07	Aid HP Charger 4000	23	item-1-6_r000_c023.png	23.png
+ipahp08	Aid HP Charger 5000	24	item-1-6_r000_c024.png	24.png
+ipahp09	AidHPPotion+4000[Special]	23	item-1-6_r000_c023.png	23.png
+ipahp10	AidHPCharger+3200	22	item-1-6_r000_c022.png	22.png
+ipahp11	AidHPPotion+5000[Special]	24	item-1-6_r000_c024.png	24.png
+ipahp12	Support HP Electrolyte+6000	24	item-1-6_r000_c024.png	24.png
+ipahp20	AidHPCharger+3500	22	item-1-6_r000_c022.png	22.png
+ipahp21	Infinity Aid HP Charger 4000 [Rent 8 Hours]	23	item-1-6_r000_c023.png	23.png
+ipahp22	Infinity AidHPCharger+4000[Premium] [Rent 1 Day]	148	item-1-6_r004_c020.png	148.png
+ipahp23	Infinity AidHPCharger+4000[Premium] [Rent 7 Days]	148	item-1-6_r004_c020.png	148.png
+ipahp24	Infinity AidHPCharger+4000[Premium] [Rent 30 Days]	148	item-1-6_r004_c020.png	148.png
+ipahx00	Training AidHPCharger+250	18	item-1-6_r000_c018.png	18.png
+ipanp01	Aid HP Charger 100	17	item-1-6_r000_c017.png	17.png
+ipanp02	Aid HP Charger 250	18	item-1-6_r000_c018.png	18.png
+ipanp03	Aid HP Charger 500	19	item-1-6_r000_c019.png	19.png
+ipanp04	Aid HP Charger 1000	20	item-1-6_r000_c020.png	20.png
+ipanp05	Aid HP Charger 2000	21	item-1-6_r000_c021.png	21.png
+ipanp06	Aid HP Charger 3000	22	item-1-6_r000_c022.png	22.png
+ipanp07	Aid HP Charger 4000	23	item-1-6_r000_c023.png	23.png
+ipanp08	Aid HP Charger 5000	24	item-1-6_r000_c024.png	24.png
+ipapc01	Cafe Only Offence Charger	337	item-1-6_r010_c017.png	337.png
+ipapc02	Cafe Only Defence Charger	340	item-1-6_r010_c020.png	340.png
+ipapc03	Cafe Only Composed Charger	343	item-1-6_r010_c023.png	343.png
+ipapc04	Cafe Only Smart Charger	346	item-1-6_r010_c026.png	346.png
+ipapc05	Cafe Only AidHPCharger+2000	332	item-1-6_r010_c012.png	332.png
+ipapc06	Cafe Only AidHPCharger+3000	333	item-1-6_r010_c013.png	333.png
+ipapc07	Cafe Only AidHPCharger+4000	334	item-1-6_r010_c014.png	334.png
+ipasp00	Training Optimus Stamina Charger 100	57	item-1-6_r001_c025.png	57.png
+ipasp01	Optimus Stamina Charger 100	57	item-1-6_r001_c025.png	57.png
+ipasp02	Optimus Stamina Charger 200	58	item-1-6_r001_c026.png	58.png
+ipasp03	Optimus Stamina Charger 400	59	item-1-6_r001_c027.png	59.png
+ipasp04	Optimus Stamina Charger 800	60	item-1-6_r001_c028.png	60.png
+ipasp21	Infinity Optimus Stamina Charger 800 [Rent 8 Hours]	60	item-1-6_r001_c028.png	60.png
+ipasp22	Infinity Optimus Stamina Charger 800 [Rent 1 Day]	60	item-1-6_r001_c028.png	60.png
+ipasp23	Infinity Optimus Stamina Charger 800 [Rent 7 Days]	60	item-1-6_r001_c028.png	60.png
+ipasp24	Infinity Optimus Stamina Charger 800 [Rent 30 Days]	60	item-1-6_r001_c028.png	60.png
+ipass01	SP Electrolyte+100	57	item-1-6_r001_c025.png	57.png
+ipass02	SP Electrolyte+200	58	item-1-6_r001_c026.png	58.png
+ipass03	SP Electrolyte+400	59	item-1-6_r001_c027.png	59.png
+ipass04	SP Electrolyte+800	60	item-1-6_r001_c028.png	60.png
+ipatt01	SmashPotion	152	item-1-6_r004_c024.png	152.png
+ipatt02	SmashPotion	153	item-1-6_r004_c025.png	153.png
+ipatt03	Smash	154	item-1-6_r004_c026.png	154.png
+ipatt04	SmashCriticalPotion	177	item-1-6_r005_c017.png	177.png
+ipatt05	SmashCriticalPotion	178	item-1-6_r005_c018.png	178.png
+ipatt06	SmashCritical	179	item-1-6_r005_c019.png	179.png
+ipatt07	EnhancedPotion	180	item-1-6_r005_c020.png	180.png
+ipatt08	EnhancedPotion	181	item-1-6_r005_c021.png	181.png
+ipatt09	Enhanced	182	item-1-6_r005_c022.png	182.png
+ipatt10	SmashFast Skill UsePotion	183	item-1-6_r005_c023.png	183.png
+ipatt11	SmashFast Skill UsePotion	184	item-1-6_r005_c024.png	184.png
+ipatt12	SmashFast Skill Use	185	item-1-6_r005_c025.png	185.png
+ipatt13	SmashAccuracyPotion	186	item-1-6_r005_c026.png	186.png
+ipatt14	SmashAccuracyPotion	187	item-1-6_r005_c027.png	187.png
+ipatt15	SmashAccuracy	188	item-1-6_r005_c028.png	188.png
+ipbad00	Adrenalin Potion	61	item-1-6_r001_c029.png	61.png
+ipbad01	Advanced Adrenalin Potion	61	item-1-6_r001_c029.png	61.png
+ipbad02	Maximum Adrenalin Potion	234	item-1-6_r007_c010.png	234.png
+ipbad03	BerserkPotion	61	item-1-6_r001_c029.png	61.png
+ipbae01	Bust Potion[Quest]	99	item-1-6_r003_c003.png	99.png
+ipbae02	Bust Potion[Quest]	100	item-1-6_r003_c004.png	100.png
+ipbae03	Offense Charger[Quest]	101	item-1-6_r003_c005.png	101.png
+ipbax01	Burst Potion	99	item-1-6_r003_c003.png	99.png
+ipbax02	Burst Potion	100	item-1-6_r003_c004.png	100.png
+ipbax03	Offense Charger	101	item-1-6_r003_c005.png	101.png
+ipbch01	BlessHPPotion 4000	117	item-1-6_r003_c021.png	117.png
+ipbco01	Composed Potion	75	item-1-6_r002_c011.png	75.png
+ipbco02	Advanced Composed Charger	75	item-1-6_r002_c011.png	75.png
+ipbcu00	Cure Potion 	64	item-1-6_r002_c000.png	64.png
+ipbcu01	HealingPotion	64	item-1-6_r002_c000.png	64.png
+ipbde01	Protect Potion[Quest]	102	item-1-6_r003_c006.png	102.png
+ipbde02	Protect Potion[Quest]	103	item-1-6_r003_c007.png	103.png
+ipbde03	Defense Charger[Quest]	104	item-1-6_r003_c008.png	104.png
+ipbde04	Small Protect Potion	102	item-1-6_r003_c006.png	102.png
+ipbde05	Small Protect Potion	103	item-1-6_r003_c007.png	103.png
+ipbde06	Small Defense Charger	104	item-1-6_r003_c008.png	104.png
+ipbde07	Maximum Protection Potion	237	item-1-6_r007_c013.png	237.png
+ipbde08	Maximum Protection Potion	238	item-1-6_r007_c014.png	238.png
+ipbde09	Maximum Protection Charger	239	item-1-6_r007_c015.png	239.png
+ipbdx01	Protect Potion	102	item-1-6_r003_c006.png	102.png
+ipbdx02	Protect Potion	103	item-1-6_r003_c007.png	103.png
+ipbdx03	Defense Charger	104	item-1-6_r003_c008.png	104.png
+ipbff01	FPPotion+50	25	item-1-6_r000_c025.png	25.png
+ipbff02	FPPotion+125	26	item-1-6_r000_c026.png	26.png
+ipbff03	FPPotion+250	27	item-1-6_r000_c027.png	27.png
+ipbff04	FPPotion+500	28	item-1-6_r000_c028.png	28.png
+ipbff05	FPPotion+1000	29	item-1-6_r000_c029.png	29.png
+ipbff06	FPPotion+1500	30	item-1-6_r000_c030.png	30.png
+ipbff07	FPPotion+2000	31	item-1-6_r000_c031.png	31.png
+ipbff08	FPPotion+2500	32	item-1-6_r001_c000.png	32.png
+ipbfp00	Training Aid FP Potion 50	25	item-1-6_r000_c025.png	25.png
+ipbfp01	Aid FP Potion 50	25	item-1-6_r000_c025.png	25.png
+ipbfp02	Aid FP Potion 125	26	item-1-6_r000_c026.png	26.png
+ipbfp03	Aid FP Potion 250	27	item-1-6_r000_c027.png	27.png
+ipbfp04	Aid FP Potion 500	28	item-1-6_r000_c028.png	28.png
+ipbfp05	Aid FP Potion 1000	29	item-1-6_r000_c029.png	29.png
+ipbfp06	Aid FP Potion 1500	30	item-1-6_r000_c030.png	30.png
+ipbfp07	Aid FP Potion 2000	31	item-1-6_r000_c031.png	31.png
+ipbfp08	Aid FP Potion 2500	32	item-1-6_r001_c000.png	32.png
+ipbfp09	AidFPPotion+50	25	item-1-6_r000_c025.png	25.png
+ipbfp10	AidFPPotion+125	26	item-1-6_r000_c026.png	26.png
+ipbfp11	AidFPPotion+250	27	item-1-6_r000_c027.png	27.png
+ipbfp12	AidFPPotion+500	28	item-1-6_r000_c028.png	28.png
+ipbfp13	AidFPPotion+1000	29	item-1-6_r000_c029.png	29.png
+ipbfp14	AidFPPotion+1500	30	item-1-6_r000_c030.png	30.png
+ipbfp15	AidFPPotion+2000	31	item-1-6_r000_c031.png	31.png
+ipbfp16	AidFPPotion+2500	32	item-1-6_r001_c000.png	32.png
+ipbfp21	Infinity Aid FP Potion 2500 [Rent 8 Hours]	32	item-1-6_r001_c000.png	32.png
+ipbfp22	Infinity Aid FP Potion 2500 [Rent 1 Day]	32	item-1-6_r001_c000.png	32.png
+ipbfp23	Infinity Aid FP Potion 2500 [Rent 7 Days]	32	item-1-6_r001_c000.png	32.png
+ipbfp24	Infinity Aid FP Potion 2500 [Rent 30 Days]	32	item-1-6_r001_c000.png	32.png
+ipbhd21	Infinity Burst Potion[Premium] [Rent 8 Hours]	134	item-1-6_r004_c006.png	134.png
+ipbhh01	Blessed HP Potion+100	1	item-1-6_r000_c001.png	1.png
+ipbhh02	Blessed HP Potion+250	2	item-1-6_r000_c002.png	2.png
+ipbhh03	Blessed HP Potion+500	3	item-1-6_r000_c003.png	3.png
+ipbhh04	Blessed HP Potion+1000	4	item-1-6_r000_c004.png	4.png
+ipbhh05	Blessed HP Potion+2000	5	item-1-6_r000_c005.png	5.png
+ipbhh06	Blessed HP Potion+3000	6	item-1-6_r000_c006.png	6.png
+ipbhh07	Blessed HP Potion+4000	7	item-1-6_r000_c007.png	7.png
+ipbhh08	Blessed HP Potion+5000	8	item-1-6_r000_c008.png	8.png
+ipbhp00	Training Bless HP Potion 100	1	item-1-6_r000_c001.png	1.png
+ipbhp01	Bless HP Potion 100	1	item-1-6_r000_c001.png	1.png
+ipbhp02	Bless HP Potion 250	2	item-1-6_r000_c002.png	2.png
+ipbhp03	Bless HP Potion 500	3	item-1-6_r000_c003.png	3.png
+ipbhp04	Bless HP Potion 1000	4	item-1-6_r000_c004.png	4.png
+ipbhp05	Bless HP Potion 2000	5	item-1-6_r000_c005.png	5.png
+ipbhp06	Bless HP Potion 3000	6	item-1-6_r000_c006.png	6.png
+ipbhp07	Bless HP Potion 4000	7	item-1-6_r000_c007.png	7.png
+ipbhp08	Bless HP Potion 5000	8	item-1-6_r000_c008.png	8.png
+ipbhp09	BlessHPPotion+4000[Special]	7	item-1-6_r000_c007.png	7.png
+ipbhp10	BlessHPPotion+3200	6	item-1-6_r000_c006.png	6.png
+ipbhp11	BlessHPPotion+5000[Special]	8	item-1-6_r000_c008.png	8.png
+ipbhp12	Blessed HP Potion+6000	8	item-1-6_r000_c008.png	8.png
+ipbhp20	BlessHPPotion+3500	6	item-1-6_r000_c006.png	6.png
+ipbhp21	Infinity Bless HP Potion 4000 [Rent 8 Hours]	7	item-1-6_r000_c007.png	7.png
+ipbhp22	Infinity BlessHPPotion+4000[Premium] [Rent 1 Day]	146	item-1-6_r004_c018.png	146.png
+ipbhp23	Infinity BlessHPPotion+4000[Premium] [Rent 7 Days]	146	item-1-6_r004_c018.png	146.png
+ipbhp24	Infinity BlessHPPotion+4000[Premium] [Rent 30 Days]	146	item-1-6_r004_c018.png	146.png
+ipbhx00	Training BlessHPPotion+250	2	item-1-6_r000_c002.png	2.png
+ipbnp01	Bless HP Potion 100	1	item-1-6_r000_c001.png	1.png
+ipbnp02	Bless HP Potion 250	2	item-1-6_r000_c002.png	2.png
+ipbnp03	Bless HP Potion 500	3	item-1-6_r000_c003.png	3.png
+ipbnp04	Bless HP Potion 1000	4	item-1-6_r000_c004.png	4.png
+ipbnp05	Bless HP Potion 2000	5	item-1-6_r000_c005.png	5.png
+ipbnp06	Bless HP Potion 3000	6	item-1-6_r000_c006.png	6.png
+ipbnp07	Bless HP Potion 4000	7	item-1-6_r000_c007.png	7.png
+ipbnp08	Bless HP Potion 5000	8	item-1-6_r000_c008.png	8.png
+ipbpc01	Cafe Only Burst Potion	335	item-1-6_r010_c015.png	335.png
+ipbpc02	Cafe Only Protect Potion	338	item-1-6_r010_c018.png	338.png
+ipbpc03	Cafe Only Composed Potion	341	item-1-6_r010_c021.png	341.png
+ipbpc04	Cafe Only Smart Potion	344	item-1-6_r010_c024.png	344.png
+ipbpc05	Cafe Only BlessHPPotion+2000	326	item-1-6_r010_c006.png	326.png
+ipbpc06	Cafe Only BlessHPPotion+3000	327	item-1-6_r010_c007.png	327.png
+ipbpc07	Cafe Only BlessHPPotion+4000	328	item-1-6_r010_c008.png	328.png
+ipbsp00	Training Care Stamina Potion 100	49	item-1-6_r001_c017.png	49.png
+ipbsp01	Care Stamina Potion 100	49	item-1-6_r001_c017.png	49.png
+ipbsp02	Care Stamina Potion 200	50	item-1-6_r001_c018.png	50.png
+ipbsp03	Care Stamina Potion 400	51	item-1-6_r001_c019.png	51.png
+ipbsp04	Care Stamina Potion 800	52	item-1-6_r001_c020.png	52.png
+ipbsp21	Infinity Care Stamina Potion 800 [Rent 8 Hours]	52	item-1-6_r001_c020.png	52.png
+ipbsp22	Infinity Care Stamina Potion 800 [Rent 1 Day]	52	item-1-6_r001_c020.png	52.png
+ipbsp23	Infinity Care Stamina Potion 800 [Rent 7 Days]	52	item-1-6_r001_c020.png	52.png
+ipbsp24	Infinity Care Stamina Potion 800 [Rent 30 Days]	52	item-1-6_r001_c020.png	52.png
+ipbss01	RecoverySPPotion+100	49	item-1-6_r001_c017.png	49.png
+ipbss02	RecoverySPPotion+200	50	item-1-6_r001_c018.png	50.png
+ipbss03	RecoverySPPotion+400	51	item-1-6_r001_c019.png	51.png
+ipbss04	RecoverySPPotion+800	52	item-1-6_r001_c020.png	52.png
+ipbtp01	Battlepass EXP Potion+10	562	item-1-6_r017_c018.png	562.png
+ipbtp02	Battlepass EXP Potion+20	562	item-1-6_r017_c018.png	562.png
+ipbtp03	Battlepass EXP Potion+30	562	item-1-6_r017_c018.png	562.png
+ipbtp04	Battlepass EXP Potion+40	562	item-1-6_r017_c018.png	562.png
+ipbtp05	Battlepass EXP Potion+50	562	item-1-6_r017_c018.png	562.png
+ipbtp06	Battlepass EXP Potion+60	562	item-1-6_r017_c018.png	562.png
+ipbtp07	Battlepass EXP Potion+70	562	item-1-6_r017_c018.png	562.png
+ipbtp08	Battlepass EXP Potion+80	562	item-1-6_r017_c018.png	562.png
+ipbtp09	Battlepass EXP Potion+90	562	item-1-6_r017_c018.png	562.png
+ipbtp10	Battlepass EXP Potion+1 Level	562	item-1-6_r017_c018.png	562.png
+ipbtp11	Battlepass Golden Activator	561	item-1-6_r017_c017.png	561.png
+ipbtp12	Battlepass EXP Potion+10 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp13	Battlepass EXP Potion+20 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp14	Battlepass EXP Potion+30 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp15	Battlepass EXP Potion+40 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp16	Battlepass EXP Potion+50 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp17	Battlepass EXP Potion+60 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp18	Battlepass EXP Potion+70 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp19	Battlepass EXP Potion+80 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp20	Battlepass EXP Potion+90 [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp21	Battlepass EXP Potion+1 Level [Season 2 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp22	Battlepass Golden Activator [Season 2 Disabled]	561	item-1-6_r017_c017.png	561.png
+ipbtp23	Battlepass EXP Potion+10 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp24	Battlepass EXP Potion+20 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp25	Battlepass EXP Potion+30 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp26	Battlepass EXP Potion+40 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp27	Battlepass EXP Potion+50 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp28	Battlepass EXP Potion+60 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp29	Battlepass EXP Potion+70 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp30	Battlepass EXP Potion+80 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp31	Battlepass EXP Potion+90 [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp32	Battlepass EXP Potion+1 Level [Season 3 Disabled]	562	item-1-6_r017_c018.png	562.png
+ipbtp33	Battlepass Golden Activator [Season 3 Disabled]	561	item-1-6_r017_c017.png	561.png
+ipbtp34	Battlepass EXP Potion+250 Level Max	562	item-1-6_r017_c018.png	562.png
+ipbuf01	Speed Potion	565	item-1-6_r017_c021.png	565.png
+ipbuf02	Agility Potion	566	item-1-6_r017_c022.png	566.png
+ipbuf03	Holy Shield Potion	567	item-1-6_r017_c023.png	567.png
+ipbuf04	Speed Potion	568	item-1-6_r017_c024.png	568.png
+ipbuf05	Acute Potion	569	item-1-6_r017_c025.png	569.png
+ipbuf06	Life Conflict Potion	570	item-1-6_r017_c026.png	570.png
+ipbuf07	Nimble Joint Potion	571	item-1-6_r017_c027.png	571.png
+ipcad00	Adrenalin Potion 	62	item-1-6_r001_c030.png	62.png
+ipcad01	Advanced Adrenalin Potion	62	item-1-6_r001_c030.png	62.png
+ipcad02	Maximum Adrenalin Potion	235	item-1-6_r007_c011.png	235.png
+ipcal01	Summon Potion	263	item-1-6_r008_c007.png	263.png
+ipcal02	Instant Insuperable Summon Potion 	446	item-1-6_r013_c030.png	446.png
+ipcal03	Battle Summon Potion	455	item-1-6_r014_c007.png	455.png
+ipcal04	Guild Call Summon Potion	563	item-1-6_r017_c019.png	563.png
+ipcal05	Party Call Summon Potion	564	item-1-6_r017_c020.png	564.png
+ipcal06	Battle Summon Potion [No Trade]	455	item-1-6_r014_c007.png	455.png
+ipcal07	Guild Call Summon Potion	563	item-1-6_r017_c019.png	563.png
+ipcal08	Party Call Summon Potion [No Trade]	564	item-1-6_r017_c020.png	564.png
+ipcbb01	Chipbreaker Killer - Title Potion Activator	679	item-1-6_r021_c007.png	679.png
+ipcbb02	Chipbreaker Death - Title Potion Activator	679	item-1-6_r021_c007.png	679.png
+ipcbb03	Chipbreaker Goal - Title Potion Activator	679	item-1-6_r021_c007.png	679.png
+ipcch01	PopeHPPotion 4000	118	item-1-6_r003_c022.png	118.png
+ipcco01	Composed Potion	76	item-1-6_r002_c012.png	76.png
+ipcco02	GuangWooPotion	76	item-1-6_r002_c012.png	76.png
+ipccu00	Cure Potion 	65	item-1-6_r002_c001.png	65.png
+ipcff01	FPPotion+50	33	item-1-6_r001_c001.png	33.png
+ipcff02	FPPotion+125	34	item-1-6_r001_c002.png	34.png
+ipcff03	FPPotion+250	35	item-1-6_r001_c003.png	35.png
+ipcff04	FPPotion+500	36	item-1-6_r001_c004.png	36.png
+ipcff05	FPPotion+1000	37	item-1-6_r001_c005.png	37.png
+ipcff06	FPPotion+1500	38	item-1-6_r001_c006.png	38.png
+ipcff07	FPPotion+2000	39	item-1-6_r001_c007.png	39.png
+ipcff08	FPPotion+2500	40	item-1-6_r001_c008.png	40.png
+ipcfp00	Training Priest FP Potion 50	33	item-1-6_r001_c001.png	33.png
+ipcfp01	Priest FP Potion 50	33	item-1-6_r001_c001.png	33.png
+ipcfp02	Priest FP Potion 125	34	item-1-6_r001_c002.png	34.png
+ipcfp03	Priest FP Potion 250	35	item-1-6_r001_c003.png	35.png
+ipcfp04	Priest FP Potion 500	36	item-1-6_r001_c004.png	36.png
+ipcfp05	Priest FP Potion 1000	37	item-1-6_r001_c005.png	37.png
+ipcfp06	Priest FP Potion 1500	38	item-1-6_r001_c006.png	38.png
+ipcfp07	Priest FP Potion 2000	39	item-1-6_r001_c007.png	39.png
+ipcfp08	Priest FP Potion 2500	40	item-1-6_r001_c008.png	40.png
+ipcfp09	PriestFPPotion+50	33	item-1-6_r001_c001.png	33.png
+ipcfp10	PriestFPPotion+125	34	item-1-6_r001_c002.png	34.png
+ipcfp11	PriestFPPotion+250	35	item-1-6_r001_c003.png	35.png
+ipcfp12	PriestFPPotion+500	36	item-1-6_r001_c004.png	36.png
+ipcfp13	PriestFPPotion+1000	37	item-1-6_r001_c005.png	37.png
+ipcfp14	PriestFPPotion+1500	38	item-1-6_r001_c006.png	38.png
+ipcfp15	PriestFPPotion+2000	39	item-1-6_r001_c007.png	39.png
+ipcfp16	PriestFPPotion+2500	40	item-1-6_r001_c008.png	40.png
+ipcfp21	Infinity Priest FP Potion 2500 [Rent 8 Hours]	40	item-1-6_r001_c008.png	40.png
+ipcfp22	Infinity Priest FP Potion 2500 [Rent 1 Day]	40	item-1-6_r001_c008.png	40.png
+ipcfp23	Infinity Priest FP Potion 2500 [Rent 7 Days]	40	item-1-6_r001_c008.png	40.png
+ipcfp24	Infinity Priest FP Potion 2500 [Rent 30 Days]	40	item-1-6_r001_c008.png	40.png
+ipcha01	Chaos Potion	125	item-1-6_r003_c029.png	125.png
+ipcha02	Chaos Potion	127	item-1-6_r003_c031.png	127.png
+ipcha03	Chaos Charger	129	item-1-6_r004_c001.png	129.png
+ipcha04	Chaos CurePotion	126	item-1-6_r003_c030.png	126.png
+ipcha05	Chaos CurePotion	128	item-1-6_r004_c000.png	128.png
+ipcha06	Chaos CureCharger	130	item-1-6_r004_c002.png	130.png
+ipchd21	Infinity Burst Potion[Premium] [Rent 8 Hours]	135	item-1-6_r004_c007.png	135.png
+ipche01	NameChange Potion	265	item-1-6_r008_c009.png	265.png
+ipchh01	Supply HP Potion+100	9	item-1-6_r000_c009.png	9.png
+ipchh02	Supply HP Potion+250	10	item-1-6_r000_c010.png	10.png
+ipchh03	Supply HP Potion+500	11	item-1-6_r000_c011.png	11.png
+ipchh04	Supply HP Potion+1000	12	item-1-6_r000_c012.png	12.png
+ipchh05	Supply HP Potion+2000	13	item-1-6_r000_c013.png	13.png
+ipchh06	Supply HP Potion+3000	14	item-1-6_r000_c014.png	14.png
+ipchh07	Supply HP Potion+4000	15	item-1-6_r000_c015.png	15.png
+ipchh08	Supply HP Potion+5000	16	item-1-6_r000_c016.png	16.png
+ipchp00	Training Pope HP Potion 100	9	item-1-6_r000_c009.png	9.png
+ipchp01	Pope HP Potion 100	9	item-1-6_r000_c009.png	9.png
+ipchp02	Pope HP Potion 250	10	item-1-6_r000_c010.png	10.png
+ipchp03	Pope HP Potion 500	11	item-1-6_r000_c011.png	11.png
+ipchp04	Pope HP Potion 1000	12	item-1-6_r000_c012.png	12.png
+ipchp05	Pope HP Potion 2000	13	item-1-6_r000_c013.png	13.png
+ipchp06	Pope HP Potion 3000	14	item-1-6_r000_c014.png	14.png
+ipchp07	Pope HP Potion 4000	15	item-1-6_r000_c015.png	15.png
+ipchp08	Pope HP Potion 5000	16	item-1-6_r000_c016.png	16.png
+ipchp09	PopeHPPotion+4000[Special]	15	item-1-6_r000_c015.png	15.png
+ipchp10	PopeHPPotion+3200	14	item-1-6_r000_c014.png	14.png
+ipchp11	PopeHPPotion+5000[Special]	16	item-1-6_r000_c016.png	16.png
+ipchp12	Supply HP Potion+6000	16	item-1-6_r000_c016.png	16.png
+ipchp20	PopeHPPotion+3500	14	item-1-6_r000_c014.png	14.png
+ipchp21	Infinity Pope HP Potion 4000 [Rent 8 Hours]	15	item-1-6_r000_c015.png	15.png
+ipchp22	Infinity PopeHPPotion+4000[Premium] [Rent 1 Day]	147	item-1-6_r004_c019.png	147.png
+ipchp23	Infinity PopeHPPotion+4000[Premium] [Rent 7 Days]	147	item-1-6_r004_c019.png	147.png
+ipchp24	Infinity PopeHPPotion+4000[Premium] [Rent 30 Days]	147	item-1-6_r004_c019.png	147.png
+ipchu01	Muffin	513	item-1-6_r016_c001.png	513.png
+ipchu02	Muffin	514	item-1-6_r016_c002.png	514.png
+ipchu03	Muffin	515	item-1-6_r016_c003.png	515.png
+ipchu04	Muffin	516	item-1-6_r016_c004.png	516.png
+ipchu05	Muffin	517	item-1-6_r016_c005.png	517.png
+ipchu06	Muffin	518	item-1-6_r016_c006.png	518.png
+ipchu07	Muffin	519	item-1-6_r016_c007.png	519.png
+ipchu08	Muffin	520	item-1-6_r016_c008.png	520.png
+ipchu09	Muffin	521	item-1-6_r016_c009.png	521.png
+ipchx00	Training PopeHPPotion+250	10	item-1-6_r000_c010.png	10.png
+ipcnp01	Pope HP Potion 100	9	item-1-6_r000_c009.png	9.png
+ipcnp02	Pope HP Potion 250	10	item-1-6_r000_c010.png	10.png
+ipcnp03	Pope HP Potion 500	11	item-1-6_r000_c011.png	11.png
+ipcnp04	Pope HP Potion 1000	12	item-1-6_r000_c012.png	12.png
+ipcnp05	Pope HP Potion 2000	13	item-1-6_r000_c013.png	13.png
+ipcnp06	Pope HP Potion 3000	14	item-1-6_r000_c014.png	14.png
+ipcnp07	Pope HP Potion 4000	15	item-1-6_r000_c015.png	15.png
+ipcnp08	Pope HP Potion 5000	16	item-1-6_r000_c016.png	16.png
+ipcpc01	Cafe Only Burst Potion	336	item-1-6_r010_c016.png	336.png
+ipcpc02	Cafe Only Protect Potion	339	item-1-6_r010_c019.png	339.png
+ipcpc03	Cafe Only Composed Potion	342	item-1-6_r010_c022.png	342.png
+ipcpc04	Cafe Only Smart Potion	345	item-1-6_r010_c025.png	345.png
+ipcpc05	Cafe Only PopeHPPotion+2000	329	item-1-6_r010_c009.png	329.png
+ipcpc06	Cafe Only PopeHPPotion+3000	330	item-1-6_r010_c010.png	330.png
+ipcpc07	Cafe Only PopeHPPotion+4000	331	item-1-6_r010_c011.png	331.png
+ipcpt01	CPT Potion+15,000	240	item-1-6_r007_c016.png	240.png
+ipcsa01	Burst Potion[Premium]	134	item-1-6_r004_c006.png	134.png
+ipcsa02	Burst Potion[Premium]	135	item-1-6_r004_c007.png	135.png
+ipcsa03	Offense Charger[Premium]	136	item-1-6_r004_c008.png	136.png
+ipcsa04	Protect Potion[Premium]	137	item-1-6_r004_c009.png	137.png
+ipcsa05	Protect Potion[Premium]	138	item-1-6_r004_c010.png	138.png
+ipcsa06	Defense Charger[Premium]	139	item-1-6_r004_c011.png	139.png
+ipcsa07	Composed Potion[Premium]	140	item-1-6_r004_c012.png	140.png
+ipcsa08	Composed Potion[Premium]	141	item-1-6_r004_c013.png	141.png
+ipcsa09	Composed Charger[Premium]	142	item-1-6_r004_c014.png	142.png
+ipcsa10	BlessHPPotion+2500[Premium]	143	item-1-6_r004_c015.png	143.png
+ipcsa11	PopeHPPotion+2500[Premium]	144	item-1-6_r004_c016.png	144.png
+ipcsa12	AidHPCharger+2500[Premium]	145	item-1-6_r004_c017.png	145.png
+ipcsa13	BlessHPPotion+4000[Premium]	146	item-1-6_r004_c018.png	146.png
+ipcsa14	PopeHPPotion+4000[Premium]	147	item-1-6_r004_c019.png	147.png
+ipcsa15	AidHPCharger+4000[Premium]	148	item-1-6_r004_c020.png	148.png
+ipcsa16	Burst Protect Potion	152	item-1-6_r004_c024.png	152.png
+ipcsa17	Burst Protect Potion	153	item-1-6_r004_c025.png	153.png
+ipcsa18	Burst Protect Charger	154	item-1-6_r004_c026.png	154.png
+ipcsa19	Critical Potion	156	item-1-6_r004_c028.png	156.png
+ipcsa20	Critical Potion	157	item-1-6_r004_c029.png	157.png
+ipcsa21	Critical Charger	158	item-1-6_r004_c030.png	158.png
+ipcsa22	BuildUp Potion	159	item-1-6_r004_c031.png	159.png
+ipcsa23	BuildUp Potion	160	item-1-6_r005_c000.png	160.png
+ipcsa24	BuildUp Charger	161	item-1-6_r005_c001.png	161.png
+ipcsa25	QuickSkill Potion	162	item-1-6_r005_c002.png	162.png
+ipcsa26	QuickSkill Potion	163	item-1-6_r005_c003.png	163.png
+ipcsa27	QuickSkill Charger	164	item-1-6_r005_c004.png	164.png
+ipcsa28	Stealth Potion	165	item-1-6_r005_c005.png	165.png
+ipcsa29	StealthPotion	166	item-1-6_r005_c006.png	166.png
+ipcsa30	Stealth Charger	167	item-1-6_r005_c007.png	167.png
+ipcsa31	Smart Potion	168	item-1-6_r005_c008.png	168.png
+ipcsa32	Smart Potion	169	item-1-6_r005_c009.png	169.png
+ipcsa33	Smart Charger	170	item-1-6_r005_c010.png	170.png
+ipcsa34	Cure Potion	171	item-1-6_r005_c011.png	171.png
+ipcsa35	Cure Potion	172	item-1-6_r005_c012.png	172.png
+ipcsa36	Cure Charger	173	item-1-6_r005_c013.png	173.png
+ipcsa37	Cure Potion[Premium]	174	item-1-6_r005_c014.png	174.png
+ipcsa38	Cure Potion[Premium]	175	item-1-6_r005_c015.png	175.png
+ipcsa39	Cure Charger[Premium]	176	item-1-6_r005_c016.png	176.png
+ipcsa40	Bust Critical Potion	177	item-1-6_r005_c017.png	177.png
+ipcsa41	Bust Critical Potion	178	item-1-6_r005_c018.png	178.png
+ipcsa42	Offense Critical Charger	179	item-1-6_r005_c019.png	179.png
+ipcsa43	BuildUp Protect Potion	180	item-1-6_r005_c020.png	180.png
+ipcsa44	BuildUp Protect Potion	181	item-1-6_r005_c021.png	181.png
+ipcsa45	BuildUp Defense Charger	182	item-1-6_r005_c022.png	182.png
+ipcsa46	Bust QuickSkill Potion	183	item-1-6_r005_c023.png	183.png
+ipcsa47	Bust QuickSkill Potion	184	item-1-6_r005_c024.png	184.png
+ipcsa48	Offense QuickSkill Charger	185	item-1-6_r005_c025.png	185.png
+ipcsa49	Bust Composed Potion	186	item-1-6_r005_c026.png	186.png
+ipcsa50	Bust Composed Potion	187	item-1-6_r005_c027.png	187.png
+ipcsa51	Offense Composed Charger	188	item-1-6_r005_c028.png	188.png
+ipcsa52	BuildUp Protect Potion[Premium]	189	item-1-6_r005_c029.png	189.png
+ipcsa53	BuildUp Protect Potion[Premium]	190	item-1-6_r005_c030.png	190.png
+ipcsa54	BuildUp Defense Charger[Premium]	191	item-1-6_r005_c031.png	191.png
+ipcsa55	Bust Composed QuickSkill Potion	192	item-1-6_r006_c000.png	192.png
+ipcsa56	Bust Composed QuickSkill Potion	193	item-1-6_r006_c001.png	193.png
+ipcsa57	Offense Composed QuickSkill Charger	194	item-1-6_r006_c002.png	194.png
+ipcsa58	Bust Composed Smart Potion	195	item-1-6_r006_c003.png	195.png
+ipcsa59	Bust Composed Smart Potion	196	item-1-6_r006_c004.png	196.png
+ipcsa60	Offense Composed Smart Charger	197	item-1-6_r006_c005.png	197.png
+ipcsa61	Bust Protect Composed Potion	198	item-1-6_r006_c006.png	198.png
+ipcsa62	Bust Protect Composed Potion	199	item-1-6_r006_c007.png	199.png
+ipcsa63	Offense Defense Composed Charger	200	item-1-6_r006_c008.png	200.png
+ipcsa64	Bust Protect Composed QuickSkill Potion	201	item-1-6_r006_c009.png	201.png
+ipcsa65	Bust Protect Composed QuickSkill Potion	202	item-1-6_r006_c010.png	202.png
+ipcsa66	Offense Defense Composed QuickSkill Charger	203	item-1-6_r006_c011.png	203.png
+ipcsa67	Bust Smart Composed QuickSkill Potion	204	item-1-6_r006_c012.png	204.png
+ipcsa68	Bust Smart Composed QuickSkill Potion	205	item-1-6_r006_c013.png	205.png
+ipcsa69	Offense Smart Composed QuickSkill Charger	206	item-1-6_r006_c014.png	206.png
+ipcsa70	BlessHPPotion+5000[Premium]	207	item-1-6_r006_c015.png	207.png
+ipcsa71	PopeHPPotion+5000[Premium]	208	item-1-6_r006_c016.png	208.png
+ipcsa72	AidHPCharger+5000[Premium]	209	item-1-6_r006_c017.png	209.png
+ipcsa73	ClassRedefine Capsule	230	item-1-6_r007_c006.png	230.png
+ipcsa74	Original place revival potion.	294	item-1-6_r009_c006.png	294.png
+ipcsa75	Class Reset Capsule[]	230	item-1-6_r007_c006.png	230.png
+ipcsa76	ResurrectionPotion	294	item-1-6_r009_c006.png	294.png
+ipcsa94	Favored cure potion 1Lv	347	item-1-6_r010_c027.png	347.png
+ipcsa95	Favored cure potion 2Lv	348	item-1-6_r010_c028.png	348.png
+ipcsa96	Favored cure potion 3Lv	349	item-1-6_r010_c029.png	349.png
+ipcsa97	Favored Freedom Potion 1Lv	350	item-1-6_r010_c030.png	350.png
+ipcsa98	Favored Freedom Potion 2Lv	351	item-1-6_r010_c031.png	351.png
+ipcsa99	Favored Freedom Potion 3Lv	352	item-1-6_r011_c000.png	352.png
+ipcsb01	Increase EXP gained by 50% for 30 min.	286	item-1-6_r008_c030.png	286.png
+ipcsb02	Increase EXP gained by 100% for 1 hr.	286	item-1-6_r008_c030.png	286.png
+ipcsb03	x1 PT gains.	291	item-1-6_r009_c003.png	291.png
+ipcsb04	x2 PT gains.	292	item-1-6_r009_c004.png	292.png
+ipcsb05	x4 PT gains.	293	item-1-6_r009_c005.png	293.png
+ipcsb06	Increase DROP RATE by 50% for 30 min.	288	item-1-6_r009_c000.png	288.png
+ipcsb07	Increase DROP RATE by 100% for 1 hr.	288	item-1-6_r009_c000.png	288.png
+ipcsb08	x2 MINE RATE for 30 min.	289	item-1-6_r009_c001.png	289.png
+ipcsb09	x4 MINE RATE for 30 min.	289	item-1-6_r009_c001.png	289.png
+ipcsb10	Super Critical Potion[Cash]	156	item-1-6_r004_c028.png	156.png
+ipcsb11	Super Critical Potion[Cash]	157	item-1-6_r004_c029.png	157.png
+ipcsb12	Super Critical Charger[Cash]	158	item-1-6_r004_c030.png	158.png
+ipcsb13	Super Smart Potion[Cash]	168	item-1-6_r005_c008.png	168.png
+ipcsb14	Super Smart Potion[Cash]	169	item-1-6_r005_c009.png	169.png
+ipcsb15	Super Smart Charger[Cash]	170	item-1-6_r005_c010.png	170.png
+ipcsb16	Invisible Potion	448	item-1-6_r014_c000.png	448.png
+ipcsb17	Invisible Potion	448	item-1-6_r014_c000.png	448.png
+ipcsb18	Invisible Charger	448	item-1-6_r014_c000.png	448.png
+ipcsb19	Quick Revival Potion	449	item-1-6_r014_c001.png	449.png
+ipcsb20	7EXP7Potion	307	item-1-6_r009_c019.png	307.png
+ipcsb21	7EXP7Potion	307	item-1-6_r009_c019.png	307.png
+ipcsb22	77EXP7Potion	307	item-1-6_r009_c019.png	307.png
+ipcsb23	77Skill Mastery7Potion	291	item-1-6_r009_c003.png	291.png
+ipcsb24	77Attack1.7	268	item-1-6_r008_c012.png	268.png
+ipcsb25	77Defense1.7	268	item-1-6_r008_c012.png	268.png
+ipcsb26	77Attack Defense 1.7	268	item-1-6_r008_c012.png	268.png
+ipcsb27	HP7777 RecoveryPotion	458	item-1-6_r014_c010.png	458.png
+ipcsb28	HP7777 RecoveryPotion	458	item-1-6_r014_c010.png	458.png
+ipcsb29	88EXP 1.8Potiona	463	item-1-6_r014_c015.png	463.png
+ipcsb30	88EXP 1.8Potionß	464	item-1-6_r014_c016.png	464.png
+ipcsb31	888EXP 1.8Potiona	465	item-1-6_r014_c017.png	465.png
+ipcsb32	888EXP 1.8Potionß	466	item-1-6_r014_c018.png	466.png
+ipcsb33	HP8888RecoveryPotiona	467	item-1-6_r014_c019.png	467.png
+ipcsb34	HP8888RecoveryPotionß	468	item-1-6_r014_c020.png	468.png
+ipcsb35	HP8888RecoveryPotion8	469	item-1-6_r014_c021.png	469.png
+ipcsb36	Returnee 50%EXPPotion 	512	item-1-6_r016_c000.png	512.png
+ipcsb37	Skill Mastery 4	293	item-1-6_r009_c005.png	293.png
+ipcsb38	EXPGain Rate Increase 100 100%	466	item-1-6_r014_c018.png	466.png
+ipcsb39	HP10000UniversalPotion	469	item-1-6_r014_c021.png	469.png
+ipcsb40	Mining Speed Increase[30 1.2]	83	item-1-6_r002_c019.png	83.png
+ipcsb41	10%EXPPotion 	97	item-1-6_r003_c001.png	97.png
+ipcsb42	Quick Revival Potion	449	item-1-6_r014_c001.png	449.png
+ipcsh01	Cash Coin Potion+1	288	item-1-6_r009_c000.png	288.png
+ipcsh02	Cash Coin Potion+99	288	item-1-6_r009_c000.png	288.png
+ipcsh03	Cash Coin Potion+198	288	item-1-6_r009_c000.png	288.png
+ipcsh04	Cash Coin Potion+250	288	item-1-6_r009_c000.png	288.png
+ipcsh05	Cash Coin Potion+297	288	item-1-6_r009_c000.png	288.png
+ipcsh06	Cash Coin Potion+396	288	item-1-6_r009_c000.png	288.png
+ipcsh07	Cash Coin Potion+495	288	item-1-6_r009_c000.png	288.png
+ipcsh08	Cash Coin Potion+500	288	item-1-6_r009_c000.png	288.png
+ipcsh09	Cash Coin Potion+24,750	288	item-1-6_r009_c000.png	288.png
+ipcsh10	Cash Coin Potion+49,500	288	item-1-6_r009_c000.png	288.png
+ipcsh11	Cash Coin Potion+74,250	288	item-1-6_r009_c000.png	288.png
+ipcsh12	Cash Coin Potion+99,000	288	item-1-6_r009_c000.png	288.png
+ipcsh13	Cash Coin Potion+100,000	288	item-1-6_r009_c000.png	288.png
+ipcsh14	Cash Coin Potion+123,750	288	item-1-6_r009_c000.png	288.png
+ipcsh15	Cash Coin Potion+148,500	288	item-1-6_r009_c000.png	288.png
+ipcsh16	Cash Coin Potion+150,000	288	item-1-6_r009_c000.png	288.png
+ipcsh17	Cash Coin Potion+198,000	288	item-1-6_r009_c000.png	288.png
+ipcsh18	Cash Coin Potion+200,000	288	item-1-6_r009_c000.png	288.png
+ipcsh19	Cash Coin Potion+247,500	288	item-1-6_r009_c000.png	288.png
+ipcsh20	Cash Coin Potion+250,000	288	item-1-6_r009_c000.png	288.png
+ipcsh21	Cash Coin Potion+300,000	288	item-1-6_r009_c000.png	288.png
+ipcsh22	Cash Coin Potion+400,000	288	item-1-6_r009_c000.png	288.png
+ipcsh23	Cash Coin Potion+500,000	288	item-1-6_r009_c000.png	288.png
+ipcsh24	Cash Coin Potion+600,000	288	item-1-6_r009_c000.png	288.png
+ipcsh25	Cash Coin Potion+700,000	288	item-1-6_r009_c000.png	288.png
+ipcsh26	Cash Coin Potion+800,000	288	item-1-6_r009_c000.png	288.png
+ipcsh27	Cash Coin Potion+900,000	288	item-1-6_r009_c000.png	288.png
+ipcsh28	Cash Coin Potion+1,000,000	288	item-1-6_r009_c000.png	288.png
+ipcsh29	Cash Coin Potion+10,000,000	288	item-1-6_r009_c000.png	288.png
+ipcsh30	Cash Coin Potion+62,500	288	item-1-6_r009_c000.png	288.png
+ipcsh31	Cash Coin Potion+125,000	288	item-1-6_r009_c000.png	288.png
+ipcsh32	Cash Coin Potion+187,500	288	item-1-6_r009_c000.png	288.png
+ipcsh33	Cash Coin Potion+250,000	288	item-1-6_r009_c000.png	288.png
+ipcsh34	Cash Coin Potion+312,500	288	item-1-6_r009_c000.png	288.png
+ipcsh35	Cash Coin Potion+375,000	288	item-1-6_r009_c000.png	288.png
+ipcsh36	Cash Coin Potion+500,000	288	item-1-6_r009_c000.png	288.png
+ipcsh37	Cash Coin Potion+625,000	288	item-1-6_r009_c000.png	288.png
+ipcsp00	Training Bishop Stamina Potion 100	53	item-1-6_r001_c021.png	53.png
+ipcsp01	Bishop Stamina Potion 100	53	item-1-6_r001_c021.png	53.png
+ipcsp02	Bishop Stamina Potion 200	54	item-1-6_r001_c022.png	54.png
+ipcsp03	Bishop Stamina Potion 400	55	item-1-6_r001_c023.png	55.png
+ipcsp04	Bishop Stamina Potion 800	56	item-1-6_r001_c024.png	56.png
+ipcsp21	Infinity Bishop Stamina Potion 800 [Rent 8 Hours]	56	item-1-6_r001_c024.png	56.png
+ipcsp22	Infinity Bishop Stamina Potion 800 [Rent 1 Day]	56	item-1-6_r001_c024.png	56.png
+ipcsp23	Infinity Bishop Stamina Potion 800 [Rent 7 Days]	56	item-1-6_r001_c024.png	56.png
+ipcsp24	Infinity Bishop Stamina Potion 800 [Rent 30 Days]	56	item-1-6_r001_c024.png	56.png
+ipcss01	SPPotion+100	53	item-1-6_r001_c021.png	53.png
+ipcss02	SPPotion+200	54	item-1-6_r001_c022.png	54.png
+ipcss03	SPPotion+400	55	item-1-6_r001_c023.png	55.png
+ipcss04	SPPotion+800	56	item-1-6_r001_c024.png	56.png
+ipcsw37	Cure Potion[Premium] [No Trade]	174	item-1-6_r005_c014.png	174.png
+ipcsw38	Cure Potion[Premium] [No Trade]	175	item-1-6_r005_c015.png	175.png
+ipcsw39	Cure Charger[Premium] [No Trade]	176	item-1-6_r005_c016.png	176.png
+ipcsx37	Infinity Cure Potion[Premium] [Rent 1 Day]	174	item-1-6_r005_c014.png	174.png
+ipcsx38	Infinity Cure Potion[Premium] [Rent 1 Day]	175	item-1-6_r005_c015.png	175.png
+ipcsx39	Infinity Cure Charger[Premium] [Rent 1 Day]	176	item-1-6_r005_c016.png	176.png
+ipcsy37	Infinity Cure Potion[Premium] [Rent 7 Days]	174	item-1-6_r005_c014.png	174.png
+ipcsy38	Infinity Cure Potion[Premium] [Rent 7 Days]	175	item-1-6_r005_c015.png	175.png
+ipcsy39	Infinity Cure Charger[Premium] [Rent 7 Days]	176	item-1-6_r005_c016.png	176.png
+ipcsz37	Infinity Cure Potion[Premium] [Rent 30 Days]	174	item-1-6_r005_c014.png	174.png
+ipcsz38	Infinity Cure Potion[Premium] [Rent 30 Days]	175	item-1-6_r005_c015.png	175.png
+ipcsz39	Infinity Cure Charger[Premium] [Rent 30 Days]	176	item-1-6_r005_c016.png	176.png
+ipcur01	Neutralizing Potion	459	item-1-6_r014_c011.png	459.png
+ipday01	EXPGain Rate Increase 1 100%	98	item-1-6_r003_c002.png	98.png
+ipday02	 1 100%	97	item-1-6_r003_c001.png	97.png
+ipday03	[40-45]Daily Quest RewardEXPPotion[1.25%]	241	item-1-6_r007_c017.png	241.png
+ipday04	[40-45]Daily Quest RewardEXPPotion[2%]	241	item-1-6_r007_c017.png	241.png
+ipday05	[46-50]Daily Quest RewardEXPPotion[1%]	241	item-1-6_r007_c017.png	241.png
+ipday06	[46-50]Daily Quest RewardEXPPotion[1.25%]	241	item-1-6_r007_c017.png	241.png
+ipday07	[51-55]Daily Quest RewardEXPPotion[1%]	241	item-1-6_r007_c017.png	241.png
+ipday08	[51-55]Daily Quest RewardEXPPotion[1.25%]	241	item-1-6_r007_c017.png	241.png
+ipday09	HP6000UniversalPotion	469	item-1-6_r014_c021.png	469.png
+ipday10	[56-60]Daily Quest RewardEXPPotion[0.625%]	241	item-1-6_r007_c017.png	241.png
+ipday11	[56-60]Daily Quest RewardEXPPotion[1%]	241	item-1-6_r007_c017.png	241.png
+ipday12	[61-65]Daily Quest RewardEXPPotion[0.25%]	241	item-1-6_r007_c017.png	241.png
+ipday13	[61-65]Daily Quest RewardEXPPotion[0.3125%]	241	item-1-6_r007_c017.png	241.png
+ipday14	[61-65]Daily Quest RewardEXPPotion[0.4%]	241	item-1-6_r007_c017.png	241.png
+ipday15	[66-69]Daily Quest RewardEXPPotion[0.01%]	241	item-1-6_r007_c017.png	241.png
+ipday16	[66-70]Daily Quest RewardEXPPotion[0.01%]	241	item-1-6_r007_c017.png	241.png
+ipday17	[70-80]Daily Quest RewardEXPPotion[0.001%]	241	item-1-6_r007_c017.png	241.png
+ipday18	[71-80]Daily Quest RewardEXPPotion[0.01%]	241	item-1-6_r007_c017.png	241.png
+ipdbr01	OGokBab	113	item-1-6_r003_c017.png	113.png
+ipdbr02	Yaksik	114	item-1-6_r003_c018.png	114.png
+ipdou01	Capsule of Double Potion Buff	289	item-1-6_r009_c001.png	289.png
+ipdrw01	Concentrated Poison	240	item-1-6_r007_c016.png	240.png
+ipdrw02	Berserker's Vial	241	item-1-6_r007_c017.png	241.png
+ipdrw03	Cremul Snatcher's Cast Net	242	item-1-6_r007_c018.png	242.png
+ipeee01	Chestnut	67	item-1-6_r002_c003.png	67.png
+ipeee02	Jujube	68	item-1-6_r002_c004.png	68.png
+ipeee03	Red-ripe Persimmon	69	item-1-6_r002_c005.png	69.png
+ipeee04	Pine Needled Rice Cake	70	item-1-6_r002_c006.png	70.png
+ipeee05	Pine Needled Mugwort Rice Cake	71	item-1-6_r002_c007.png	71.png
+ipeee06	SuperChestnut	67	item-1-6_r002_c003.png	67.png
+ipeee07	Groundnut	72	item-1-6_r002_c008.png	72.png
+ipeee08	Walnut	73	item-1-6_r002_c009.png	73.png
+ipeee09	Pine Nut	74	item-1-6_r002_c010.png	74.png
+ipeex01	Cake	91	item-1-6_r002_c027.png	91.png
+ipeex02	DeliciousCandy	92	item-1-6_r002_c028.png	92.png
+ipeex03	DeliciousChristmasCandy	93	item-1-6_r002_c029.png	93.png
+ipeex04	DeliciousCake	94	item-1-6_r002_c030.png	94.png
+ipeex05	Christmas AttackPowerIncrease50Potion	95	item-1-6_r002_c031.png	95.png
+ipeex06	Christmas DefensePowerIncrease50Potion	96	item-1-6_r003_c000.png	96.png
+ipeex07	Advanced Composed Potion	97	item-1-6_r003_c001.png	97.png
+ipeex08	Advanced Composed Potion	98	item-1-6_r003_c002.png	98.png
+ipevn01	Chocolate [Valentine Day Item]	313	item-1-6_r009_c025.png	313.png
+ipevn02	Love Bouquet [Valentine Day Item]	314	item-1-6_r009_c026.png	314.png
+ipevn03	Movement Speed+ Potion	315	item-1-6_r009_c027.png	315.png
+ipevn04	Candy [White Day Item]	316	item-1-6_r009_c028.png	316.png
+ipevn05	Roast Chestnut	382	item-1-6_r011_c030.png	382.png
+ipevn06	Roast Sweet Potato	383	item-1-6_r011_c031.png	383.png
+ipevn07	Hot Chocolate	381	item-1-6_r011_c029.png	381.png
+ipevn08	Chocolate [Valentine Event Item]	511	item-1-6_r015_c031.png	511.png
+ipevn09	Roast Sweet Potato [No Trade]	383	item-1-6_r011_c031.png	383.png
+ipevn10	Roast Sweet Potato (no neg eff) [No Trade]	383	item-1-6_r011_c031.png	383.png
+ipexp01	Gain 1%EXP Potion	241	item-1-6_r007_c017.png	241.png
+ipexp02	Gain 100millionEXP Potion	241	item-1-6_r007_c017.png	241.png
+ipexp03	Small EXP gain potion	241	item-1-6_r007_c017.png	241.png
+ipexp04	7% EXP Gain Potion	241	item-1-6_r007_c017.png	241.png
+ipexp05	Small EXP Gain Potion	241	item-1-6_r007_c017.png	241.png
+ipexp06	EXP1%Potion4X	241	item-1-6_r007_c017.png	241.png
+ipexp07	EXP1%Potion5X	241	item-1-6_r007_c017.png	241.png
+ipexp08	EXPPotion4X	241	item-1-6_r007_c017.png	241.png
+ipexp09	EXPPotion5X	241	item-1-6_r007_c017.png	241.png
+ipexp10	EXP7%Potion4X	241	item-1-6_r007_c017.png	241.png
+ipexp11	EXP7%Potion5X	241	item-1-6_r007_c017.png	241.png
+ipexp12	EXPPotion4X	241	item-1-6_r007_c017.png	241.png
+ipexp13	EXPPotion5X	241	item-1-6_r007_c017.png	241.png
+ipexp14	4X	309	item-1-6_r009_c021.png	309.png
+ipexp15	5X	309	item-1-6_r009_c021.png	309.png
+ipexp16	EXP5%Potion4X	241	item-1-6_r007_c017.png	241.png
+ipexp17	EXP5%Potion5X	241	item-1-6_r007_c017.png	241.png
+ipfhp01	Hissy Potion	458	item-1-6_r014_c010.png	458.png
+ipftr01	Trap Detector 5secs	282	item-1-6_r008_c026.png	282.png
+ipftr02	Trap Detector 1minute	283	item-1-6_r008_c027.png	283.png
+ipftr03	Trap Detector 30seconds	282	item-1-6_r008_c026.png	282.png
+ipgag01	DefenceGauge recovery potion	268	item-1-6_r008_c012.png	268.png
+ipgag02	DefenseGauge recovery potion 150	268	item-1-6_r008_c012.png	268.png
+ipgag03	DefenseGauge recovery potion 100	268	item-1-6_r008_c012.png	268.png
+ipgag04	DefenseGauge recovery potion 50	268	item-1-6_r008_c012.png	268.png
+ipgag05	DefenseGauge recovery potion 40	268	item-1-6_r008_c012.png	268.png
+ipgag06	DefenseGauge recovery potion 30	268	item-1-6_r008_c012.png	268.png
+ipgag07	DefenseGauge recovery potion 20	268	item-1-6_r008_c012.png	268.png
+ipgag08	DefenseGauge recovery potion 10	268	item-1-6_r008_c012.png	268.png
+ipgag09	Upgrade DefenseGauge recovery potion	295	item-1-6_r009_c007.png	295.png
+ipgld01	Gold Capsule+1	385	item-1-6_r012_c001.png	385.png
+ipgld02	Gold Capsule+2	386	item-1-6_r012_c002.png	386.png
+ipgld03	Gold Capsule+3	387	item-1-6_r012_c003.png	387.png
+ipgld04	Gold Capsule+4	388	item-1-6_r012_c004.png	388.png
+ipgld05	Gold Capsule+5	389	item-1-6_r012_c005.png	389.png
+ipgld06	Gold Capsule+6	390	item-1-6_r012_c006.png	390.png
+ipgld07	Gold Capsule+7	391	item-1-6_r012_c007.png	391.png
+ipgld08	Gold Capsule+8	392	item-1-6_r012_c008.png	392.png
+ipgld09	Gold Capsule+9	393	item-1-6_r012_c009.png	393.png
+ipgld10	Gold Capsule+10	394	item-1-6_r012_c010.png	394.png
+ipgld11	Gold Capsule+11	395	item-1-6_r012_c011.png	395.png
+ipgld12	Gold Capsule+12	396	item-1-6_r012_c012.png	396.png
+ipgld13	Gold Capsule+13	397	item-1-6_r012_c013.png	397.png
+ipgld14	Gold Capsule+14	398	item-1-6_r012_c014.png	398.png
+ipgld15	Gold Capsule+15	399	item-1-6_r012_c015.png	399.png
+ipgld16	Gold Capsule+16	400	item-1-6_r012_c016.png	400.png
+ipgld17	Gold Capsule+17	401	item-1-6_r012_c017.png	401.png
+ipgld18	Gold Capsule+18	402	item-1-6_r012_c018.png	402.png
+ipgld19	Gold Capsule+19	403	item-1-6_r012_c019.png	403.png
+ipgld20	Gold Capsule+21	405	item-1-6_r012_c021.png	405.png
+ipgld21	Gold Capsule+22	406	item-1-6_r012_c022.png	406.png
+ipgld22	Gold Capsule+23	407	item-1-6_r012_c023.png	407.png
+ipgld23	Gold Capsule+24	408	item-1-6_r012_c024.png	408.png
+ipgld24	Gold Capsule+25	409	item-1-6_r012_c025.png	409.png
+ipgld25	Gold Capsule+26	410	item-1-6_r012_c026.png	410.png
+ipgld26	Gold Capsule+27	411	item-1-6_r012_c027.png	411.png
+ipgld27	Gold Capsule+28	412	item-1-6_r012_c028.png	412.png
+ipgld28	Gold Capsule+29	413	item-1-6_r012_c029.png	413.png
+ipgld29	Gold Capsule+3000	415	item-1-6_r012_c031.png	415.png
+ipgld30	Gold Capsule+4000	416	item-1-6_r013_c000.png	416.png
+ipgld31	Gold Capsule+4500	425	item-1-6_r013_c009.png	425.png
+ipgld32	Gold Capsule+5000	417	item-1-6_r013_c001.png	417.png
+ipgld33	Gold Capsule+5500	426	item-1-6_r013_c010.png	426.png
+ipgld34	Gold Capsule+6000	418	item-1-6_r013_c002.png	418.png
+ipgld35	Gold Capsule+6500	419	item-1-6_r013_c003.png	419.png
+ipgld36	Gold Capsule+7000	420	item-1-6_r013_c004.png	420.png
+ipgld37	Gold Capsule+7500	427	item-1-6_r013_c011.png	427.png
+ipgld38	Gold Capsule+10000	428	item-1-6_r013_c012.png	428.png
+ipgld39	Gold Capsule+12500	429	item-1-6_r013_c013.png	429.png
+ipgld40	Gold Capsule+15000	430	item-1-6_r013_c014.png	430.png
+ipgld41	Gold Capsule+17500	431	item-1-6_r013_c015.png	431.png
+ipgld42	Gold Capsule+20000	432	item-1-6_r013_c016.png	432.png
+ipgld43	Gold Capsule+30000	433	item-1-6_r013_c017.png	433.png
+ipgld44	Gold Capsule+1000	450	item-1-6_r014_c002.png	450.png
+ipgld45	Golden Capsule+100	450	item-1-6_r014_c002.png	450.png
+ipgld46	Golden Capsule+200	450	item-1-6_r014_c002.png	450.png
+ipgld47	Golden Capsule+500	450	item-1-6_r014_c002.png	450.png
+ipglq00	Golden Capsule+10	394	item-1-6_r012_c010.png	394.png
+ipgui01	Guild Point Potion+10	560	item-1-6_r017_c016.png	560.png
+ipgui02	Guild Point Potion+20	560	item-1-6_r017_c016.png	560.png
+ipgui03	Guild Point Potion+30	560	item-1-6_r017_c016.png	560.png
+ipgui04	Guild Point Potion+40	560	item-1-6_r017_c016.png	560.png
+ipgui05	Guild Point Potion+50	560	item-1-6_r017_c016.png	560.png
+ipgui06	Guild Point Potion+990	560	item-1-6_r017_c016.png	560.png
+ipgui07	Guild Point Potion+1,980	560	item-1-6_r017_c016.png	560.png
+ipgui08	Guild Point Potion+2,970	560	item-1-6_r017_c016.png	560.png
+ipgui09	Guild Point Potion+3,960	560	item-1-6_r017_c016.png	560.png
+ipgui10	Guild Point Potion+4,950	560	item-1-6_r017_c016.png	560.png
+ipgui11	Guild Point Potion+5,940	560	item-1-6_r017_c016.png	560.png
+ipgui12	Guild Point Potion+7,920	560	item-1-6_r017_c016.png	560.png
+ipgui13	Guild Point Potion+8,910	560	item-1-6_r017_c016.png	560.png
+ipgui14	Guild Point Potion+9,900	560	item-1-6_r017_c016.png	560.png
+ipgui15	Guild Point Potion+11,880	560	item-1-6_r017_c016.png	560.png
+ipgui16	Guild Point Potion+14,850	560	item-1-6_r017_c016.png	560.png
+ipgui17	Guild Point Potion+15,840	560	item-1-6_r017_c016.png	560.png
+ipgui18	Guild Point Potion+19,800	560	item-1-6_r017_c016.png	560.png
+ipgui19	Guild Point Potion+24,750	560	item-1-6_r017_c016.png	560.png
+ipgui20	Guild Point Potion+25,000	560	item-1-6_r017_c016.png	560.png
+ipinf01	Infinity Roast Sweet Potato (no neg eff) [Rent 30 Mins]	383	item-1-6_r011_c031.png	383.png
+ipinf02	Infinity Roast Sweet Potato (no neg eff) [Rent 1 Hour]	383	item-1-6_r011_c031.png	383.png
+ipinf03	Infinity Roast Sweet Potato (no neg eff) [Rent 2 Hours]	383	item-1-6_r011_c031.png	383.png
+ipinf04	Infinity Roast Sweet Potato (no neg eff) [Rent 3 Hours]	383	item-1-6_r011_c031.png	383.png
+ipinf05	Infinity Roast Sweet Potato (no neg eff) [Rent 4 Hours]	383	item-1-6_r011_c031.png	383.png
+ipinf06	Infinity Roast Sweet Potato (no neg eff) [Rent 8 Hours]	383	item-1-6_r011_c031.png	383.png
+ipinf07	Infinity Roast Sweet Potato (no neg eff) [Rent 1 Day]	383	item-1-6_r011_c031.png	383.png
+ipinf08	Infinity Roast Sweet Potato (no neg eff) [Rent 3 Days]	383	item-1-6_r011_c031.png	383.png
+ipinf09	Infinity Roast Sweet Potato (no neg eff) [Rent 7 Days]	383	item-1-6_r011_c031.png	383.png
+ipinf10	Infinity Roast Sweet Potato (no neg eff) [Rent 30 Days]	383	item-1-6_r011_c031.png	383.png
+ipinf11	Infinity Battle Instant Movement Potion [Rent 1 Day]	456	item-1-6_r014_c008.png	456.png
+ipinf12	Infinity Battle Instant Movement Potion [Rent 7 Days]	456	item-1-6_r014_c008.png	456.png
+ipinf13	Infinity Battle Instant Movement Potion [Rent 30 Days]	456	item-1-6_r014_c008.png	456.png
+ipinf14	Infinity Battle Summon Potion [Rent 1 Day]	455	item-1-6_r014_c007.png	455.png
+ipinf15	Infinity Battle Summon Potion [Rent 7 Days]	455	item-1-6_r014_c007.png	455.png
+ipinf16	Infinity Battle Summon Potion [Rent 30 Days]	455	item-1-6_r014_c007.png	455.png
+ipinf17	Infinity Guild Call Summon Potion [Rent 1 Day]	563	item-1-6_r017_c019.png	563.png
+ipinf18	Infinity Guild Call Summon Potion [Rent 7 Days]	563	item-1-6_r017_c019.png	563.png
+ipinf19	Infinity Guild Call Summon Potion [Rent 30 Days]	563	item-1-6_r017_c019.png	563.png
+ipinf20	Infinity Party Call Summon Potion [Rent 1 Day]	564	item-1-6_r017_c020.png	564.png
+ipinf21	Infinity Party Call Summon Potion [Rent 7 Days]	564	item-1-6_r017_c020.png	564.png
+ipinf22	Infinity Party Call Summon Potion [Rent 30 Days]	564	item-1-6_r017_c020.png	564.png
+ipinf23	Infinity Quick Revival Potion [Rent 1 Day]	449	item-1-6_r014_c001.png	449.png
+ipinf24	Infinity Quick Revival Potion [Rent 7 Days]	449	item-1-6_r014_c001.png	449.png
+ipinf25	Infinity Quick Revival Potion [Rent 30 Days]	449	item-1-6_r014_c001.png	449.png
+iplvl01	Level Potion+1	241	item-1-6_r007_c017.png	241.png
+ipmas01	Proximity PT restriction release potion	352	item-1-6_r011_c000.png	352.png
+ipmas02	Long range PT restriction release potion	352	item-1-6_r011_c000.png	352.png
+ipmas03	Defense PT restriction release potion	352	item-1-6_r011_c000.png	352.png
+ipmas04	Force PT restriction release potion	352	item-1-6_r011_c000.png	352.png
+ipmas05	Shield PT restriction release potion	352	item-1-6_r011_c000.png	352.png
+ipmas06	Race specilization PT restriction release potion	352	item-1-6_r011_c000.png	352.png
+ipmas07	All PT restriction release potion	352	item-1-6_r011_c000.png	352.png
+ipmon01	Money Potion+100,000,000	672	item-1-6_r021_c000.png	672.png
+ipmon02	Money Potion+1,000,000,000	673	item-1-6_r021_c001.png	673.png
+ipmon03	Money Potion+2,000,000,000	674	item-1-6_r021_c002.png	674.png
+ipncl01	AfterEffect Recovery Capsule	261	item-1-6_r008_c005.png	261.png
+ippre01	Premium Service Potion+1 Days	512	item-1-6_r016_c000.png	512.png
+ippre02	Premium Service Potion+30 Days	512	item-1-6_r016_c000.png	512.png
+ippre03	Premium Service Potion+60 Days	512	item-1-6_r016_c000.png	512.png
+ippvp01	PVP Potion+10,000	309	item-1-6_r009_c021.png	309.png
+ipqsa01	Queen Crook Leg Food	300	item-1-6_r009_c012.png	300.png
+ipqsa07	Najaal's Crystal	306	item-1-6_r009_c018.png	306.png
+ipqsa08	Ironman's Potion	307	item-1-6_r009_c019.png	307.png
+ipqsa09	Customized BloodSucker	308	item-1-6_r009_c020.png	308.png
+ipqsa10	EXP Potion	309	item-1-6_r009_c021.png	309.png
+ipqsa11	DNA Capsule of Dream	268	item-1-6_r008_c012.png	268.png
+ipqsa12	DNA Capsule of Defense	268	item-1-6_r008_c012.png	268.png
+ipqsa13	DNA Capsule of Iron Amor	268	item-1-6_r008_c012.png	268.png
+ipqsa14	DNA Capsule of Wild	268	item-1-6_r008_c012.png	268.png
+ipqsa15	DNA Capsule of Double Width	268	item-1-6_r008_c012.png	268.png
+ipqsa16	DNA Capsule of Disjoint	268	item-1-6_r008_c012.png	268.png
+ipqsa17	DNA Capsule of Sense	268	item-1-6_r008_c012.png	268.png
+ipqsa18	DNA Capsule of Hide	268	item-1-6_r008_c012.png	268.png
+ipqsa19	DNA Capsule of Speed of Light	268	item-1-6_r008_c012.png	268.png
+ipqsa20	DNA Capsule of Silence	268	item-1-6_r008_c012.png	268.png
+ipqsa21	Buildup Burst Project Potion[Quest]	192	item-1-6_r006_c000.png	192.png
+ipqsa22	Buildup Burst Project Potion[Quest]	193	item-1-6_r006_c001.png	193.png
+ipqsa23	Buildup Offense Defense Potion[Quest]	194	item-1-6_r006_c002.png	194.png
+ipqsa24	5% EXP Gain Potion	241	item-1-6_r007_c017.png	241.png
+ipqsa25	Nazal Holy Water[Cash]	484	item-1-6_r015_c004.png	484.png
+iprun01	Exile Rune	276	item-1-6_r008_c020.png	276.png
+iprun02	Destruction Rune	274	item-1-6_r008_c018.png	274.png
+iprun03	Oblivion Rune	280	item-1-6_r008_c024.png	280.png
+iprun04	Restraint Rune	279	item-1-6_r008_c023.png	279.png
+iprun05	Darkness Rune	273	item-1-6_r008_c017.png	273.png
+iprun06	Convert Rune	278	item-1-6_r008_c022.png	278.png
+iprun07	Swift Rune	277	item-1-6_r008_c021.png	277.png
+iprun08	Escape Rune	281	item-1-6_r008_c025.png	281.png
+iprun09	Defense Rune	275	item-1-6_r008_c019.png	275.png
+ipsav01	Warehouse Expansion Capsule	353	item-1-6_r011_c001.png	353.png
+ipspa01	EXP3050%	97	item-1-6_r003_c001.png	97.png
+ipspa02	EXP1100%	98	item-1-6_r003_c002.png	98.png
+ipspa03	Skill Mastery2Potion(3)	291	item-1-6_r009_c003.png	291.png
+ipspa04	Skill Mastery3Potion(3)	292	item-1-6_r009_c004.png	292.png
+ipspa05	Skill Mastery5Potion(3)	293	item-1-6_r009_c005.png	293.png
+ipspa06	Mining Speed Increase302	311	item-1-6_r009_c023.png	311.png
+ipspa07	Mining Speed Increase304	312	item-1-6_r009_c024.png	312.png
+ipsup01	Insuperable Movement Potion	447	item-1-6_r013_c031.png	447.png
+iptit01	Close Beta Player - Title Potion Activator	681	item-1-6_r021_c009.png	681.png
+iptwe01	Candy	85	item-1-6_r002_c021.png	85.png
+iptwe02	ChristmasCandy	86	item-1-6_r002_c022.png	86.png
+ipwed01	Wedding Ring	457	item-1-6_r014_c009.png	457.png
+ipwef01	Fox's Mark	233	item-1-6_r007_c009.png	233.png
+ipwem01	Lone Wolf	232	item-1-6_r007_c008.png	232.png
+ipwhp01	Teleport Potion	264	item-1-6_r008_c008.png	264.png
+ipwhp02	Instant Insuperable Movement Potion	447	item-1-6_r013_c031.png	447.png
+ipwhp03	Battle Instant Movement Potion	456	item-1-6_r014_c008.png	456.png
+ipwhp04	TeleportPotion	264	item-1-6_r008_c008.png	264.png
+ipwhp05	Battle Instant Movement Potion [No Trade]	456	item-1-6_r014_c008.png	456.png
