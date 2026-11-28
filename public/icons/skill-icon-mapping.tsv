@@ -1,0 +1,77 @@
+code	name	icon	png_source	png
+A0000	Shining Cut	1	item-1-2_r000_c001.png	1.png
+A0001	Slasher	2	item-1-2_r000_c002.png	2.png
+A0002	Thrust	3	item-1-2_r000_c003.png	3.png
+A0003	Death Blow	7	item-1-2_r000_c007.png	7.png
+A0004	Power Cleave	8	item-1-2_r000_c008.png	8.png
+A0005	Death Hack	9	item-1-2_r000_c009.png	9.png
+A0006	Tornado	13	item-1-2_r000_c013.png	13.png
+A0007	Pressure Bomb	14	item-1-2_r000_c014.png	14.png
+A0008	Hysteria	15	item-1-2_r000_c015.png	15.png
+A0009	Fatal Fence	19	item-1-2_r000_c019.png	19.png
+A000A	Lightning Trick	20	item-1-2_r000_c020.png	20.png
+A000B	Sprit Attack	21	item-1-2_r000_c021.png	21.png
+A100C	Fast Shot	25	item-1-2_r000_c025.png	25.png
+A100F	Multi Shot	31	item-1-2_r000_c031.png	31.png
+A1010	Aiming Shot	32	item-1-2_r001_c000.png	32.png
+A1012	Destructive Shot	37	item-1-2_r001_c005.png	37.png
+A1013	Wild Shot	38	item-1-2_r001_c006.png	38.png
+AF000	Wild Rage + Extend Range	4	item-1-2_r000_c004.png	4.png
+AF001	Accuracy	5	item-1-2_r000_c005.png	5.png
+AF003	Skill Stretch	10	item-1-2_r000_c010.png	10.png
+AF005	Shield Rupture	12	item-1-2_r000_c012.png	12.png
+AF006	Bull's Eye	16	item-1-2_r000_c016.png	16.png
+AF007	Cleanse	17	item-1-2_r000_c017.png	17.png
+AF009	Ex Slam	22	item-1-2_r000_c022.png	22.png
+AF00A	Resist	23	item-1-2_r000_c023.png	23.png
+AF00B	Winning Hit	24	item-1-2_r000_c024.png	24.png
+AF00C	Speed Load	28	item-1-2_r000_c028.png	28.png
+AF00D	Precision	29	item-1-2_r000_c029.png	29.png
+AF010	Evasion + Wide Range	35	item-1-2_r001_c003.png	35.png
+AF012	Crossfire	40	item-1-2_r001_c008.png	40.png
+AF015	Conceal	46	item-1-2_r001_c014.png	46.png
+AF1F3	Hero's Roar	50	item-1-2_r001_c018.png	50.png
+AF1F4	Victorious Vigor	51	item-1-2_r001_c019.png	51.png
+AF1F5	Scar of Defeat	52	item-1-2_r001_c020.png	52.png
+AF1F6	Stigma of Disgrace	53	item-1-2_r001_c021.png	53.png
+AF1F7	Bellato Union's Protection	56	item-1-2_r001_c024.png	56.png
+AF1F8	Bellato Union's Protection	56	item-1-2_r001_c024.png	56.png
+AF1F9	Bellato Union's Touch	57	item-1-2_r001_c025.png	57.png
+AF1FA	Bellato Union's Touch	57	item-1-2_r001_c025.png	57.png
+AF1FB	Decem's Protection	56	item-1-2_r001_c024.png	56.png
+AF1FC	Decem's Protection	56	item-1-2_r001_c024.png	56.png
+AF1FD	Decem's Touch	57	item-1-2_r001_c025.png	57.png
+AF1FE	Decem's Touch	57	item-1-2_r001_c025.png	57.png
+AF1FF	Conquerer's Protection	56	item-1-2_r001_c024.png	56.png
+AF200	Conquerer's Protection	56	item-1-2_r001_c024.png	56.png
+AF201	Conquerer's Roar	57	item-1-2_r001_c025.png	57.png
+AF202	Conquerer's Roar	57	item-1-2_r001_c025.png	57.png
+AF203	Protect by Dagan	56	item-1-2_r001_c024.png	56.png
+AF204	Protect by Dagan	56	item-1-2_r001_c024.png	56.png
+AF205	Dagan's hand	57	item-1-2_r001_c025.png	57.png
+AF206	Dagan's hand	57	item-1-2_r001_c025.png	57.png
+AF207	Protect by Dagon	56	item-1-2_r001_c024.png	56.png
+AF208	Protect by Dagon	56	item-1-2_r001_c024.png	56.png
+AF209	Dagon's hand	57	item-1-2_r001_c025.png	57.png
+AF210	Dagon's hand	57	item-1-2_r001_c025.png	57.png
+AF211	Protect by Dagnu	56	item-1-2_r001_c024.png	56.png
+AF212	Protect by Dagunu	56	item-1-2_r001_c024.png	56.png
+AF213	Dagnu's Shout	57	item-1-2_r001_c025.png	57.png
+AF214	Dagnu's Shout	57	item-1-2_r001_c025.png	57.png
+FF002	Extend Range	6	item-1-2_r000_c006.png	6.png
+FF004	Counter Attack	11	item-1-2_r000_c011.png	11.png
+FF00D	Blank	26	item-1-2_r000_c026.png	26.png
+FF00E	Blank	27	item-1-2_r000_c027.png	27.png
+FF00E	Blank	30	item-1-2_r000_c030.png	30.png
+FF00F	Wide Range	34	item-1-2_r001_c002.png	34.png
+FF011	Blank	33	item-1-2_r001_c001.png	33.png
+FF011	Blank	36	item-1-2_r001_c004.png	36.png
+FF013	Inquiry	41	item-1-2_r001_c009.png	41.png
+FF014	Blank	39	item-1-2_r001_c007.png	39.png
+FF014	Blank	42	item-1-2_r001_c010.png	42.png
+FF015	Blank	43	item-1-2_r001_c011.png	43.png
+FF016	Blank	44	item-1-2_r001_c012.png	44.png
+FF016	Blank	47	item-1-2_r001_c015.png	47.png
+FF017	Blank	45	item-1-2_r001_c013.png	45.png
+FF017	Blank	48	item-1-2_r001_c016.png	48.png
+FF1F2	Booster	49	item-1-2_r001_c017.png	49.png
