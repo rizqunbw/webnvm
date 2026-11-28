@@ -1,0 +1,494 @@
+code	name	icon	png_source	png
+40008	Bash Explosion	187	item-1-27_r011_c011.png	187.png
+4006C	Mangle	20	item-1-27_r001_c004.png	20.png
+400F6	Illusion Attack	63	item-1-27_r003_c015.png	63.png
+4100C	Long distance firing	185	item-1-27_r011_c009.png	185.png
+410EB	Target Fix	52	item-1-27_r003_c004.png	52.png
+410EC	Compound Siege	53	item-1-27_r003_c005.png	53.png
+410ED	Dread Fire	57	item-1-27_r003_c009.png	57.png
+410EF	Doom Blast	59	item-1-27_r003_c011.png	59.png
+4F002	Acceleration	186	item-1-27_r011_c010.png	186.png
+4F06D	Shield Battery	21	item-1-27_r001_c005.png	21.png
+4F06E	AW1 1 3	0	item-1-27_r000_c000.png	0.png
+4F06F	Mega Shield	22	item-1-27_r001_c006.png	22.png
+4F070	Might	23	item-1-27_r001_c007.png	23.png
+4F071	Irritate	129	item-1-27_r008_c001.png	129.png
+4F072	Rage Blow	24	item-1-27_r001_c008.png	24.png
+4F073	Magnetic Net	25	item-1-27_r001_c009.png	25.png
+4F074	Magnetic Arm	124	item-1-27_r007_c012.png	124.png
+4F074	Magnetic Arm	0	item-1-27_r000_c000.png	0.png
+4F075	Capacity Engine + Limit Gauge	26	item-1-27_r001_c010.png	26.png
+4F078	Elemental Barrier	28	item-1-27_r001_c012.png	28.png
+4F079	Excel Charger	29	item-1-27_r001_c013.png	29.png
+4F07A	Cry	127	item-1-27_r007_c015.png	127.png
+4F07D	Counter Attack	192	item-1-27_r012_c000.png	192.png
+4F07E	AW3 1 1	0	item-1-27_r000_c000.png	0.png
+4F07F	AW3 1 2	0	item-1-27_r000_c000.png	0.png
+4F080	AW3 1 3	0	item-1-27_r000_c000.png	0.png
+4F081	AW3 2 1	0	item-1-27_r000_c000.png	0.png
+4F082	AW3 2 2	0	item-1-27_r000_c000.png	0.png
+4F083	AW3 2 3	0	item-1-27_r000_c000.png	0.png
+4F084	AW3 3 1	0	item-1-27_r000_c000.png	0.png
+4F085	AW3 3 2	0	item-1-27_r000_c000.png	0.png
+4F086	AW3 3 3	0	item-1-27_r000_c000.png	0.png
+4F087	AW3 4 1	0	item-1-27_r000_c000.png	0.png
+4F088	AW3 4 2	0	item-1-27_r000_c000.png	0.png
+4F089	AW3 4 3	0	item-1-27_r000_c000.png	0.png
+4F08A	AW3 5 1	0	item-1-27_r000_c000.png	0.png
+4F08B	AW3 5 2	0	item-1-27_r000_c000.png	0.png
+4F08C	AW3 5 3	0	item-1-27_r000_c000.png	0.png
+4F08D	AW3 6 1	0	item-1-27_r000_c000.png	0.png
+4F08E	AW3 6 2	0	item-1-27_r000_c000.png	0.png
+4F08F	AW3 6 3	0	item-1-27_r000_c000.png	0.png
+4F090	AW3 7 1	0	item-1-27_r000_c000.png	0.png
+4F091	AW3 7 2	0	item-1-27_r000_c000.png	0.png
+4F092	AW3 7 3	0	item-1-27_r000_c000.png	0.png
+4F093	AW3 8 1	0	item-1-27_r000_c000.png	0.png
+4F094	AW3 8 2	0	item-1-27_r000_c000.png	0.png
+4F095	AW3 8 3	0	item-1-27_r000_c000.png	0.png
+4F0EA	Flash Bang	51	item-1-27_r003_c003.png	51.png
+4F0ED	Cloaking	54	item-1-27_r003_c006.png	54.png
+4F0EF	Find Trap	56	item-1-27_r003_c008.png	56.png
+4F0F1	Siege Mastery	58	item-1-27_r003_c010.png	58.png
+4F0F3	Self Destruct	60	item-1-27_r003_c012.png	60.png
+4F0F4	Dread Fire	61	item-1-27_r003_c013.png	61.png
+4F0F5	Gate Capsule	62	item-1-27_r003_c014.png	62.png
+4F0F8	AR2 3 3	0	item-1-27_r000_c000.png	0.png
+4F0FA	Hyper R.P.M	163	item-1-27_r010_c003.png	163.png
+4F0FB	AR2 4 3	0	item-1-27_r000_c000.png	0.png
+4F0FC	AR3 1 1	0	item-1-27_r000_c000.png	0.png
+4F0FD	AR3 1 2	0	item-1-27_r000_c000.png	0.png
+4F0FE	AR3 1 3	0	item-1-27_r000_c000.png	0.png
+4F0FF	AR3 2 1	0	item-1-27_r000_c000.png	0.png
+4F100	AR3 2 2	0	item-1-27_r000_c000.png	0.png
+4F101	AR3 2 3	0	item-1-27_r000_c000.png	0.png
+4F102	AR3 3 1	0	item-1-27_r000_c000.png	0.png
+4F103	AR3 3 2	0	item-1-27_r000_c000.png	0.png
+4F104	AR3 3 3	0	item-1-27_r000_c000.png	0.png
+4F105	AR3 4 1	0	item-1-27_r000_c000.png	0.png
+4F106	AR3 4 2	0	item-1-27_r000_c000.png	0.png
+4F107	AR3 4 3	0	item-1-27_r000_c000.png	0.png
+4F108	AR3 5 1	0	item-1-27_r000_c000.png	0.png
+4F109	AR3 5 2	0	item-1-27_r000_c000.png	0.png
+4F10A	AR3 5 3	0	item-1-27_r000_c000.png	0.png
+4F10B	AR3 6 1	0	item-1-27_r000_c000.png	0.png
+4F10C	AR3 6 2	0	item-1-27_r000_c000.png	0.png
+4F10D	AR3 6 3	0	item-1-27_r000_c000.png	0.png
+4F10E	AR3 7 1	0	item-1-27_r000_c000.png	0.png
+4F10F	AR3 7 2	0	item-1-27_r000_c000.png	0.png
+4F110	AR3 7 3	0	item-1-27_r000_c000.png	0.png
+4F111	AR3 8 1	0	item-1-27_r000_c000.png	0.png
+4F112	AR3 8 2	0	item-1-27_r000_c000.png	0.png
+4F113	AR3 8 3	0	item-1-27_r000_c000.png	0.png
+4F168	AF1 1 1	0	item-1-27_r000_c000.png	0.png
+4F169	AF1 1 2	0	item-1-27_r000_c000.png	0.png
+4F16A	AF1 1 3	0	item-1-27_r000_c000.png	0.png
+4F16B	AF1 2 1	0	item-1-27_r000_c000.png	0.png
+4F16C	AF1 2 2	0	item-1-27_r000_c000.png	0.png
+4F16D	AF1 2 3	0	item-1-27_r000_c000.png	0.png
+4F16E	AF2 2 1	0	item-1-27_r000_c000.png	0.png
+4F16E	AF2 2 1	0	item-1-27_r000_c000.png	0.png
+4F16F	AF2 2 2	0	item-1-27_r000_c000.png	0.png
+4F16F	AF2 2 2	0	item-1-27_r000_c000.png	0.png
+4F170	AF2 2 3	0	item-1-27_r000_c000.png	0.png
+4F170	AF2 2 3	0	item-1-27_r000_c000.png	0.png
+4F174	AF2 3 1	0	item-1-27_r000_c000.png	0.png
+4F175	AF2 3 2	0	item-1-27_r000_c000.png	0.png
+4F176	AF2 3 3	0	item-1-27_r000_c000.png	0.png
+4F177	AF2 4 1	0	item-1-27_r000_c000.png	0.png
+4F178	AF2 4 2	0	item-1-27_r000_c000.png	0.png
+4F179	AF2 4 3	0	item-1-27_r000_c000.png	0.png
+4F17A	AF3 1 1	0	item-1-27_r000_c000.png	0.png
+4F17B	AF3 1 2	0	item-1-27_r000_c000.png	0.png
+4F17C	AF3 1 3	0	item-1-27_r000_c000.png	0.png
+4F17D	AF3 2 1	0	item-1-27_r000_c000.png	0.png
+4F17E	AF3 2 2	0	item-1-27_r000_c000.png	0.png
+4F17F	AF3 2 3	0	item-1-27_r000_c000.png	0.png
+4F180	AF3 3 1	0	item-1-27_r000_c000.png	0.png
+4F181	AF3 3 2	0	item-1-27_r000_c000.png	0.png
+4F182	AF3 3 3	0	item-1-27_r000_c000.png	0.png
+4F183	AF3 4 1	0	item-1-27_r000_c000.png	0.png
+4F184	AF3 4 2	0	item-1-27_r000_c000.png	0.png
+4F185	AF3 4 3	0	item-1-27_r000_c000.png	0.png
+4F186	AF3 5 1	0	item-1-27_r000_c000.png	0.png
+4F187	AF3 5 2	0	item-1-27_r000_c000.png	0.png
+4F188	AF3 5 3	0	item-1-27_r000_c000.png	0.png
+4F189	AF3 6 1	0	item-1-27_r000_c000.png	0.png
+4F18A	AF3 6 2	0	item-1-27_r000_c000.png	0.png
+4F18B	AF3 6 3	0	item-1-27_r000_c000.png	0.png
+4F18C	AF3 7 1	0	item-1-27_r000_c000.png	0.png
+4F18D	AF3 7 2	0	item-1-27_r000_c000.png	0.png
+4F18E	AF3 7 3	0	item-1-27_r000_c000.png	0.png
+4F18F	AF3 8 1	0	item-1-27_r000_c000.png	0.png
+4F190	AF3 8 2	0	item-1-27_r000_c000.png	0.png
+4F191	AF3 8 3	0	item-1-27_r000_c000.png	0.png
+4F1E7	AS1 1 2	0	item-1-27_r000_c000.png	0.png
+4F1E8	AS1 1 3	0	item-1-27_r000_c000.png	0.png
+4F1E9	AS1 2 1	0	item-1-27_r000_c000.png	0.png
+4F1EA	AS1 2 2	0	item-1-27_r000_c000.png	0.png
+4F1EB	AS1 2 3	0	item-1-27_r000_c000.png	0.png
+4F1EC	Instant Repair	96	item-1-27_r006_c000.png	96.png
+4F1ED	Gauge Recovery	97	item-1-27_r006_c001.png	97.png
+4F1EE	AS2 2 3	0	item-1-27_r000_c000.png	0.png
+4F1EF	Nimble Joint	98	item-1-27_r006_c002.png	98.png
+4F1F0	Barrier	99	item-1-27_r006_c003.png	99.png
+4F1F1	Gauge Down	100	item-1-27_r006_c004.png	100.png
+4F1F2	AS2 3 1	0	item-1-27_r000_c000.png	0.png
+4F1F3	AS2 3 2	0	item-1-27_r000_c000.png	0.png
+4F1F4	AS2 3 3	0	item-1-27_r000_c000.png	0.png
+4F1F5	AS2 4 1	0	item-1-27_r000_c000.png	0.png
+4F1F6	AS2 4 2	0	item-1-27_r000_c000.png	0.png
+4F1F7	AS2 4 3	0	item-1-27_r000_c000.png	0.png
+4F1F8	AS3 1 1	0	item-1-27_r000_c000.png	0.png
+4F1F9	AS3 1 2	0	item-1-27_r000_c000.png	0.png
+4F1FA	AS3 1 3	0	item-1-27_r000_c000.png	0.png
+4F1FB	AS3 2 1	0	item-1-27_r000_c000.png	0.png
+4F1FC	AS3 2 2	0	item-1-27_r000_c000.png	0.png
+4F1FD	AS3 2 3	0	item-1-27_r000_c000.png	0.png
+4F1FE	AS3 3 1	0	item-1-27_r000_c000.png	0.png
+4F1FF	AS3 3 2	0	item-1-27_r000_c000.png	0.png
+4F200	AS3 3 3	0	item-1-27_r000_c000.png	0.png
+4F201	AS3 4 1	0	item-1-27_r000_c000.png	0.png
+4F202	AS3 4 2	0	item-1-27_r000_c000.png	0.png
+4F203	AS3 4 3	0	item-1-27_r000_c000.png	0.png
+4F204	AS3 5 1	0	item-1-27_r000_c000.png	0.png
+4F205	AS3 5 2	0	item-1-27_r000_c000.png	0.png
+4F206	AS3 5 3	0	item-1-27_r000_c000.png	0.png
+4F207	AS3 6 1	0	item-1-27_r000_c000.png	0.png
+4F208	AS3 6 2	0	item-1-27_r000_c000.png	0.png
+4F209	AS3 6 3	0	item-1-27_r000_c000.png	0.png
+4F20A	AS3 7 1	0	item-1-27_r000_c000.png	0.png
+4F20B	AS3 7 2	0	item-1-27_r000_c000.png	0.png
+4F20C	AS3 7 3	0	item-1-27_r000_c000.png	0.png
+4F20D	AS3 8 1	0	item-1-27_r000_c000.png	0.png
+4F20E	AS3 8 2	0	item-1-27_r000_c000.png	0.png
+4F20F	AS3 8 3	0	item-1-27_r000_c000.png	0.png
+70008	Bash Explosion	187	item-1-27_r011_c011.png	187.png
+7001E	Double Crash	4	item-1-27_r000_c004.png	4.png
+70021	Judgment	6	item-1-27_r000_c006.png	6.png
+700A2	Fatal Stab	38	item-1-27_r002_c006.png	38.png
+7011B	Deadly Staff	69	item-1-27_r004_c005.png	69.png
+7100C	Long distance firing	185	item-1-27_r011_c009.png	185.png
+71099	Eagle Crusher	34	item-1-27_r002_c002.png	34.png
+7111C	Force Impact	70	item-1-27_r004_c006.png	70.png
+7F002	Acceleration	186	item-1-27_r011_c010.png	186.png
+7F018	Howl	1	item-1-27_r000_c001.png	1.png
+7F019	BW1 1 2	0	item-1-27_r000_c000.png	0.png
+7F01A	BW1 1 3	0	item-1-27_r000_c000.png	0.png
+7F01B	Defend	2	item-1-27_r000_c002.png	2.png
+7F01C	Provoke	3	item-1-27_r000_c003.png	3.png
+7F01D	BW1 2 3	0	item-1-27_r000_c000.png	0.png
+7F01F	Magnetic Net	25	item-1-27_r001_c009.png	25.png
+7F020	Beast Eye	121	item-1-27_r007_c009.png	121.png
+7F022	Stamina Zero	7	item-1-27_r000_c007.png	7.png
+7F023	Perfect	122	item-1-27_r007_c010.png	122.png
+7F024	Buildup Defense	8	item-1-27_r000_c008.png	8.png
+7F025	Draining	9	item-1-27_r000_c009.png	9.png
+7F026	Taunt	125	item-1-27_r007_c013.png	125.png
+7F029	Counter Attack	192	item-1-27_r012_c000.png	192.png
+7F02A	BW3 1 1	0	item-1-27_r000_c000.png	0.png
+7F02B	BW3 1 2	0	item-1-27_r000_c000.png	0.png
+7F02C	BW3 1 3	0	item-1-27_r000_c000.png	0.png
+7F02D	BW3 2 1	0	item-1-27_r000_c000.png	0.png
+7F02E	BW3 2 2	0	item-1-27_r000_c000.png	0.png
+7F02F	BW3 2 3	0	item-1-27_r000_c000.png	0.png
+7F030	BW3 3 1	0	item-1-27_r000_c000.png	0.png
+7F031	BW3 3 2	0	item-1-27_r000_c000.png	0.png
+7F032	BW3 3 3	0	item-1-27_r000_c000.png	0.png
+7F033	BW3 4 1	0	item-1-27_r000_c000.png	0.png
+7F034	BW3 4 2	0	item-1-27_r000_c000.png	0.png
+7F035	BW3 4 3	0	item-1-27_r000_c000.png	0.png
+7F036	BW3 5 1	0	item-1-27_r000_c000.png	0.png
+7F037	BW3 5 2	0	item-1-27_r000_c000.png	0.png
+7F038	BW3 5 3	0	item-1-27_r000_c000.png	0.png
+7F039	BW3 6 1	0	item-1-27_r000_c000.png	0.png
+7F03A	BW3 6 2	0	item-1-27_r000_c000.png	0.png
+7F03B	BW3 6 3	0	item-1-27_r000_c000.png	0.png
+7F03C	BW3 7 1	0	item-1-27_r000_c000.png	0.png
+7F03D	BW3 7 2	0	item-1-27_r000_c000.png	0.png
+7F03E	BW3 7 3	0	item-1-27_r000_c000.png	0.png
+7F03F	BW3 8 1	0	item-1-27_r000_c000.png	0.png
+7F040	BW3 8 2	0	item-1-27_r000_c000.png	0.png
+7F041	BW3 8 3	0	item-1-27_r000_c000.png	0.png
+7F096	Stretch	30	item-1-27_r001_c014.png	30.png
+7F097	BR1 1 2	0	item-1-27_r000_c000.png	0.png
+7F098	BR1 1 3	0	item-1-27_r000_c000.png	0.png
+7F099	Hide	31	item-1-27_r001_c015.png	31.png
+7F09B	Find Trap	33	item-1-27_r002_c001.png	33.png
+7F09B	Find Trap	0	item-1-27_r000_c000.png	0.png
+7F09D	Quick Attack	35	item-1-27_r002_c003.png	35.png
+7F09F	Divine	36	item-1-27_r002_c004.png	36.png
+7F0A0	Mental Assault	37	item-1-27_r002_c005.png	37.png
+7F0A1	Scamper	119	item-1-27_r007_c007.png	119.png
+7F0A4	BR2 3 3	0	item-1-27_r000_c000.png	0.png
+7F0A6	Short Distance Firing	0	item-1-27_r000_c000.png	0.png
+7F0A7	Short Distance Firing	0	item-1-27_r000_c000.png	0.png
+7F0A8	Hyper R.P.M	0	item-1-27_r000_c000.png	0.png
+7F0A9	Life Conflict	0	item-1-27_r000_c000.png	0.png
+7F0AA	AS2 3 1	0	item-1-27_r000_c000.png	0.png
+7F0AB	BR3 2 1	0	item-1-27_r000_c000.png	0.png
+7F0AC	BR3 2 2	0	item-1-27_r000_c000.png	0.png
+7F0AD	BR3 2 3	0	item-1-27_r000_c000.png	0.png
+7F0AE	BR3 3 1	0	item-1-27_r000_c000.png	0.png
+7F0AF	BR3 3 2	0	item-1-27_r000_c000.png	0.png
+7F0B0	BR3 3 3	0	item-1-27_r000_c000.png	0.png
+7F0B1	BR3 4 1	0	item-1-27_r000_c000.png	0.png
+7F0B2	BR3 4 2	0	item-1-27_r000_c000.png	0.png
+7F0B3	BR3 4 3	0	item-1-27_r000_c000.png	0.png
+7F0B4	BR3 5 1	0	item-1-27_r000_c000.png	0.png
+7F0B5	BR3 5 2	0	item-1-27_r000_c000.png	0.png
+7F0B6	BR3 5 3	0	item-1-27_r000_c000.png	0.png
+7F0B7	BR3 6 1	0	item-1-27_r000_c000.png	0.png
+7F0B8	BR3 6 2	0	item-1-27_r000_c000.png	0.png
+7F0B9	BR3 6 3	0	item-1-27_r000_c000.png	0.png
+7F0BA	BR3 7 1	0	item-1-27_r000_c000.png	0.png
+7F0BB	BR3 7 2	0	item-1-27_r000_c000.png	0.png
+7F0BC	BR3 7 3	0	item-1-27_r000_c000.png	0.png
+7F0BD	BR3 8 1	0	item-1-27_r000_c000.png	0.png
+7F0BE	BR3 8 2	0	item-1-27_r000_c000.png	0.png
+7F0BF	BR3 8 3	0	item-1-27_r000_c000.png	0.png
+7F114	Edian's Soul	65	item-1-27_r004_c001.png	65.png
+7F115	BF1 1 2	0	item-1-27_r000_c000.png	0.png
+7F116	BF1 1 3	0	item-1-27_r000_c000.png	0.png
+7F117	Recall	66	item-1-27_r004_c002.png	66.png
+7F118	Heal Wind	67	item-1-27_r004_c003.png	67.png
+7F119	BF1 2 3	0	item-1-27_r000_c000.png	0.png
+7F11A	Sage Force	68	item-1-27_r004_c004.png	68.png
+7F11D	Force Freezing	71	item-1-27_r004_c007.png	71.png
+7F11E	Return Gate	72	item-1-27_r004_c008.png	72.png
+7F11F	Escape	73	item-1-27_r004_c009.png	73.png
+7F120	Recovery Circle	74	item-1-27_r004_c010.png	74.png
+7F121	Nerve Palsy	75	item-1-27_r004_c011.png	75.png
+7F122	Judicious Brain	76	item-1-27_r004_c012.png	76.png
+7F123	BF2 4 1	0	item-1-27_r000_c000.png	0.png
+7F124	BF2 4 2	0	item-1-27_r000_c000.png	0.png
+7F125	BF2 4 3	0	item-1-27_r000_c000.png	0.png
+7F126	BF3 1 1	0	item-1-27_r000_c000.png	0.png
+7F127	BF3 1 2	0	item-1-27_r000_c000.png	0.png
+7F128	BF3 1 3	0	item-1-27_r000_c000.png	0.png
+7F129	BF3 2 1	0	item-1-27_r000_c000.png	0.png
+7F12A	BF3 2 2	0	item-1-27_r000_c000.png	0.png
+7F12B	BF3 2 3	0	item-1-27_r000_c000.png	0.png
+7F12C	BF3 3 1	0	item-1-27_r000_c000.png	0.png
+7F12D	BF3 3 2	0	item-1-27_r000_c000.png	0.png
+7F12E	BF3 3 3	0	item-1-27_r000_c000.png	0.png
+7F12F	BF3 4 1	0	item-1-27_r000_c000.png	0.png
+7F130	BF3 4 2	0	item-1-27_r000_c000.png	0.png
+7F131	BF3 4 3	0	item-1-27_r000_c000.png	0.png
+7F132	BF3 5 1	0	item-1-27_r000_c000.png	0.png
+7F133	BF3 5 2	0	item-1-27_r000_c000.png	0.png
+7F134	BF3 5 3	0	item-1-27_r000_c000.png	0.png
+7F135	BF3 6 1	0	item-1-27_r000_c000.png	0.png
+7F136	BF3 6 2	0	item-1-27_r000_c000.png	0.png
+7F137	BF3 6 3	0	item-1-27_r000_c000.png	0.png
+7F138	BF3 7 1	0	item-1-27_r000_c000.png	0.png
+7F139	BF3 7 2	0	item-1-27_r000_c000.png	0.png
+7F13A	BF3 7 3	0	item-1-27_r000_c000.png	0.png
+7F13B	BF3 8 1	0	item-1-27_r000_c000.png	0.png
+7F13C	BF3 8 2	0	item-1-27_r000_c000.png	0.png
+7F13D	BF3 8 3	0	item-1-27_r000_c000.png	0.png
+7F193	BS1 1 2	0	item-1-27_r000_c000.png	0.png
+7F194	BS1 1 3	0	item-1-27_r000_c000.png	0.png
+7F195	BS1 2 1	0	item-1-27_r000_c000.png	0.png
+7F196	BS1 2 2	0	item-1-27_r000_c000.png	0.png
+7F197	BS1 2 3	0	item-1-27_r000_c000.png	0.png
+7F198	Gauge Recovery	88	item-1-27_r005_c008.png	88.png
+7F199	Rebirth	89	item-1-27_r005_c009.png	89.png
+7F19A	BS2 1 3	0	item-1-27_r000_c000.png	0.png
+7F19D	BS2 1 3	188	item-1-27_r011_c012.png	188.png
+7F19E	BS2 3 1	189	item-1-27_r011_c013.png	189.png
+7F19F	BS2 3 2	0	item-1-27_r000_c000.png	0.png
+7F1A0	BS2 3 3	0	item-1-27_r000_c000.png	0.png
+7F1A1	BS2 4 1	0	item-1-27_r000_c000.png	0.png
+7F1A2	BS2 4 2	0	item-1-27_r000_c000.png	0.png
+7F1A3	BS2 4 3	0	item-1-27_r000_c000.png	0.png
+7F1A4	BS3 1 1	0	item-1-27_r000_c000.png	0.png
+7F1A5	BS3 1 2	0	item-1-27_r000_c000.png	0.png
+7F1A6	BS3 1 3	0	item-1-27_r000_c000.png	0.png
+7F1A7	BS3 2 1	0	item-1-27_r000_c000.png	0.png
+7F1A8	BS3 2 2	0	item-1-27_r000_c000.png	0.png
+7F1A9	BS3 2 3	0	item-1-27_r000_c000.png	0.png
+7F1AA	BS3 3 1	0	item-1-27_r000_c000.png	0.png
+7F1AB	BS3 3 2	0	item-1-27_r000_c000.png	0.png
+7F1AC	BS3 3 3	0	item-1-27_r000_c000.png	0.png
+7F1AD	BS3 4 1	0	item-1-27_r000_c000.png	0.png
+7F1AE	BS3 4 2	0	item-1-27_r000_c000.png	0.png
+7F1AF	BS3 4 3	0	item-1-27_r000_c000.png	0.png
+7F1B0	BS3 5 1	0	item-1-27_r000_c000.png	0.png
+7F1B1	BS3 5 2	0	item-1-27_r000_c000.png	0.png
+7F1B2	BS3 5 3	0	item-1-27_r000_c000.png	0.png
+7F1B3	BS3 6 1	0	item-1-27_r000_c000.png	0.png
+7F1B4	BS3 6 2	0	item-1-27_r000_c000.png	0.png
+7F1B5	BS3 6 3	0	item-1-27_r000_c000.png	0.png
+7F1B6	BS3 7 1	0	item-1-27_r000_c000.png	0.png
+7F1B7	BS3 7 2	0	item-1-27_r000_c000.png	0.png
+7F1B8	BS3 7 3	0	item-1-27_r000_c000.png	0.png
+7F1B9	BS3 8 1	0	item-1-27_r000_c000.png	0.png
+7F1BA	BS3 8 2	0	item-1-27_r000_c000.png	0.png
+7F1BB	BS3 8 3	0	item-1-27_r000_c000.png	0.png
+80008	Bash Explosion	187	item-1-27_r011_c011.png	187.png
+80048	Fury Swipe	14	item-1-27_r000_c014.png	14.png
+800CC	Extinction	49	item-1-27_r003_c001.png	49.png
+8100C	Long distance firing	185	item-1-27_r011_c009.png	185.png
+810C1	Inspired Shot	41	item-1-27_r002_c009.png	41.png
+81146	Striking Force	80	item-1-27_r005_c000.png	80.png
+8F002	Acceleration	186	item-1-27_r011_c010.png	186.png
+8F043	Power Up + Faith	11	item-1-27_r000_c011.png	11.png
+8F044	CW1 1 3	0	item-1-27_r000_c000.png	0.png
+8F045	Trust	12	item-1-27_r000_c012.png	12.png
+8F046	Life Leach	13	item-1-27_r000_c013.png	13.png
+8F047	Disability Forcing	128	item-1-27_r008_c000.png	128.png
+8F049	Sprint	15	item-1-27_r000_c015.png	15.png
+8F04A	Grace	123	item-1-27_r007_c011.png	123.png
+8F04B	Quick Charge	16	item-1-27_r001_c000.png	16.png
+8F04C	Muscle Break	17	item-1-27_r001_c001.png	17.png
+8F04D	Magnetic Net	25	item-1-27_r001_c009.png	25.png
+8F04E	Hypnotic Power	18	item-1-27_r001_c002.png	18.png
+8F04F	Agitate	126	item-1-27_r007_c014.png	126.png
+8F052	Counter Attack	192	item-1-27_r012_c000.png	192.png
+8F053	CW2 4 3	0	item-1-27_r000_c000.png	0.png
+8F054	CW3 1 1	0	item-1-27_r000_c000.png	0.png
+8F055	CW3 1 2	0	item-1-27_r000_c000.png	0.png
+8F056	CW3 1 3	0	item-1-27_r000_c000.png	0.png
+8F057	CW3 2 1	0	item-1-27_r000_c000.png	0.png
+8F058	CW3 2 2	0	item-1-27_r000_c000.png	0.png
+8F059	CW3 2 3	0	item-1-27_r000_c000.png	0.png
+8F05A	CW3 3 1	0	item-1-27_r000_c000.png	0.png
+8F05B	CW3 3 2	0	item-1-27_r000_c000.png	0.png
+8F05C	CW3 3 3	0	item-1-27_r000_c000.png	0.png
+8F05D	CW3 4 1	0	item-1-27_r000_c000.png	0.png
+8F05E	CW3 4 2	0	item-1-27_r000_c000.png	0.png
+8F05F	CW3 4 3	0	item-1-27_r000_c000.png	0.png
+8F060	CW3 5 1	0	item-1-27_r000_c000.png	0.png
+8F061	CW3 5 2	0	item-1-27_r000_c000.png	0.png
+8F062	CW3 5 3	0	item-1-27_r000_c000.png	0.png
+8F063	CW3 6 1	0	item-1-27_r000_c000.png	0.png
+8F064	CW3 6 2	0	item-1-27_r000_c000.png	0.png
+8F065	CW3 6 3	0	item-1-27_r000_c000.png	0.png
+8F066	CW3 7 1	0	item-1-27_r000_c000.png	0.png
+8F067	CW3 7 2	0	item-1-27_r000_c000.png	0.png
+8F068	CW3 7 3	0	item-1-27_r000_c000.png	0.png
+8F069	CW3 8 1	0	item-1-27_r000_c000.png	0.png
+8F06A	CW3 8 2	0	item-1-27_r000_c000.png	0.png
+8F06B	CW3 8 3	0	item-1-27_r000_c000.png	0.png
+8F0C0	Hold	40	item-1-27_r002_c008.png	40.png
+8F0C2	CR1 1 3	0	item-1-27_r000_c000.png	0.png
+8F0C3	Silent Step	42	item-1-27_r002_c010.png	42.png
+8F0C5	Find Trap	44	item-1-27_r002_c012.png	44.png
+8F0C5	Find Trap	0	item-1-27_r000_c000.png	0.png
+8F0C6	Precise Striking	45	item-1-27_r002_c013.png	45.png
+8F0C7	Correct Eye	46	item-1-27_r002_c014.png	46.png
+8F0C9	Feign Death	47	item-1-27_r002_c015.png	47.png
+8F0CA	Hit Confusion	48	item-1-27_r003_c000.png	48.png
+8F0CB	Blink Illusion	120	item-1-27_r007_c008.png	120.png
+8F0CE	CR2 3 3	0	item-1-27_r000_c000.png	0.png
+8F0D0	CR2 4 2	0	item-1-27_r000_c000.png	0.png
+8F0D1	CR2 4 3	0	item-1-27_r000_c000.png	0.png
+8F0D2	CR3 1 1	0	item-1-27_r000_c000.png	0.png
+8F0D3	CR3 1 2	0	item-1-27_r000_c000.png	0.png
+8F0D4	CR3 1 3	0	item-1-27_r000_c000.png	0.png
+8F0D5	CR3 2 1	0	item-1-27_r000_c000.png	0.png
+8F0D6	CR3 2 2	0	item-1-27_r000_c000.png	0.png
+8F0D7	CR3 2 3	0	item-1-27_r000_c000.png	0.png
+8F0D8	CR3 3 1	0	item-1-27_r000_c000.png	0.png
+8F0D9	CR3 3 2	0	item-1-27_r000_c000.png	0.png
+8F0DA	CR3 3 3	0	item-1-27_r000_c000.png	0.png
+8F0DB	CR3 4 1	0	item-1-27_r000_c000.png	0.png
+8F0DC	CR3 4 2	0	item-1-27_r000_c000.png	0.png
+8F0DD	CR3 4 3	0	item-1-27_r000_c000.png	0.png
+8F0DE	CR3 5 1	0	item-1-27_r000_c000.png	0.png
+8F0DF	CR3 5 2	0	item-1-27_r000_c000.png	0.png
+8F0E0	CR3 5 3	0	item-1-27_r000_c000.png	0.png
+8F0E1	CR3 6 1	0	item-1-27_r000_c000.png	0.png
+8F0E2	CR3 6 2	0	item-1-27_r000_c000.png	0.png
+8F0E3	CR3 6 3	0	item-1-27_r000_c000.png	0.png
+8F0E4	CR3 7 1	0	item-1-27_r000_c000.png	0.png
+8F0E5	CR3 7 2	0	item-1-27_r000_c000.png	0.png
+8F0E6	CR3 7 3	0	item-1-27_r000_c000.png	0.png
+8F0E7	CR3 8 1	0	item-1-27_r000_c000.png	0.png
+8F0E8	CR3 8 2	0	item-1-27_r000_c000.png	0.png
+8F0E9	CR3 8 3	0	item-1-27_r000_c000.png	0.png
+8F13E	Channel	77	item-1-27_r004_c013.png	77.png
+8F13F	CF1 1 2	0	item-1-27_r000_c000.png	0.png
+8F140	CF1 1 3	0	item-1-27_r000_c000.png	0.png
+8F141	CF1 2 1	0	item-1-27_r000_c000.png	0.png
+8F142	CF1 2 2	0	item-1-27_r000_c000.png	0.png
+8F143	CF1 2 3	0	item-1-27_r000_c000.png	0.png
+8F144	Focus	78	item-1-27_r004_c014.png	78.png
+8F145	Stone Curse	79	item-1-27_r004_c015.png	79.png
+8F147	Force Shield	81	item-1-27_r005_c001.png	81.png
+8F148	Return Gate	82	item-1-27_r005_c002.png	82.png
+8F149	Escape	83	item-1-27_r005_c003.png	83.png
+8F14A	Animus Rest	84	item-1-27_r005_c004.png	84.png
+8F14B	Fast Recall	85	item-1-27_r005_c005.png	85.png
+8F14C	Anima Maxima	86	item-1-27_r005_c006.png	86.png
+8F14D	Life Conflict	153	item-1-27_r009_c009.png	153.png
+8F14E	CF2 4 2	0	item-1-27_r000_c000.png	0.png
+8F14F	CF2 4 3	0	item-1-27_r000_c000.png	0.png
+8F150	CF3 1 1	0	item-1-27_r000_c000.png	0.png
+8F151	CF3 1 2	0	item-1-27_r000_c000.png	0.png
+8F152	CF3 1 3	0	item-1-27_r000_c000.png	0.png
+8F153	CF3 2 1	0	item-1-27_r000_c000.png	0.png
+8F154	CF3 2 2	0	item-1-27_r000_c000.png	0.png
+8F155	CF3 2 3	0	item-1-27_r000_c000.png	0.png
+8F156	CF3 3 1	0	item-1-27_r000_c000.png	0.png
+8F157	CF3 3 2	0	item-1-27_r000_c000.png	0.png
+8F158	CF3 3 3	0	item-1-27_r000_c000.png	0.png
+8F159	CF3 4 1	0	item-1-27_r000_c000.png	0.png
+8F15A	CF3 4 2	0	item-1-27_r000_c000.png	0.png
+8F15B	CF3 4 3	0	item-1-27_r000_c000.png	0.png
+8F15C	CF3 5 1	0	item-1-27_r000_c000.png	0.png
+8F15D	CF3 5 2	0	item-1-27_r000_c000.png	0.png
+8F15E	CF3 5 3	0	item-1-27_r000_c000.png	0.png
+8F15F	CF3 6 1	0	item-1-27_r000_c000.png	0.png
+8F160	CF3 6 2	0	item-1-27_r000_c000.png	0.png
+8F161	CF3 6 3	0	item-1-27_r000_c000.png	0.png
+8F162	CF3 7 1	0	item-1-27_r000_c000.png	0.png
+8F163	CF3 7 2	0	item-1-27_r000_c000.png	0.png
+8F164	CF3 7 3	0	item-1-27_r000_c000.png	0.png
+8F165	CF3 8 1	0	item-1-27_r000_c000.png	0.png
+8F166	CF3 8 2	0	item-1-27_r000_c000.png	0.png
+8F167	CF3 8 3	0	item-1-27_r000_c000.png	0.png
+8F1BD	CS1 1 2	0	item-1-27_r000_c000.png	0.png
+8F1BE	CS1 1 3	0	item-1-27_r000_c000.png	0.png
+8F1BF	CS1 2 1	0	item-1-27_r000_c000.png	0.png
+8F1C0	CS1 2 2	0	item-1-27_r000_c000.png	0.png
+8F1C1	CS1 2 3	0	item-1-27_r000_c000.png	0.png
+8F1C2	Gauge Recovery	93	item-1-27_r005_c013.png	93.png
+8F1C2	Gauge Recovery	0	item-1-27_r000_c000.png	0.png
+8F1C3	Rebirth	94	item-1-27_r005_c014.png	94.png
+8F1C3	Rebirth	0	item-1-27_r000_c000.png	0.png
+8F1C4	CS2 2 3	0	item-1-27_r000_c000.png	0.png
+8F1C4	CS2 2 3	0	item-1-27_r000_c000.png	0.png
+8F1C8	CS2 3 1	0	item-1-27_r000_c000.png	0.png
+8F1C9	CS2 3 2	0	item-1-27_r000_c000.png	0.png
+8F1CA	CS2 3 3	0	item-1-27_r000_c000.png	0.png
+8F1CB	CS2 4 1	0	item-1-27_r000_c000.png	0.png
+8F1CC	CS2 4 2	0	item-1-27_r000_c000.png	0.png
+8F1CD	CS2 4 3	0	item-1-27_r000_c000.png	0.png
+8F1CE	CS3 1 1	0	item-1-27_r000_c000.png	0.png
+8F1CF	CS3 1 2	0	item-1-27_r000_c000.png	0.png
+8F1D0	CS3 1 3	0	item-1-27_r000_c000.png	0.png
+8F1D1	CS3 2 1	0	item-1-27_r000_c000.png	0.png
+8F1D2	CS3 2 2	0	item-1-27_r000_c000.png	0.png
+8F1D3	CS3 2 3	0	item-1-27_r000_c000.png	0.png
+8F1D4	CS3 3 1	0	item-1-27_r000_c000.png	0.png
+8F1D5	CS3 3 2	0	item-1-27_r000_c000.png	0.png
+8F1D6	CS3 3 3	0	item-1-27_r000_c000.png	0.png
+8F1D7	CS3 4 1	0	item-1-27_r000_c000.png	0.png
+8F1D8	CS3 4 2	0	item-1-27_r000_c000.png	0.png
+8F1D9	CS3 4 3	0	item-1-27_r000_c000.png	0.png
+8F1DA	CS3 5 1	0	item-1-27_r000_c000.png	0.png
+8F1DB	CS3 5 2	0	item-1-27_r000_c000.png	0.png
+8F1DC	CS3 5 3	0	item-1-27_r000_c000.png	0.png
+8F1DD	CS3 6 1	0	item-1-27_r000_c000.png	0.png
+8F1DE	CS3 6 2	0	item-1-27_r000_c000.png	0.png
+8F1DF	CS3 6 3	0	item-1-27_r000_c000.png	0.png
+8F1E0	CS3 7 1	0	item-1-27_r000_c000.png	0.png
+8F1E1	CS3 7 2	0	item-1-27_r000_c000.png	0.png
+8F1E2	CS3 7 3	0	item-1-27_r000_c000.png	0.png
+8F1E3	CS3 8 1	0	item-1-27_r000_c000.png	0.png
+8F1E4	CS3 8 2	0	item-1-27_r000_c000.png	0.png
+8F1E5	CS3 8 3	0	item-1-27_r000_c000.png	0.png
+FF042	Power Up	10	item-1-27_r000_c010.png	10.png
+FF076	Limit Gauge	27	item-1-27_r001_c011.png	27.png
