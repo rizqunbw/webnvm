@@ -1,7 +1,9 @@
 /* RF NEVERMIND — Combine Guide v2 (public/combine/combine.css)
    Redesign from scratch: simple, eye-catching, clear.
    Palette: deep teal bg #061012, panels #0b1a1e, borders #1e3238,
-   cyan #72e5f3, gold #ffd166. Grades: B #FFE95C, C #FC9D07, D #38B6FF.
+   cyan #72e5f3, gold #ffd166. Outcome colors: Fail red #ff6b6b,
+   Grade B yellow #FFE95C, Grade C orange #FC9D07, Grade D blue #38B6FF
+   (applied to the chance line and to the result item names).
    Scoping: page rules start with #nvm-combine; the modal lives under its own
    id #nvm-combine-modal (it is moved to <body> on open so position:fixed
    is relative to the viewport — inside the article container an ancestor
@@ -82,17 +84,24 @@
 #nvm-combine-modal .nvm-combine__side h4:first-child { margin-top: 0; }
 #nvm-combine-modal .nvm-combine__fee { margin: 0; font-size: 20px; font-weight: 600; color: #ffd166; }
 #nvm-combine-modal .nvm-combine__chance { margin: 0; color: #eaf2f8; font-size: 14px; line-height: 1.7; }
+#nvm-combine-modal .nvm-combine__chance-fail { color: #ff6b6b; font-weight: 700; }
+#nvm-combine-modal .nvm-combine__chance-b { color: #FFE95C; font-weight: 700; }
+#nvm-combine-modal .nvm-combine__chance-c { color: #FC9D07; font-weight: 700; }
+#nvm-combine-modal .nvm-combine__chance-d { color: #38B6FF; font-weight: 700; }
 #nvm-combine-modal .nvm-combine__results { display: flex; flex-direction: column; gap: 8px; }
 #nvm-combine-modal .nvm-combine__result { display: flex; gap: 12px; align-items: center; background: #061012; border: 1px solid #1e3238; border-radius: 10px; padding: 10px 12px; }
 #nvm-combine-modal .nvm-combine__result img { width: 46px; height: 46px; object-fit: contain; flex-shrink: 0; background: rgba(255, 255, 255, .04); border-radius: 8px; padding: 3px; }
 #nvm-combine-modal .nvm-combine__result-body { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 #nvm-combine-modal .nvm-combine__result-line { display: flex; align-items: baseline; gap: 8px; }
 #nvm-combine-modal .nvm-combine__result-pct { font-size: 16px; font-weight: 700; color: #ffd166; }
-#nvm-combine-modal .nvm-combine__result--fail .nvm-combine__result-pct { color: #b2c0ce; }
+#nvm-combine-modal .nvm-combine__result--fail .nvm-combine__result-pct { color: #ff6b6b; }
 #nvm-combine-modal .nvm-combine__result-grade { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; }
 #nvm-combine-modal .nvm-combine__grade-b .nvm-combine__result-grade { color: #FFE95C; }
 #nvm-combine-modal .nvm-combine__grade-c .nvm-combine__result-grade { color: #FC9D07; }
 #nvm-combine-modal .nvm-combine__grade-d .nvm-combine__result-grade { color: #38B6FF; }
+#nvm-combine-modal .nvm-combine__grade-b .nvm-combine__result-name { color: #FFE95C; }
+#nvm-combine-modal .nvm-combine__grade-c .nvm-combine__result-name { color: #FC9D07; }
+#nvm-combine-modal .nvm-combine__grade-d .nvm-combine__result-name { color: #38B6FF; }
 #nvm-combine-modal .nvm-combine__result-name { display: block; font-weight: 600; color: #fff; font-size: 14px; line-height: 1.3; }
 #nvm-combine-modal .nvm-combine__result-note { display: block; font-size: 12px; color: #b2c0ce; }
 #nvm-combine-modal .nvm-combine__result--fail .nvm-combine__result-grade { color: #b2c0ce; }

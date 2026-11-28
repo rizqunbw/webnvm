@@ -137,16 +137,17 @@
     }
 
     /* Chance line: only the outcomes of the ACTIVE route.
-       Recipe D yields fail + D only (never B/C) — fail = 100 - success. */
+       Recipe D yields fail + D only (never B/C) — fail = 100 - success.
+       Each outcome is colored: Fail red, B yellow, C orange, D blue. */
     var ch = isRecipe ? c.chances.recipe : c.chances.ore;
     var chanceLine = "";
     if (isRecipe) {
-      chanceLine = "Fail: " + pct(100 - ch[grade]) + "% &nbsp;•&nbsp; Grade " + grade + ": " + pct(ch[grade]) + "%";
+      chanceLine = '<span class="nvm-combine__chance-fail">Fail: ' + pct(100 - ch[grade]) + '%</span> &nbsp;•&nbsp; <span class="nvm-combine__chance-' + grade.toLowerCase() + '">Grade ' + grade + ': ' + pct(ch[grade]) + '%</span>';
     } else {
-      var parts = ["Fail: " + pct(ch.fail) + "%"];
-      if (ch.B !== undefined) parts.push("Grade B: " + pct(ch.B) + "%");
-      if (ch.C !== undefined) parts.push("Grade C: " + pct(ch.C) + "%");
-      if (ch.D !== undefined) parts.push("Grade D: " + pct(ch.D) + "%");
+      var parts = ['<span class="nvm-combine__chance-fail">Fail: ' + pct(ch.fail) + '%</span>'];
+      if (ch.B !== undefined) parts.push('<span class="nvm-combine__chance-b">Grade B: ' + pct(ch.B) + '%</span>');
+      if (ch.C !== undefined) parts.push('<span class="nvm-combine__chance-c">Grade C: ' + pct(ch.C) + '%</span>');
+      if (ch.D !== undefined) parts.push('<span class="nvm-combine__chance-d">Grade D: ' + pct(ch.D) + '%</span>');
       chanceLine = parts.join(" &nbsp;•&nbsp; ");
     }
 
