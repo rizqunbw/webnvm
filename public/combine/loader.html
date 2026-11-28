@@ -1,43 +1,74 @@
 <!-- RF NEVERMIND — Combine Guide loader (public/combine/loader.html)
      CKEditor bootstrap. Install its contents in CKEditor ONCE; it automatically
      retrieves combine.html, combine.css and combine.js from GitHub.
-     It pins the latest commit (via the GitHub API) so edits go live without
-     re-pasting, and falls back to the main branch when the API is unreachable.
+     Pattern copied from the Donate List loader (public/donatelist): ALL THREE
+     files are fetched as TEXT via fetch() and injected inline — a <style>
+     element for the CSS and a <script> element with textContent for the JS.
+     This matters because raw.githubusercontent.com serves every file as
+     text/plain with X-Content-Type-Options: nosniff, so a <link rel="stylesheet">
+     or <script src="..."> pointing there is REFUSED by the browser (the CSS
+     never applies and the JS never runs — the grid stays empty). Fetch + inline
+     injection has no MIME-type check, so it always works.
      Edit only combine.html / combine.css / combine.js for content changes. -->
 <div id="nvm-combine-loader">Loading Combination Guide…</div>
 <script>
 (function () {
-  var REPO = "rizqunbw/webnvm";
-  var BASE = "https://raw.githubusercontent.com/" + REPO + "/";
-  var API = "https://api.github.com/repos/" + REPO + "/commits?path=public/combine&per_page=1";
-  var slot = document.getElementById("nvm-combine-loader");
-  if (!slot) return;
+  "use strict";
 
-  function load(ref) {
-    var css = BASE + ref + "/public/combine/combine.css";
-    var html = BASE + ref + "/public/combine/combine.html";
-    var js = BASE + ref + "/public/combine/combine.js";
-    fetch(html).then(function (r) { if (!r.ok) throw new Error("combine.html " + r.status); return r.text(); })
-      .then(function (text) {
-        var link = document.createElement("link");
-        link.rel = "stylesheet"; link.href = css;
-        document.head.appendChild(link);
-        slot.outerHTML = text;
-        var s = document.createElement("script");
-        s.src = js; s.defer = true;
-        document.body.appendChild(s);
-      })
-      .catch(function (err) {
-        slot.textContent = "Combination Guide failed to load. Please refresh the page.";
-        if (window.console) console.error("[nvm-combine]", err);
-      });
+  var target = document.getElementById("nvm-combine-loader");
+  if (!target || target.dataset.nvmLiveStarted === "1") return;
+  target.dataset.nvmLiveStarted = "1";
+
+  var BASE = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/combine/";
+  var STYLE_ID = "nvm-combine-style";
+  var script = null;
+
+  function getFile(name, required) {
+    var url = BASE + name + "?v=" + Date.now();
+    return fetch(url, { cache: "no-store" }).then(function (response) {
+      if (!response.ok) throw new Error(name + " HTTP " + response.status);
+      return response.text();
+    }).catch(function (error) {
+      if (required) throw error;
+      console.warn("[NVM Combine Guide] Optional " + name + ":", error.message);
+      return null;
+    });
   }
 
-  fetch(API).then(function (r) { return r.json(); })
-    .then(function (arr) {
-      var sha = (arr && arr[0] && arr[0].sha) || "main";
-      load(sha);
-    })
-    .catch(function () { load("main"); });
+  function applyHTML(html) {
+    var parsed = document.createElement("div");
+    parsed.innerHTML = html;
+    if (!parsed.querySelector("#nvm-combine")) throw new Error("Combine Guide HTML is missing its root element");
+    target.innerHTML = parsed.innerHTML;
+  }
+
+  function applyCSS(css) {
+    var style = document.getElementById(STYLE_ID);
+    if (!style) {
+      style = document.createElement("style");
+      style.id = STYLE_ID;
+      document.head.appendChild(style);
+    }
+    style.textContent = css;
+  }
+
+  function applyJS(js) {
+    if (!js) return;
+    if (script) script.remove();
+    script = document.createElement("script");
+    script.textContent = js;
+    document.head.appendChild(script);
+  }
+
+  getFile("combine.html", true).then(function (html) {
+    applyHTML(html);
+    return Promise.all([
+      getFile("combine.css", false).then(function (css) { if (css) applyCSS(css); }),
+      getFile("combine.js", false).then(function (js) { if (js) applyJS(js); })
+    ]);
+  }).catch(function (error) {
+    console.error("[NVM Combine Guide] Failed to load:", error);
+    target.innerHTML = '<p style="color:#ffafa7;padding:14px">Combination Guide failed to load. Please refresh the page.</p>';
+  });
 })();
 </script>
