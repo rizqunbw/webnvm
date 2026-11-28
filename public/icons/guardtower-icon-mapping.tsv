@@ -1,0 +1,64 @@
+code	name	icon	png_source	png
+gtaa000	Accretia Guard Tower	7	item-1-26_r001_c003.png	7.png
+gtaa001	Light Guard Tower [Lv.30]	7	item-1-26_r001_c003.png	7.png
+gtaa002	Guard Tower [Lv.35]	7	item-1-26_r001_c003.png	7.png
+gtaa003	Advanced Guard Tower [Lv.40]	7	item-1-26_r001_c003.png	7.png
+gtaa004	Epochal Guard Tower [Lv.45]	7	item-1-26_r001_c003.png	7.png
+gtaa005	Intense Epochal Guard Tower [Lv.50]	7	item-1-26_r001_c003.png	7.png
+gtaa006	Linear Canon [Lv.53]	7	item-1-26_r001_c003.png	7.png
+gtaa007	Advanced Linear Canon [Lv.55]	7	item-1-26_r001_c003.png	7.png
+gtaa008	Intense Epochal Guard Tower T1 [Lv.50]	7	item-1-26_r001_c003.png	7.png
+gtaa009	Intense Epochal Guard Tower T2 [Lv.50]	7	item-1-26_r001_c003.png	7.png
+gtaa010	Linear Cannon T1 [Lv.53]	7	item-1-26_r001_c003.png	7.png
+gtaa011	Linear Cannon T2 [Lv.53]	7	item-1-26_r001_c003.png	7.png
+gtaa012	Advanced Linear Cannon T1 [Lv.55]	7	item-1-26_r001_c003.png	7.png
+gtaa013	Advanced Linear Cannon T2 [Lv.55]	7	item-1-26_r001_c003.png	7.png
+gtaa014	Dark linear canon [Lv.57]	7	item-1-26_r001_c003.png	7.png
+gtaa015	Advanced Dark linear canon [Lv.60]	7	item-1-26_r001_c003.png	7.png
+gtaa016	Shining canon [Lv.63]	7	item-1-26_r001_c003.png	7.png
+gtaa017	Shining canon custom [Lv.65]	7	item-1-26_r001_c003.png	7.png
+gtaa018	Guard Tower [Lv.67]	7	item-1-26_r001_c003.png	7.png
+gtaa019	Guard Tower [Lv.70]	7	item-1-26_r001_c003.png	7.png
+gtaa020	Guard Tower [Lv.1]	7	item-1-26_r001_c003.png	7.png
+gtbb000	Bellato Guard Tower	1	item-1-26_r000_c001.png	1.png
+gtbb001	Light Guard Tower [Lv.30]	1	item-1-26_r000_c001.png	1.png
+gtbb002	Guard Tower [Lv.35]	1	item-1-26_r000_c001.png	1.png
+gtbb003	Advanced Guard Tower [Lv.40]	1	item-1-26_r000_c001.png	1.png
+gtbb004	Epochal Guard Tower [Lv.45]	1	item-1-26_r000_c001.png	1.png
+gtbb005	Intense Epochal Guard Tower [Lv.50]	1	item-1-26_r000_c001.png	1.png
+gtbb006	Hedge Hawk [Lv.53]	1	item-1-26_r000_c001.png	1.png
+gtbb007	Advanced Hedge Hawk [Lv.55]	1	item-1-26_r000_c001.png	1.png
+gtbb008	Intense Epochal Guard Tower T1 [Lv.50]	1	item-1-26_r000_c001.png	1.png
+gtbb009	Intense Epochal Guard Tower T2 [Lv.50]	1	item-1-26_r000_c001.png	1.png
+gtbb010	Hedge Hawk T1 [Lv.53]	1	item-1-26_r000_c001.png	1.png
+gtbb011	Hedge Hawk T2 [Lv.53]	1	item-1-26_r000_c001.png	1.png
+gtbb012	Advanced Hedge Hawk T1 [Lv.55]	1	item-1-26_r000_c001.png	1.png
+gtbb013	Advanced Hedge Hawk T2 [Lv.55]	1	item-1-26_r000_c001.png	1.png
+gtbb014	Dark Hedge Hawk [Lv.57]	1	item-1-26_r000_c001.png	1.png
+gtbb015	Advanced Dark Hedge Hawk [Lv.60]	1	item-1-26_r000_c001.png	1.png
+gtbb016	Shining Hawk [Lv.63]	1	item-1-26_r000_c001.png	1.png
+gtbb017	Shining Hawk II [Lv.65]	1	item-1-26_r000_c001.png	1.png
+gtbb018	Guard Tower [Lv.67]	1	item-1-26_r000_c001.png	1.png
+gtbb019	Guard Tower [Lv.70]	1	item-1-26_r000_c001.png	1.png
+gtbb020	Guard Tower [Lv.1]	1	item-1-26_r000_c001.png	1.png
+gtcc000	Cora Guard Tower	4	item-1-26_r001_c000.png	4.png
+gtcc001	Light Guard Tower [Lv.30]	4	item-1-26_r001_c000.png	4.png
+gtcc002	Guard Tower [Lv.35]	4	item-1-26_r001_c000.png	4.png
+gtcc003	Advanced Guard Tower [Lv.40]	4	item-1-26_r001_c000.png	4.png
+gtcc004	Epochal Guard Tower [Lv.45]	4	item-1-26_r001_c000.png	4.png
+gtcc005	Intense Epochal Guard Tower [Lv.50]	4	item-1-26_r001_c000.png	4.png
+gtcc006	Plasma Lance [Lv.53]	4	item-1-26_r001_c000.png	4.png
+gtcc007	Advanced Plasma Lance [Lv.55]	4	item-1-26_r001_c000.png	4.png
+gtcc008	Intense Epochal Guard Tower T1 [Lv.50]	4	item-1-26_r001_c000.png	4.png
+gtcc009	Intense Epochal Guard Tower [Lv.50]	4	item-1-26_r001_c000.png	4.png
+gtcc010	Plasma Lance T1 [Lv.53]	4	item-1-26_r001_c000.png	4.png
+gtcc011	Plasma Lance T2 [Lv.53]	4	item-1-26_r001_c000.png	4.png
+gtcc012	Advanced Plasma Lance T1 [Lv.55]	4	item-1-26_r001_c000.png	4.png
+gtcc013	Advanced Plasma Lance T2 [Lv.55]	4	item-1-26_r001_c000.png	4.png
+gtcc014	Dark lance [Lv.57]	4	item-1-26_r001_c000.png	4.png
+gtcc015	Advanced Dark lance [Lv.60]	4	item-1-26_r001_c000.png	4.png
+gtcc016	Shining lance [Lv.63]	4	item-1-26_r001_c000.png	4.png
+gtcc017	Shining lance? [Lv.65]	4	item-1-26_r001_c000.png	4.png
+gtcc018	Guard Tower [Lv.67]	4	item-1-26_r001_c000.png	4.png
+gtcc019	Guard Tower [Lv.70]	4	item-1-26_r001_c000.png	4.png
+gtcc020	Guard Tower [Lv.1]	4	item-1-26_r001_c000.png	4.png
