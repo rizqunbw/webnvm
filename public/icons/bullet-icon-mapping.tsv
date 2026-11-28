@@ -1,0 +1,416 @@
+code	name	icon	png_source	png
+ibbnn01	Sympathetic Crystal[Low Grade]	238	item-1-5_r014_c014.png	238.png
+ibbnn02	Sympathetic Crystal[Medium Grade]	239	item-1-5_r014_c015.png	239.png
+ibbnn03	Sympathetic Crystal[High Grade]	240	item-1-5_r015_c000.png	240.png
+ibbnn04	Sympathetic Crystal[Top Grade][Cash]	241	item-1-5_r015_c001.png	241.png
+ibbnn05	Sympathetic Crystal[Advanced][Cash]	242	item-1-5_r015_c002.png	242.png
+ibbow00	Training Arrow	1	item-1-5_r000_c001.png	1.png
+ibbow01	Arrow	1	item-1-5_r000_c001.png	1.png
+ibbow02	Fire Arrow	2	item-1-5_r000_c002.png	2.png
+ibbow03	Ice Arrow	3	item-1-5_r000_c003.png	3.png
+ibbow04	Poison Arrow	4	item-1-5_r000_c004.png	4.png
+ibbow05	Multi Arrow	5	item-1-5_r000_c005.png	5.png
+ibbow06	Mineral Arrow	6	item-1-5_r000_c006.png	6.png
+ibbow07	Exploding Arrow	7	item-1-5_r000_c007.png	7.png
+ibbow08	Bolt	8	item-1-5_r000_c008.png	8.png
+ibbow09	Fire Bolt	9	item-1-5_r000_c009.png	9.png
+ibbow10	Ice Bolt	10	item-1-5_r000_c010.png	10.png
+ibbow11	Poison Bolt	11	item-1-5_r000_c011.png	11.png
+ibbow12	Multi Bolt	12	item-1-5_r000_c012.png	12.png
+ibbow13	Mineral Bolt	13	item-1-5_r000_c013.png	13.png
+ibbow14	Exploding Bolt	14	item-1-5_r000_c014.png	14.png
+ibbow15	Beam Cell	15	item-1-5_r000_c015.png	15.png
+ibbow16	Advanced Beam Cell	16	item-1-5_r001_c000.png	16.png
+ibbow17	Giga Arrow	1	item-1-5_r000_c001.png	1.png
+ibbow18	Giga Fire Arrow	2	item-1-5_r000_c002.png	2.png
+ibbow19	Giga Ice Arrow	3	item-1-5_r000_c003.png	3.png
+ibbow20	Giga Poison Arrow	4	item-1-5_r000_c004.png	4.png
+ibbow21	Giga Multi Arrow	5	item-1-5_r000_c005.png	5.png
+ibbow22	Giga Mineral Arrow	6	item-1-5_r000_c006.png	6.png
+ibbow23	Giga Exploding Arrow	7	item-1-5_r000_c007.png	7.png
+ibbow24	Giga Bolt	8	item-1-5_r000_c008.png	8.png
+ibbow25	Giga Fire Bolt	9	item-1-5_r000_c009.png	9.png
+ibbow26	Giga Ice Bolt	10	item-1-5_r000_c010.png	10.png
+ibbow27	Giga Poison Bolt	11	item-1-5_r000_c011.png	11.png
+ibbow28	Giga Multi Bolt	12	item-1-5_r000_c012.png	12.png
+ibbow29	Giga Mineral Bolt	13	item-1-5_r000_c013.png	13.png
+ibbow30	Giga Exploding Bolt	14	item-1-5_r000_c014.png	14.png
+ibbow31	Giga Beam Cell	15	item-1-5_r000_c015.png	15.png
+ibbow32	Giga Advanced Beam Cell	16	item-1-5_r001_c000.png	16.png
+ibbow33	Tera Arrow	1	item-1-5_r000_c001.png	1.png
+ibbow34	Tera Fire Arrow	2	item-1-5_r000_c002.png	2.png
+ibbow35	Tera Ice Arrow	3	item-1-5_r000_c003.png	3.png
+ibbow36	Tera Poison Arrow	4	item-1-5_r000_c004.png	4.png
+ibbow37	Tera Multi Arrow	5	item-1-5_r000_c005.png	5.png
+ibbow38	Tera Mineral Arrow	6	item-1-5_r000_c006.png	6.png
+ibbow39	Tera Exploding Arrow	7	item-1-5_r000_c007.png	7.png
+ibbow40	Tera Bolt	8	item-1-5_r000_c008.png	8.png
+ibbow41	Tera Fire Bolt	9	item-1-5_r000_c009.png	9.png
+ibbow42	Tera Ice Bolt	10	item-1-5_r000_c010.png	10.png
+ibbow43	Tera Poison Bolt	11	item-1-5_r000_c011.png	11.png
+ibbow44	Tera Multi Bolt	12	item-1-5_r000_c012.png	12.png
+ibbow45	Tera Mineral Bolt	13	item-1-5_r000_c013.png	13.png
+ibbow46	Tera Exploding Bolt	14	item-1-5_r000_c014.png	14.png
+ibbow47	Tera Beam Cell	15	item-1-5_r000_c015.png	15.png
+ibbow48	Tera Advanced Beam Cell	16	item-1-5_r001_c000.png	16.png
+ibcsa01	Slim Fire Arrow	56	item-1-5_r003_c008.png	56.png
+ibcsa02	Slim Ice Arrow	57	item-1-5_r003_c009.png	57.png
+ibcsa03	Slim Poison Arrow	58	item-1-5_r003_c010.png	58.png
+ibcsa04	Slim Mineral Arrow	59	item-1-5_r003_c011.png	59.png
+ibcsa05	Slim Exploding Arrow	60	item-1-5_r003_c012.png	60.png
+ibcsa06	Slim Fire Bolt	61	item-1-5_r003_c013.png	61.png
+ibcsa07	Slim Ice Bolt	62	item-1-5_r003_c014.png	62.png
+ibcsa08	Slim Poison Bolt	63	item-1-5_r003_c015.png	63.png
+ibcsa09	Slim Mineral Bolt	64	item-1-5_r004_c000.png	64.png
+ibcsa10	Slim Exploding Bolt	65	item-1-5_r004_c001.png	65.png
+ibcsa11	Slim Advanced Beam Cell	66	item-1-5_r004_c002.png	66.png
+ibcsa12	Slim Mineral Magazine	67	item-1-5_r004_c003.png	67.png
+ibcsa13	Slim Energy Magazine	68	item-1-5_r004_c004.png	68.png
+ibcsa14	Slim Venom Magazine	69	item-1-5_r004_c005.png	69.png
+ibcsa15	Slim Exploding Magazine	70	item-1-5_r004_c006.png	70.png
+ibcsa16	Slim Nuclear Rocket	71	item-1-5_r004_c007.png	71.png
+ibcsa17	Slim Electric Rocket	72	item-1-5_r004_c008.png	72.png
+ibcsa18	Slim Cross Rocket	73	item-1-5_r004_c009.png	73.png
+ibcsa19	Slim Venom Rocket	74	item-1-5_r004_c010.png	74.png
+ibcsa20	Slim Cyclone Rocket	75	item-1-5_r004_c011.png	75.png
+ibcsa21	Slim Flash Rocket	76	item-1-5_r004_c012.png	76.png
+ibcsa22	Slim Point Rocket	77	item-1-5_r004_c013.png	77.png
+ibcsa23	Slim Liquid Fuel	78	item-1-5_r004_c014.png	78.png
+ibcsa24	Slim Seramic Rocket	79	item-1-5_r004_c015.png	79.png
+ibcsa25	Slim Ice Liquid Fuel	80	item-1-5_r005_c000.png	80.png
+ibcsa26	Slim Poison Liquid Fuel	81	item-1-5_r005_c001.png	81.png
+ibcsa27	Slim Mineral Liquid Fuel	82	item-1-5_r005_c002.png	82.png
+ibcsa28	Slim Ice Magazine	83	item-1-5_r005_c003.png	83.png
+ibcsa29	Slim Exploding Vulcan Magazine	70	item-1-5_r004_c006.png	70.png
+ibcsa30	Mega Fire Arrow	56	item-1-5_r003_c008.png	56.png
+ibcsa31	Mega Ice Arrow	57	item-1-5_r003_c009.png	57.png
+ibcsa32	Mega Poison Arrow	58	item-1-5_r003_c010.png	58.png
+ibcsa33	Mega Mineral Arrow	59	item-1-5_r003_c011.png	59.png
+ibcsa34	Mega Exploding Arrow	60	item-1-5_r003_c012.png	60.png
+ibcsa35	Mega Fire Bolt	61	item-1-5_r003_c013.png	61.png
+ibcsa36	Mega Ice Bolt	62	item-1-5_r003_c014.png	62.png
+ibcsa37	Mega Poison Bolt	63	item-1-5_r003_c015.png	63.png
+ibcsa38	Mega Mineral Bolt	64	item-1-5_r004_c000.png	64.png
+ibcsa39	Mega Exploding Bolt	65	item-1-5_r004_c001.png	65.png
+ibcsa40	Mega Advanced Beam Cell	66	item-1-5_r004_c002.png	66.png
+ibcsa41	Mega Mineral Magazine	67	item-1-5_r004_c003.png	67.png
+ibcsa42	Mega Energy Magazine	68	item-1-5_r004_c004.png	68.png
+ibcsa43	Mega Venom Magazine	69	item-1-5_r004_c005.png	69.png
+ibcsa44	Mega Exploding Magazine	70	item-1-5_r004_c006.png	70.png
+ibcsa45	Mega Nuclear Rocket	71	item-1-5_r004_c007.png	71.png
+ibcsa46	Mega Electric Rocket	72	item-1-5_r004_c008.png	72.png
+ibcsa47	Mega Cross Rocket	73	item-1-5_r004_c009.png	73.png
+ibcsa48	Mega Venom Rocket	74	item-1-5_r004_c010.png	74.png
+ibcsa49	Mega Cyclone Rocket	75	item-1-5_r004_c011.png	75.png
+ibcsa50	Mega Flash Rocket	76	item-1-5_r004_c012.png	76.png
+ibcsa51	Mega Point Rocket	77	item-1-5_r004_c013.png	77.png
+ibcsa52	Mega Liquid Fuel	78	item-1-5_r004_c014.png	78.png
+ibcsa53	Mega Ceramic Rocket	79	item-1-5_r004_c015.png	79.png
+ibcsa54	Mega Ice Liquid Fuel	80	item-1-5_r005_c000.png	80.png
+ibcsa55	Mega Poison Liquid Fuel	81	item-1-5_r005_c001.png	81.png
+ibcsa56	Mega Mineral Liquid Fuel	82	item-1-5_r005_c002.png	82.png
+ibcsa57	Mega Ice Magazine	83	item-1-5_r005_c003.png	83.png
+ibcsa58	Mega Exploding Vulcan Magazine	70	item-1-5_r004_c006.png	70.png
+ibcsa59	Ceramic Advanced Beam Cell	16	item-1-5_r001_c000.png	16.png
+ibcsa60	Fire Advanced Beam Cell	88	item-1-5_r005_c008.png	88.png
+ibcsa61	Ice Advanced Beam Cell	89	item-1-5_r005_c009.png	89.png
+ibcsa62	Poison Advanced Beam Cell	90	item-1-5_r005_c010.png	90.png
+ibcsa63	Mineral Advanced Beam Cell	91	item-1-5_r005_c011.png	91.png
+ibcsa64	Ceramic Exploding Vulcan Magazine	23	item-1-5_r001_c007.png	23.png
+ibcsa65	Fire Exploding Vulcan Magazine	92	item-1-5_r005_c012.png	92.png
+ibcsa66	Ice Exploding Vulcan Magazine	93	item-1-5_r005_c013.png	93.png
+ibcsa67	Poison Exploding Vulcan Magazine	94	item-1-5_r005_c014.png	94.png
+ibcsa68	Mineral Exploding Vulcan Magazine	95	item-1-5_r005_c015.png	95.png
+ibcsa99	Ceramic Advanced Beam Cell	16	item-1-5_r001_c000.png	16.png
+ibcsb00	Fire Advanced Beam Cell	88	item-1-5_r005_c008.png	88.png
+ibcsb01	Ice Advanced Beam Cell	89	item-1-5_r005_c009.png	89.png
+ibcsb02	Poison Advanced Beam Cell	90	item-1-5_r005_c010.png	90.png
+ibcsb03	Mineral Advanced Beam Cell	91	item-1-5_r005_c011.png	91.png
+ibcsb04	Ceramic Exploding Vulcan Magazine	23	item-1-5_r001_c007.png	23.png
+ibcsb05	Fire Exploding Vulcan Magazine	92	item-1-5_r005_c012.png	92.png
+ibcsb06	Ice Exploding Vulcan Magazine	93	item-1-5_r005_c013.png	93.png
+ibcsb07	Poison Exploding Vulcan Magazine	94	item-1-5_r005_c014.png	94.png
+ibcsb08	Mineral Exploding Vulcan Magazine	95	item-1-5_r005_c015.png	95.png
+ibcsb09	Slim Acid Grenade[Cash]	128	item-1-5_r008_c000.png	128.png
+ibcsb10	Slim Peaklin Grenade[Cash]	129	item-1-5_r008_c001.png	129.png
+ibcsb11	Slim Smog Grenade[Cash]	130	item-1-5_r008_c002.png	130.png
+ibcsb12	Slim Shock Wave[Cash]	131	item-1-5_r008_c003.png	131.png
+ibcsb13	Slim Mental Wave[Cash]	132	item-1-5_r008_c004.png	132.png
+ibcsb14	Slim Stun Grenade[Cash]	133	item-1-5_r008_c005.png	133.png
+ibcsb15	Slim Acid Shower[Cash]	134	item-1-5_r008_c006.png	134.png
+ibcsb16	Slim Breaking Strength[Cash]	135	item-1-5_r008_c007.png	135.png
+ibcsb17	Slim Microm Gas[Cash]	136	item-1-5_r008_c008.png	136.png
+ibcsb18	Slim Resist Break[Cash]	137	item-1-5_r008_c009.png	137.png
+ibcsb19	Slim Limited Force[Cash]	138	item-1-5_r008_c010.png	138.png
+ibcsb20	Slim Impact Explosion[Cash]	139	item-1-5_r008_c011.png	139.png
+ibcsb21	Slim Flash Wave[Cash]	140	item-1-5_r008_c012.png	140.png
+ibcsb22	Slim Holding Web[Cash]	141	item-1-5_r008_c013.png	141.png
+ibcsb23	Slim Virus Inject[Cash]	142	item-1-5_r008_c014.png	142.png
+ibcsb24	Slim Mind Control[Cash]	143	item-1-5_r008_c015.png	143.png
+ibcsb25	Slim Cure Grenade[Cash]	144	item-1-5_r009_c000.png	144.png
+ibcsb26	Slim Healing Grenade[Cash]	145	item-1-5_r009_c001.png	145.png
+ibdbr01	??? Arrow	1	item-1-5_r000_c001.png	1.png
+ibdbr02	??? Fire Arrow	2	item-1-5_r000_c002.png	2.png
+ibdbr03	??? Ice Arrow	3	item-1-5_r000_c003.png	3.png
+ibdbr04	??? Poison Arrow	4	item-1-5_r000_c004.png	4.png
+ibdbr05	??? Mineral Arrow	6	item-1-5_r000_c006.png	6.png
+ibdbr06	??? Exploding Arrow	7	item-1-5_r000_c007.png	7.png
+ibdbr07	??? Bolt	8	item-1-5_r000_c008.png	8.png
+ibdbr08	??? Fire Bolt	9	item-1-5_r000_c009.png	9.png
+ibdbr09	??? Ice Bolt	10	item-1-5_r000_c010.png	10.png
+ibdbr10	??? Poison Bolt	11	item-1-5_r000_c011.png	11.png
+ibdbr11	??? Mineral Bolt	13	item-1-5_r000_c013.png	13.png
+ibdbr12	??? Exploding Bolt	14	item-1-5_r000_c014.png	14.png
+ibdbr13	??? Beam Cell	15	item-1-5_r000_c015.png	15.png
+ibdbr14	??? Advanced Beam Cell	16	item-1-5_r001_c000.png	16.png
+ibdbr15	??? Magizine	17	item-1-5_r001_c001.png	17.png
+ibdbr16	??? Mineral Magizine	18	item-1-5_r001_c002.png	18.png
+ibdbr17	??? Energy Magizine	19	item-1-5_r001_c003.png	19.png
+ibdbr18	??? Laser Magizine	20	item-1-5_r001_c004.png	20.png
+ibdbr19	??? Vulcan Magizine	21	item-1-5_r001_c005.png	21.png
+ibdbr20	??? Vanum Magizine	22	item-1-5_r001_c006.png	22.png
+ibdbr21	??? Exploding Magizine	23	item-1-5_r001_c007.png	23.png
+ibdbr22	??? Nuclear Rocket	24	item-1-5_r001_c008.png	24.png
+ibdbr23	??? Electric Rocket	25	item-1-5_r001_c009.png	25.png
+ibdbr24	??? Cross Rocket	26	item-1-5_r001_c010.png	26.png
+ibdbr25	??? Vanum Rocket	27	item-1-5_r001_c011.png	27.png
+ibdbr26	??? Cyclon Rocket	28	item-1-5_r001_c012.png	28.png
+ibdbr27	??? Flash Rocket	29	item-1-5_r001_c013.png	29.png
+ibdbr28	??? Point Rocket	30	item-1-5_r001_c014.png	30.png
+ibdbr29	??? Fire Liquid Fuel	31	item-1-5_r001_c015.png	31.png
+ibdbr30	??? Ceramic Rocket	32	item-1-5_r002_c000.png	32.png
+ibdbr31	??? Acid Grenade	33	item-1-5_r002_c001.png	33.png
+ibdbr32	??? Pikrin Grenade	34	item-1-5_r002_c002.png	34.png
+ibdbr33	??? Smog Grenade	35	item-1-5_r002_c003.png	35.png
+ibdbr34	??? Shock Wave	36	item-1-5_r002_c004.png	36.png
+ibdbr35	??? Mental Break	37	item-1-5_r002_c005.png	37.png
+ibdbr36	??? Stun Grenade	38	item-1-5_r002_c006.png	38.png
+ibdbr37	??? Acid Shower	39	item-1-5_r002_c007.png	39.png
+ibdbr38	??? Breaking Strength	40	item-1-5_r002_c008.png	40.png
+ibdbr39	??? Microm Gas	41	item-1-5_r002_c009.png	41.png
+ibdbr40	??? Register Break	42	item-1-5_r002_c010.png	42.png
+ibdbr41	??? Limited Force	43	item-1-5_r002_c011.png	43.png
+ibdbr42	??? Impact Explosion	44	item-1-5_r002_c012.png	44.png
+ibdbr43	??? Flash Wave	45	item-1-5_r002_c013.png	45.png
+ibdbr44	??? Holding Web	46	item-1-5_r002_c014.png	46.png
+ibdbr45	??? Virus Inject	47	item-1-5_r002_c015.png	47.png
+ibdbr46	??? Mind Control	48	item-1-5_r003_c000.png	48.png
+ibdbr47	??? Exploding Vulcan Magizine	49	item-1-5_r003_c001.png	49.png
+ibdbr48	??? Ice Liquid Fuel	50	item-1-5_r003_c002.png	50.png
+ibdbr49	??? Poison Liquid Fuel	51	item-1-5_r003_c003.png	51.png
+ibdbr50	??? Mineral Liquid Fuel	52	item-1-5_r003_c004.png	52.png
+ibdbr51	??? Ice Magizine	53	item-1-5_r003_c005.png	53.png
+ibevt01	Snow Battery 5	84	item-1-5_r005_c004.png	84.png
+ibevt02	Snow Battery 10	85	item-1-5_r005_c005.png	85.png
+ibevt03	Snow Battery 15	86	item-1-5_r005_c006.png	86.png
+ibevt04	Snow Battery	84	item-1-5_r005_c004.png	84.png
+ibfex01	Training Acid Grenade	33	item-1-5_r002_c001.png	33.png
+ibfex02	Training Teargas Grenade	34	item-1-5_r002_c002.png	34.png
+ibfex03	Training Smog Grenade	35	item-1-5_r002_c003.png	35.png
+ibfex04	Training Shock Wave	36	item-1-5_r002_c004.png	36.png
+ibfir00	Training Magazine	17	item-1-5_r001_c001.png	17.png
+ibfir01	Magazine	17	item-1-5_r001_c001.png	17.png
+ibfir02	Mineral Magazine	18	item-1-5_r001_c002.png	18.png
+ibfir03	Energy Magazine	19	item-1-5_r001_c003.png	19.png
+ibfir04	Laser Magazine	20	item-1-5_r001_c004.png	20.png
+ibfir05	Vulcan Magazine	21	item-1-5_r001_c005.png	21.png
+ibfir06	Venom Magazine	22	item-1-5_r001_c006.png	22.png
+ibfir07	Exploding Magazine	23	item-1-5_r001_c007.png	23.png
+ibfir08	Nuclear Rocket	24	item-1-5_r001_c008.png	24.png
+ibfir09	Electric Rocket	25	item-1-5_r001_c009.png	25.png
+ibfir10	Cross Rocket	26	item-1-5_r001_c010.png	26.png
+ibfir11	Venom Rocket	27	item-1-5_r001_c011.png	27.png
+ibfir12	Cyclone Rocket	28	item-1-5_r001_c012.png	28.png
+ibfir13	Flash Rocket	29	item-1-5_r001_c013.png	29.png
+ibfir14	Point Rocket	30	item-1-5_r001_c014.png	30.png
+ibfir15	Liquid Fuel	31	item-1-5_r001_c015.png	31.png
+ibfir16	Ceramic Rocket	32	item-1-5_r002_c000.png	32.png
+ibfir17	Giga Magazine	17	item-1-5_r001_c001.png	17.png
+ibfir18	Giga Mineral Magazine	18	item-1-5_r001_c002.png	18.png
+ibfir19	Giga Energy Magazine	19	item-1-5_r001_c003.png	19.png
+ibfir20	Giga Laser Magazine	20	item-1-5_r001_c004.png	20.png
+ibfir21	Giga Vulcan Magazine	21	item-1-5_r001_c005.png	21.png
+ibfir22	Giga Venom Magazine	22	item-1-5_r001_c006.png	22.png
+ibfir23	Giga Exploding Magazine	23	item-1-5_r001_c007.png	23.png
+ibfir24	Giga Nuclear Rocket	24	item-1-5_r001_c008.png	24.png
+ibfir25	Giga Electric Rocket	25	item-1-5_r001_c009.png	25.png
+ibfir26	Giga Cross Rocket	26	item-1-5_r001_c010.png	26.png
+ibfir27	Giga Venom Rocket	27	item-1-5_r001_c011.png	27.png
+ibfir28	Giga Cyclone Rocket	28	item-1-5_r001_c012.png	28.png
+ibfir29	Giga Flash Rocket	29	item-1-5_r001_c013.png	29.png
+ibfir30	Giga Point Rocket	30	item-1-5_r001_c014.png	30.png
+ibfir31	Giga Liquid Fuel	31	item-1-5_r001_c015.png	31.png
+ibfir32	Giga Ceramic Rocket	32	item-1-5_r002_c000.png	32.png
+ibfir33	Tera Magazine	17	item-1-5_r001_c001.png	17.png
+ibfir34	Tera Mineral Magazine	18	item-1-5_r001_c002.png	18.png
+ibfir35	Tera Energy Magazine	19	item-1-5_r001_c003.png	19.png
+ibfir36	Tera Laser Magazine	20	item-1-5_r001_c004.png	20.png
+ibfir37	Tera Vulcan Magazine	21	item-1-5_r001_c005.png	21.png
+ibfir38	Tera Venom Magazine	22	item-1-5_r001_c006.png	22.png
+ibfir39	Tera Exploding Magazine	23	item-1-5_r001_c007.png	23.png
+ibfir40	Tera Nuclear Rocket	24	item-1-5_r001_c008.png	24.png
+ibfir41	Tera Electric Rocket	25	item-1-5_r001_c009.png	25.png
+ibfir42	Tera Cross Rocket	26	item-1-5_r001_c010.png	26.png
+ibfir43	Tera Venom Rocket	27	item-1-5_r001_c011.png	27.png
+ibfir44	Tera Cyclone Rocket	28	item-1-5_r001_c012.png	28.png
+ibfir45	Tera Flash Rocket	29	item-1-5_r001_c013.png	29.png
+ibfir46	Tera Point Rocket	30	item-1-5_r001_c014.png	30.png
+ibfir47	Tera Liquid Fuel	31	item-1-5_r001_c015.png	31.png
+ibfir48	Tera Ceramic Rocket	32	item-1-5_r002_c000.png	32.png
+ibfir49	Bullet	0	item-1-5_r000_c000.png	0.png
+ibfir50	Bullet	0	item-1-5_r000_c000.png	0.png
+ibfir51	Acid Grenade	33	item-1-5_r002_c001.png	33.png
+ibfir52	Piklin Grenade	34	item-1-5_r002_c002.png	34.png
+ibfir53	Smog Grenade	35	item-1-5_r002_c003.png	35.png
+ibfir54	Shock Wave	36	item-1-5_r002_c004.png	36.png
+ibfir55	Mental Break	37	item-1-5_r002_c005.png	37.png
+ibfir56	Stun Grenade	38	item-1-5_r002_c006.png	38.png
+ibfir57	Acid Shower	39	item-1-5_r002_c007.png	39.png
+ibfir58	Breaking Strength	40	item-1-5_r002_c008.png	40.png
+ibfir59	Microrom Gas	41	item-1-5_r002_c009.png	41.png
+ibfir60	Resist Break	42	item-1-5_r002_c010.png	42.png
+ibfir61	Limited Force	43	item-1-5_r002_c011.png	43.png
+ibfir62	Impact Explosion	44	item-1-5_r002_c012.png	44.png
+ibfir63	Flash Wave	45	item-1-5_r002_c013.png	45.png
+ibfir64	Holding Web	46	item-1-5_r002_c014.png	46.png
+ibfir65	Virus Inject	47	item-1-5_r002_c015.png	47.png
+ibfir66	Mind Control	48	item-1-5_r003_c000.png	48.png
+ibfir67	Exploding Vulcan Magizine	49	item-1-5_r003_c001.png	49.png
+ibfir68	Giga Exploding Vulcan Magizine	49	item-1-5_r003_c001.png	49.png
+ibfir69	Ice Liquid Fuel	50	item-1-5_r003_c002.png	50.png
+ibfir70	Giga Ice Liquid Fuel	50	item-1-5_r003_c002.png	50.png
+ibfir71	Tera Ice Liquid Fuel	50	item-1-5_r003_c002.png	50.png
+ibfir72	Poison Liquid Fuel	51	item-1-5_r003_c003.png	51.png
+ibfir73	Giga Poison Liquid Fuel	51	item-1-5_r003_c003.png	51.png
+ibfir74	Tera Poison Liquid Fuel	51	item-1-5_r003_c003.png	51.png
+ibfir75	Mineral Liquid Fuel	52	item-1-5_r003_c004.png	52.png
+ibfir76	Giga Mineral Liquid Fuel	52	item-1-5_r003_c004.png	52.png
+ibfir77	Tera Mineral Liquid Fuel	52	item-1-5_r003_c004.png	52.png
+ibfir78	Ice Magizine	53	item-1-5_r003_c005.png	53.png
+ibfir79	Giga Ice Magizine	53	item-1-5_r003_c005.png	53.png
+ibfir80	Terra Ice Magazine	53	item-1-5_r003_c005.png	53.png
+ibfir81	Cure Grenade	54	item-1-5_r003_c006.png	54.png
+ibfir82	Healing Grenade	55	item-1-5_r003_c007.png	55.png
+ibgld01	Purse Charger [2%]	96	item-1-5_r006_c000.png	96.png
+ibgld02	Purse Charger [3%]	96	item-1-5_r006_c000.png	96.png
+ibgld03	Purse Charger [4%]	96	item-1-5_r006_c000.png	96.png
+ibgld04	Purse Charger [5%]	96	item-1-5_r006_c000.png	96.png
+ibgld05	Pulse Electrolyte Bottle[10%]	96	item-1-5_r006_c000.png	96.png
+ibint01	Intense Advanced Beam Cell	16	item-1-5_r001_c000.png	16.png
+ibint02	Intense Exploding Vulcun Magazine	49	item-1-5_r003_c001.png	49.png
+ibint03	Intense Ceramic Rocket	32	item-1-5_r002_c000.png	32.png
+ibint04	Intense Liquid Fuel	31	item-1-5_r001_c015.png	31.png
+ibmdb01	Arrow[1000]	148	item-1-5_r009_c004.png	148.png
+ibmdb02	Fire Arrow[1000]	149	item-1-5_r009_c005.png	149.png
+ibmdb03	Ice Arrow[1000]	150	item-1-5_r009_c006.png	150.png
+ibmdb04	Poison Arrow[1000]	151	item-1-5_r009_c007.png	151.png
+ibmdb05	Neutral Arrow[1000]	152	item-1-5_r009_c008.png	152.png
+ibmdb06	Multi Arrow[1000]	153	item-1-5_r009_c009.png	153.png
+ibmdb07	Explosive Arrow[1000]	154	item-1-5_r009_c010.png	154.png
+ibmdb08	Bolt[1000]	155	item-1-5_r009_c011.png	155.png
+ibmdb09	Fire Bolt[1000]	156	item-1-5_r009_c012.png	156.png
+ibmdb10	Ice Bolt[1000]	157	item-1-5_r009_c013.png	157.png
+ibmdb11	Poison Bolt[1000]	158	item-1-5_r009_c014.png	158.png
+ibmdb12	Neutral Bolt[1000]	159	item-1-5_r009_c015.png	159.png
+ibmdb13	Multi Bolt[1000]	160	item-1-5_r010_c000.png	160.png
+ibmdb14	Explosive Bolt[1000]	161	item-1-5_r010_c001.png	161.png
+ibmdb15	Electrolyte Cell[1000]	162	item-1-5_r010_c002.png	162.png
+ibmdb16	Fire Electrolyte Cell[1000]	163	item-1-5_r010_c003.png	163.png
+ibmdb17	Ice Electrolyte Cell[1000]	164	item-1-5_r010_c004.png	164.png
+ibmdb18	Poison Electrolyte Cell[1000]	165	item-1-5_r010_c005.png	165.png
+ibmdb19	Neutral Electrolyte Cell[1000]	166	item-1-5_r010_c006.png	166.png
+ibmdb20	Multi Electrolyte Cell[1000]	167	item-1-5_r010_c007.png	167.png
+ibmdb21	Explosive Electrolyte Cell[1000]	168	item-1-5_r010_c008.png	168.png
+ibmdb22	Magazine[1000]	169	item-1-5_r010_c009.png	169.png
+ibmdb23	Fire Magazine[1000]	170	item-1-5_r010_c010.png	170.png
+ibmdb24	Ice Magazine[1000]	171	item-1-5_r010_c011.png	171.png
+ibmdb25	Poison Magazine[1000]	172	item-1-5_r010_c012.png	172.png
+ibmdb26	Neutral Magazine[1000]	173	item-1-5_r010_c013.png	173.png
+ibmdb27	Multi Magazine[1000]	174	item-1-5_r010_c014.png	174.png
+ibmdb28	Explosive Magazine[1000]	175	item-1-5_r010_c015.png	175.png
+ibmdb29	Fire Arrow[1000]	176	item-1-5_r011_c000.png	176.png
+ibmdb30	Flame Rocket[1000]	177	item-1-5_r011_c001.png	177.png
+ibmdb31	Ice Rocket[1000]	178	item-1-5_r011_c002.png	178.png
+ibmdb32	Poison Rocket[1000]	179	item-1-5_r011_c003.png	179.png
+ibmdb33	Neutral Rocket[1000]	180	item-1-5_r011_c004.png	180.png
+ibmdb34	Multi Rocket[1000]	181	item-1-5_r011_c005.png	181.png
+ibmdb35	Explosive Rocket[1000]	182	item-1-5_r011_c006.png	182.png
+ibmdb36	Liquid Round[1000]	183	item-1-5_r011_c007.png	183.png
+ibmdb37	Liquid Flame Round[1000]	184	item-1-5_r011_c008.png	184.png
+ibmdb38	Liquid Ice Round[1000]	185	item-1-5_r011_c009.png	185.png
+ibmdb39	Liquid Poison Round[1000]	186	item-1-5_r011_c010.png	186.png
+ibmdb40	Liquid Neutral Round[1000]	187	item-1-5_r011_c011.png	187.png
+ibmdb41	Liquid Multi Round[1000]	188	item-1-5_r011_c012.png	188.png
+ibmdb42	Liquid Explosive Round[1000]	189	item-1-5_r011_c013.png	189.png
+ibmdb43	Arrow[3000]	148	item-1-5_r009_c004.png	148.png
+ibmdb44	Fire Arrow[3000]	149	item-1-5_r009_c005.png	149.png
+ibmdb45	Ice Arrow[3000]	150	item-1-5_r009_c006.png	150.png
+ibmdb46	Poison Arrow[3000]	151	item-1-5_r009_c007.png	151.png
+ibmdb47	Neutral Arrow[3000]	152	item-1-5_r009_c008.png	152.png
+ibmdb48	Liquid Multi Round[3000]	153	item-1-5_r009_c009.png	153.png
+ibmdb49	Explosive Arrow[3000]	154	item-1-5_r009_c010.png	154.png
+ibmdb50	Bolt[3000]	155	item-1-5_r009_c011.png	155.png
+ibmdb51	Fire Bolt[3000]	156	item-1-5_r009_c012.png	156.png
+ibmdb52	Ice Bolt[3000]	157	item-1-5_r009_c013.png	157.png
+ibmdb53	Poison Bolt[3000]	158	item-1-5_r009_c014.png	158.png
+ibmdb54	Neutral Bolt[3000]	159	item-1-5_r009_c015.png	159.png
+ibmdb55	Multi Bolt[3000]	160	item-1-5_r010_c000.png	160.png
+ibmdb56	Explosive Bolt[3000]	161	item-1-5_r010_c001.png	161.png
+ibmdb57	Electrolyte Cell[3000]	162	item-1-5_r010_c002.png	162.png
+ibmdb58	Fire Electrolyte Cell[3000]	163	item-1-5_r010_c003.png	163.png
+ibmdb59	Ice Electrolyte Cell[3000]	164	item-1-5_r010_c004.png	164.png
+ibmdb60	Poison Electrolyte Cell[3000]	165	item-1-5_r010_c005.png	165.png
+ibmdb61	Neutral Electrolyte Cell[3000]	166	item-1-5_r010_c006.png	166.png
+ibmdb62	Multi Electrolyte Cell[3000]	167	item-1-5_r010_c007.png	167.png
+ibmdb63	Explosive Electrolyte Cell[3000]	168	item-1-5_r010_c008.png	168.png
+ibmdb64	Magazine[3000]	169	item-1-5_r010_c009.png	169.png
+ibmdb65	Fire Magazine[3000]	170	item-1-5_r010_c010.png	170.png
+ibmdb66	Ice Magazine[3000]	171	item-1-5_r010_c011.png	171.png
+ibmdb67	Poison Magazine[3000]	172	item-1-5_r010_c012.png	172.png
+ibmdb68	Neutral Magazine[3000]	173	item-1-5_r010_c013.png	173.png
+ibmdb69	Multi Magazine[3000]	174	item-1-5_r010_c014.png	174.png
+ibmdb70	Explosive Magazine[3000]	175	item-1-5_r010_c015.png	175.png
+ibmdb71	Fire Arrow[3000]	176	item-1-5_r011_c000.png	176.png
+ibmdb72	Flame Rocket[3000]	177	item-1-5_r011_c001.png	177.png
+ibmdb73	Ice Rocket[3000]	178	item-1-5_r011_c002.png	178.png
+ibmdb74	Poison Rocket[3000]	179	item-1-5_r011_c003.png	179.png
+ibmdb75	Neutral Rocket[3000]	180	item-1-5_r011_c004.png	180.png
+ibmdb76	Multi Rocket[3000]	181	item-1-5_r011_c005.png	181.png
+ibmdb77	Explosive Rocket[3000]	182	item-1-5_r011_c006.png	182.png
+ibmdb78	Liquid Round[3000]	183	item-1-5_r011_c007.png	183.png
+ibmdb79	Liquid Flame Round[3000]	184	item-1-5_r011_c008.png	184.png
+ibmdb80	Liquid Ice Round[3000]	185	item-1-5_r011_c009.png	185.png
+ibmdb81	Liquid Poison Round[3000]	186	item-1-5_r011_c010.png	186.png
+ibmdb82	Liquid Neutral Round[3000]	187	item-1-5_r011_c011.png	187.png
+ibmdb83	Liquid Multi Round[3000]	188	item-1-5_r011_c012.png	188.png
+ibmdb84	Liquid Explosive Round[3000]	189	item-1-5_r011_c013.png	189.png
+ibxxx01	Almighty Magazine10	17	item-1-5_r001_c001.png	17.png
+ibxxx03	Almighty Arrow10	1	item-1-5_r000_c001.png	1.png
+ibxxx04	Terra Fire Arrow	2	item-1-5_r000_c002.png	2.png
+ibxxx05	Terra Ice Arrow	3	item-1-5_r000_c003.png	3.png
+ibxxx06	Terra Poison Arrow	4	item-1-5_r000_c004.png	4.png
+ibxxx07	Terra Mineral Arrow	6	item-1-5_r000_c006.png	6.png
+ibxxx08	Terra Exploding Arrow	7	item-1-5_r000_c007.png	7.png
+ibxxx09	Terra Fire Bolt	9	item-1-5_r000_c009.png	9.png
+ibxxx10	Terra Ice Bolt	10	item-1-5_r000_c010.png	10.png
+ibxxx11	Terra Poison Bolt	11	item-1-5_r000_c011.png	11.png
+ibxxx12	Terra Mineral Bolt	13	item-1-5_r000_c013.png	13.png
+ibxxx13	Terra Exploding Bolt	14	item-1-5_r000_c014.png	14.png
+ibxxx14	Terra Advanced Beam Cell	16	item-1-5_r001_c000.png	16.png
+ibxxx15	Terra Mineral Magazine	18	item-1-5_r001_c002.png	18.png
+ibxxx16	Terra Energy Magazine	19	item-1-5_r001_c003.png	19.png
+ibxxx17	Terra Venom Magazine	22	item-1-5_r001_c006.png	22.png
+ibxxx18	Terra Exploding Magazine	23	item-1-5_r001_c007.png	23.png
+ibxxx19	Terra Nuclear Rocket	24	item-1-5_r001_c008.png	24.png
+ibxxx20	Terra Electric Rocket	25	item-1-5_r001_c009.png	25.png
+ibxxx21	Terra Cross Rocket	26	item-1-5_r001_c010.png	26.png
+ibxxx22	Terra Venom Rocket	27	item-1-5_r001_c011.png	27.png
+ibxxx23	Terra Cyclone Rocket	28	item-1-5_r001_c012.png	28.png
+ibxxx24	Terra Flash Rocket	29	item-1-5_r001_c013.png	29.png
+ibxxx25	Terra Point Rocket	30	item-1-5_r001_c014.png	30.png
+ibxxx26	Terra Liquid Fuel	31	item-1-5_r001_c015.png	31.png
+ibxxx27	Terra Seramic Rocket	32	item-1-5_r002_c000.png	32.png
+ibxxx28	Terra Ice Liquid Fuel	50	item-1-5_r003_c002.png	50.png
+ibxxx29	Terra Poison Liquid Fuel	51	item-1-5_r003_c003.png	51.png
+ibxxx30	Terra Mineral Liquid Fuel	52	item-1-5_r003_c004.png	52.png
+ibxxx31	Terra Ice Magazine	53	item-1-5_r003_c005.png	53.png
