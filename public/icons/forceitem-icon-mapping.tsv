@@ -1,0 +1,95 @@
+code	name	icon	png_source	png
+icaex00	Training Weakness	89	item-1-4_r005_c009.png	89.png
+icaha01	Raging Wave	49	item-1-4_r003_c001.png	49.png
+icaha02	Frost Nova	50	item-1-4_r003_c002.png	50.png
+icaha03	Sloth	51	item-1-4_r003_c003.png	51.png
+icaha04	Slow	52	item-1-4_r003_c004.png	52.png
+icala00	Training Ice Shard	41	item-1-4_r002_c009.png	41.png
+icala01	Ice Shard	41	item-1-4_r002_c009.png	41.png
+icala02	Geyser	42	item-1-4_r002_c010.png	42.png
+icala03	Blind Sight	43	item-1-4_r002_c011.png	43.png
+icala04	Weakness	44	item-1-4_r002_c012.png	44.png
+icama01	Frost Arrow	45	item-1-4_r002_c013.png	45.png
+icama02	Aqua Blade	46	item-1-4_r002_c014.png	46.png
+icama03	Vulnerability	47	item-1-4_r002_c015.png	47.png
+icama04	Enfeeblement	48	item-1-4_r003_c000.png	48.png
+icata01	Not Available	53	item-1-4_r003_c005.png	53.png
+icata02	Not Available	54	item-1-4_r003_c006.png	54.png
+icata03	Not Available	55	item-1-4_r003_c007.png	55.png
+icata04	Not Available	56	item-1-4_r003_c008.png	56.png
+icdhs01	Acuity	7	item-1-4_r000_c007.png	7.png
+icdhs02	Torment	8	item-1-4_r000_c008.png	8.png
+icdhs03	Conservation 	9	item-1-4_r000_c009.png	9.png
+icdls01	Celerity	1	item-1-4_r000_c001.png	1.png
+icdls02	Sacrifice	2	item-1-4_r000_c002.png	2.png
+icdls03	Tempo	3	item-1-4_r000_c003.png	3.png
+icdms01	Adept	4	item-1-4_r000_c004.png	4.png
+icdms02	Vista	5	item-1-4_r000_c005.png	5.png
+icdms03	Velocity 	6	item-1-4_r000_c006.png	6.png
+icdts01	Not Available	10	item-1-4_r000_c010.png	10.png
+icdts02	Not Available	11	item-1-4_r000_c011.png	11.png
+icdts03	Not Available	12	item-1-4_r000_c012.png	12.png
+icfha01	Blaze Pearl	33	item-1-4_r002_c001.png	33.png
+icfha02	Solar Blade	34	item-1-4_r002_c002.png	34.png
+icfha03	Blaze Lance	35	item-1-4_r002_c003.png	35.png
+icfha04	Meteor Swarm	36	item-1-4_r002_c004.png	36.png
+icfla00	Training Prism Shard	25	item-1-4_r001_c009.png	25.png
+icfla01	Prism Shard	25	item-1-4_r001_c009.png	25.png
+icfla02	Fire Wall	26	item-1-4_r001_c010.png	26.png
+icfla03	Fire Ball	27	item-1-4_r001_c011.png	27.png
+icfla04	Flash Beam	28	item-1-4_r001_c012.png	28.png
+icfma01	Flame Arrow	29	item-1-4_r001_c013.png	29.png
+icfma02	Circle of Fire	30	item-1-4_r001_c014.png	30.png
+icfma03	Fire Bomb	31	item-1-4_r001_c015.png	31.png
+icfma04	Radiant Fall	32	item-1-4_r002_c000.png	32.png
+icfta01	Not Available	37	item-1-4_r002_c005.png	37.png
+icfta02	Not Available	38	item-1-4_r002_c006.png	38.png
+icfta03	Not Available	39	item-1-4_r002_c007.png	39.png
+icfta04	Not Available	40	item-1-4_r002_c008.png	40.png
+ichhs01	Agility	19	item-1-4_r001_c003.png	19.png
+ichhs02	Aegis	20	item-1-4_r001_c004.png	20.png
+ichhs03	Conservation 	21	item-1-4_r001_c005.png	21.png
+ichls01	Focus	13	item-1-4_r000_c013.png	13.png
+ichls02	Energize	14	item-1-4_r000_c014.png	14.png
+ichls03	Soul Vitality	15	item-1-4_r000_c015.png	15.png
+ichms01	Resistance	16	item-1-4_r001_c000.png	16.png
+ichms02	Healing	17	item-1-4_r001_c001.png	17.png
+ichms03	Velocity 	18	item-1-4_r001_c002.png	18.png
+ichts01	Not Available	22	item-1-4_r001_c006.png	22.png
+ichts02	Not Available	23	item-1-4_r001_c007.png	23.png
+ichts03	Not Available	24	item-1-4_r001_c008.png	24.png
+ictex00	Training Mute Soul	90	item-1-4_r005_c010.png	90.png
+ictha01	Venom	65	item-1-4_r004_c001.png	65.png
+ictha02	Sand Storm	66	item-1-4_r004_c002.png	66.png
+ictha03	Restrain	67	item-1-4_r004_c003.png	67.png
+ictha04	Contain	68	item-1-4_r004_c004.png	68.png
+ictla00	Training Vein Fall	57	item-1-4_r003_c009.png	57.png
+ictla01	Vein Fall	57	item-1-4_r003_c009.png	57.png
+ictla02	Poison Mist	58	item-1-4_r003_c010.png	58.png
+ictla03	Suppress	59	item-1-4_r003_c011.png	59.png
+ictla04	Repress	60	item-1-4_r003_c012.png	60.png
+ictma01	Rock Blade	61	item-1-4_r003_c013.png	61.png
+ictma02	Poison Bloom	62	item-1-4_r003_c014.png	62.png
+ictma03	Stifle	63	item-1-4_r003_c015.png	63.png
+ictma04	Entangle	64	item-1-4_r004_c000.png	64.png
+ictta01	Not Available	69	item-1-4_r004_c005.png	69.png
+ictta02	Not Available	70	item-1-4_r004_c006.png	70.png
+ictta03	Not Available	71	item-1-4_r004_c007.png	71.png
+ictta04	Not Available	72	item-1-4_r004_c008.png	72.png
+icwha01	Wind Blast	81	item-1-4_r005_c001.png	81.png
+icwha02	Chain Lightning	82	item-1-4_r005_c002.png	82.png
+icwha03	Individual Cancellation	83	item-1-4_r005_c003.png	83.png
+icwha04	Offensive Cancellation	84	item-1-4_r005_c004.png	84.png
+icwla00	Training Spark	73	item-1-4_r004_c009.png	73.png
+icwla01	Spark	73	item-1-4_r004_c009.png	73.png
+icwla02	Wind Shear	74	item-1-4_r004_c010.png	74.png
+icwla03	Counter	75	item-1-4_r004_c011.png	75.png
+icwla04	Dispel	76	item-1-4_r004_c012.png	76.png
+icwma01	Lightning Bolt	77	item-1-4_r004_c013.png	77.png
+icwma02	Air Blast	78	item-1-4_r004_c014.png	78.png
+icwma03	Refresh	79	item-1-4_r004_c015.png	79.png
+icwma04	Sight	80	item-1-4_r005_c000.png	80.png
+icwta01	Gravity Field	85	item-1-4_r005_c005.png	85.png
+icwta02	Thunder Bird	86	item-1-4_r005_c006.png	86.png
+icwta03	Defensive Cancellation	87	item-1-4_r005_c007.png	87.png
+icwta04	Surcease	88	item-1-4_r005_c008.png	88.png
