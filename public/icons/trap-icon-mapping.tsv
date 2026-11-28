@@ -1,0 +1,54 @@
+code	name	icon	png_source	png
+tr00001	Blasting Powder [Lv.30]	1	item-1-30_r000_c001.png	1.png
+tr00002	Advanced Blasting Powder [Lv.40]	1	item-1-30_r000_c001.png	1.png
+tr00003	Epochal Blasting Powder [Lv.45]	1	item-1-30_r000_c001.png	1.png
+tr00004	Ankle Mine Against Humans [Lv.47]	1	item-1-30_r000_c001.png	1.png
+tr00005	Booby Trap [Lv.50]	1	item-1-30_r000_c001.png	1.png
+tr00006	Plasma Mine [Lv.53]	1	item-1-30_r000_c001.png	1.png
+tr00007	Advanced Plasma Mine [Lv.55]	1	item-1-30_r000_c001.png	1.png
+tr00008	Flare Trap [Lv.57]	1	item-1-30_r000_c001.png	1.png
+tr00009	Advanced Flare Trap [Lv.60]	1	item-1-30_r000_c001.png	1.png
+tr00010	Nuclear Mine [Lv.63]	1	item-1-30_r000_c001.png	1.png
+tr00011	Fire Mine [Lv.35]	2	item-1-30_r000_c002.png	2.png
+tr00012	BoobyTrap T1 [Lv.50]	1	item-1-30_r000_c001.png	1.png
+tr00013	BoobyTrap T2 [Lv.50]	1	item-1-30_r000_c001.png	1.png
+tr00014	Plasma Mine T1 [Lv.53]	1	item-1-30_r000_c001.png	1.png
+tr00015	Plasma Mine T2 [Lv.53]	1	item-1-30_r000_c001.png	1.png
+tr00016	Advanced Plasma Mine T1 [Lv.55]	1	item-1-30_r000_c001.png	1.png
+tr00017	Advanced Plasma Mine T2 [Lv.55]	1	item-1-30_r000_c001.png	1.png
+tr00018	Advanced Nuclear Mine [Lv.65]	1	item-1-30_r000_c001.png	1.png
+tr00019	Trap [Lv.67]	2	item-1-30_r000_c002.png	2.png
+tr00020	Trap [Lv.70]	2	item-1-30_r000_c002.png	2.png
+tr00021	Aqua Mine [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00022	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00023	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00024	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00025	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00026	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00027	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00028	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00029	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00030	Trap [Lv.35]	3	item-1-30_r000_c003.png	3.png
+tr00031	Tera Mine [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00032	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00033	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00034	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00035	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00036	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00037	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00038	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00039	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00040	Trap [Lv.35]	4	item-1-30_r001_c000.png	4.png
+tr00041	Wind Mine [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00042	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00043	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00044	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00045	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00046	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00047	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00048	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00049	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+tr00050	Trap [Lv.35]	5	item-1-30_r001_c001.png	5.png
+trnew00	Nuclear Controller [Lv.35]	6	item-1-30_r001_c002.png	6.png
+trnew01	Nuclear Controller [Lv.35]	7	item-1-30_r001_c003.png	7.png
+trnew02	Nuclear Controller [Lv.35]	8	item-1-30_r002_c000.png	8.png
