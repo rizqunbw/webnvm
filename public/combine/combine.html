@@ -1,0 +1,62 @@
+<section id="nvm-combine" class="nvm-combine">
+
+  <header class="nvm-combine__hero">
+    <div class="nvm-combine__hero-copy">
+      <span class="nvm-combine__eyebrow"><span class="nvm-combine__live-dot"></span> RF NEVERMIND · AGE OF PATRON</span>
+      <h2 class="nvm-combine__title">Combination <span>Guide</span></h2>
+      <div class="nvm-combine__accent-line" aria-hidden="true"></div>
+      <p class="nvm-combine__subtitle">Combine Normal weapons and shields into Rare B, Type C and Rare D. Pick an item to see its materials, fee and chances.</p>
+      <ul class="nvm-combine__stats">
+        <li><strong>39</strong><span>Combinations</span></li>
+        <li><strong>11</strong><span>Weapons</span></li>
+        <li><strong>2</strong><span>Shields</span></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="nvm-combine__toolbar">
+    <input id="nvm-combine-search" class="nvm-combine__search" type="search" placeholder="Search combination... e.g. Patron Staff, Saber, Level 67" aria-label="Search combination">
+    <div class="nvm-combine__pills" role="group" aria-label="Category">
+      <button type="button" class="nvm-combine__pill is-active" data-nvm-combine-cat="all"><i class="fa-solid fa-th-large" aria-hidden="true"></i> All</button>
+      <button type="button" class="nvm-combine__pill" data-nvm-combine-cat="weapon"><i class="fa-solid fa-gavel" aria-hidden="true"></i> Weapon</button>
+      <button type="button" class="nvm-combine__pill" data-nvm-combine-cat="armor"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Armor</button>
+      <button type="button" class="nvm-combine__pill" data-nvm-combine-cat="booster"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Booster</button>
+      <button type="button" class="nvm-combine__pill" data-nvm-combine-cat="shield"><i class="fa-solid fa-shield" aria-hidden="true"></i> Shield</button>
+      <button type="button" class="nvm-combine__pill" data-nvm-combine-cat="accessory"><i class="fa-solid fa-gem" aria-hidden="true"></i> Accessory</button>
+      <button type="button" class="nvm-combine__pill" data-nvm-combine-cat="other"><i class="fa-solid fa-cube" aria-hidden="true"></i> Other</button>
+    </div>
+    <div class="nvm-combine__filters">
+      <label class="nvm-combine__filter">Level
+        <select id="nvm-combine-level">
+          <option value="all">All Levels</option>
+          <option value="65">65</option>
+          <option value="67">67</option>
+          <option value="70">70</option>
+        </select>
+      </label>
+      <label class="nvm-combine__filter">Race
+        <select id="nvm-combine-race">
+          <option value="all">All Races</option>
+          <option value="acc">Accretia</option>
+          <option value="bel">Bellato</option>
+          <option value="belcor">Bellato / Cora</option>
+          <option value="cor">Cora</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <p id="nvm-combine-meta" class="nvm-combine__meta">39 combinations found — click an item to view details</p>
+
+  <div id="nvm-combine-grid" class="nvm-combine__grid"></div>
+
+  <p id="nvm-combine-empty" class="nvm-combine__empty" hidden>No combination found for this filter. More categories can be added to this database later.</p>
+
+  <div id="nvm-combine-modal" class="nvm-combine__modal" hidden role="dialog" aria-modal="true" aria-label="Combination detail">
+    <div class="nvm-combine__dialog">
+      <button type="button" id="nvm-combine-modal-close" class="nvm-combine__close" aria-label="Close">×</button>
+      <div id="nvm-combine-modal-body"></div>
+    </div>
+  </div>
+
+</section>

@@ -1,0 +1,211 @@
+/* RF NEVERMIND — Combine Guide (public/combine/combine.js)
+   Data-driven: all 39 combinations (33 weapon + 6 shield) are rendered from
+   the COMBOS array below. Icons come from the NVM icon system in webnvm:
+   public/icons/<category>/<icon>.png  (icon number = DB index, never item code).
+   - weapon/shield icons: the Normal item's own icon (B/C/D results share it).
+   - resource icons: Flawless Metallic Crystal 346, Mega Energy Core 347,
+     processed ores (Newtalian 20, Protalrous 15, Crotalian 16, Baytalrous 11,
+     Setalian 19, Dutalrous 14, Motalian 17, Niotalrous 12, Tutalian 18,
+     Teitalrous 13) and "Coupon Material <Name> (Recipe B/C/D)" recipe items.
+   - ore icons (raw colored ores for the Processing source lines):
+     Black +1/+2/+3 = 15/14/13, Blue = 3/2/1, Green = 12/11/10,
+     Red = 6/5/4, Yellow = 9/8/7.
+   To add a category later, add its combos to COMBOS and a pill in combine.html.
+*/
+(function () {
+  "use strict";
+  var ICON_BASE = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/icons/";
+  var FLAWLESS_ICON = 346; /* Flawless Metallic Crystal (resource) */
+  var MEC_ICON = 347;      /* Mega Energy Core (resource) */
+
+  function iconUrl(cat, n) {
+    return ICON_BASE + cat + "/" + n + ".png";
+  }
+  function money(n) {
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+
+  var COMBOS = [{"id":"w-beam-saber-65","cat":"weapon","base":"Beam Saber","level":65,"race":"all","name":"Saint Beam Saver","icon":228,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Beam Saver [Rare B]","D":"Saint Beam Saber [Rare D]"},"recipeIcons":{"B":349,"D":350}},{"id":"w-beam-saber-67","cat":"weapon","base":"Beam Saber","level":67,"race":"all","name":"Advanced Saint Beam Saber","icon":228,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Beam Saber","C":"Strong Advanced Saint Beam Saber [Type C]","D":"Advanced Saint Beam Saber [Rare D]"},"recipeIcons":{"B":382,"C":383,"D":384}},{"id":"w-beam-saber-70","cat":"weapon","base":"Beam Saber","level":70,"race":"all","name":"Patron Beam Saber","icon":262,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Beam Saber","C":"Strong Patron Beam Saber [Type C]","D":"Patron Beam Saber [Rare D]"},"recipeIcons":{"B":426,"C":427,"D":428}},{"id":"w-beam-sword-65","cat":"weapon","base":"Beam Sword","level":65,"race":"all","name":"Saint Beam Sword","icon":229,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Beam Sword [Rare B]","D":"Saint Beam Sword [Rare D]"},"recipeIcons":{"B":352,"D":353}},{"id":"w-beam-sword-67","cat":"weapon","base":"Beam Sword","level":67,"race":"all","name":"Advanced Saint Beam Sword","icon":229,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Beam Sword","C":"Strong Advanced Saint Beam Sword [Type C]","D":"Advanced Saint Beam Sword [Rare D]"},"recipeIcons":{"B":386,"C":387,"D":388}},{"id":"w-beam-sword-70","cat":"weapon","base":"Beam Sword","level":70,"race":"all","name":"Patron Beam Sword","icon":263,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Beam Sword","C":"Strong Patron Beam Sword [Type C]","D":"Patron Beam Sword [Rare D]"},"recipeIcons":{"B":430,"C":431,"D":432}},{"id":"w-bulova-65","cat":"weapon","base":"Bulova","level":65,"race":"all","name":"Saint Burova","icon":230,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Burova [Rare B]","D":"Saint Bulova [Rare D]"},"recipeIcons":{"B":355,"D":356}},{"id":"w-bulova-67","cat":"weapon","base":"Bulova","level":67,"race":"all","name":"Advanced Saint Bulova","icon":230,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Bulova","C":"Strong Advanced Saint Bulova [Type C]","D":"Advanced Saint Bulova [Rare D]"},"recipeIcons":{"B":390,"C":391,"D":392}},{"id":"w-bulova-70","cat":"weapon","base":"Bulova","level":70,"race":"all","name":"Patron Bulova","icon":264,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Bulova","C":"Strong Patron Bulova [Type C]","D":"Patron Bulova [Rare D]"},"recipeIcons":{"B":434,"C":435,"D":436}},{"id":"w-beam-pressure-65","cat":"weapon","base":"Beam Pressure","level":65,"race":"all","name":"Saint Beam Pressure","icon":231,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Beam Pressure [Rare B]","D":"Saint Beam Pressure [Rare D]"},"recipeIcons":{"B":358,"D":359}},{"id":"w-beam-pressure-67","cat":"weapon","base":"Beam Pressure","level":67,"race":"all","name":"Advanced Saint Beam Pressure","icon":231,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Beam Pressure","C":"Strong Advanced Saint Beam Pressure [Type C]","D":"Advanced Saint Beam Pressure [Rare D]"},"recipeIcons":{"B":394,"C":395,"D":396}},{"id":"w-beam-pressure-70","cat":"weapon","base":"Beam Pressure","level":70,"race":"all","name":"Patron Beam Pressure","icon":265,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Beam Pressure","C":"Strong Patron Beam Pressure [Type C]","D":"Patron Beam Pressure [Rare D]"},"recipeIcons":{"B":438,"C":439,"D":440}},{"id":"w-staff-65","cat":"weapon","base":"Staff","level":65,"race":"belcor","name":"Saint Staff","icon":237,"iconCat":"weapon","oreA":{"name":"Crotalian","icon":16,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"oreB":{"name":"Baytalrous","icon":11,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Staff [Rare B]","D":"Saint Staff [Rare D]"},"recipeIcons":{"B":361,"D":362}},{"id":"w-staff-67","cat":"weapon","base":"Staff","level":67,"race":"belcor","name":"Advanced Saint Staff","icon":237,"iconCat":"weapon","oreA":{"name":"Crotalian","icon":16,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"oreB":{"name":"Baytalrous","icon":11,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Staff","C":"Strong Advanced Saint Staff [Type C]","D":"Advanced Saint Staff [Rare D]"},"recipeIcons":{"B":398,"C":399,"D":400}},{"id":"w-staff-70","cat":"weapon","base":"Staff","level":70,"race":"belcor","name":"Patron Staff","icon":271,"iconCat":"weapon","oreA":{"name":"Crotalian","icon":16,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"oreB":{"name":"Baytalrous","icon":11,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Staff","C":"Strong Patron Staff [Type C]","D":"Patron Staff [Rare D]"},"recipeIcons":{"B":442,"C":443,"D":444}},{"id":"w-lance-65","cat":"weapon","base":"Lance","level":65,"race":"all","name":"Saint Lance","icon":232,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Lance [Rare B]","D":"Saint Lance [Rare D]"},"recipeIcons":{"B":364,"D":365}},{"id":"w-lance-67","cat":"weapon","base":"Lance","level":67,"race":"all","name":"Advanced Saint Lance","icon":232,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Lance","C":"Strong Advanced Saint Lance [Type C]","D":"Advanced Saint Lance [Rare D]"},"recipeIcons":{"B":402,"C":403,"D":404}},{"id":"w-lance-70","cat":"weapon","base":"Lance","level":70,"race":"all","name":"Patron Lance","icon":266,"iconCat":"weapon","oreA":{"name":"Newtalian","icon":20,"color":"Black","raw":{"1":15,"2":14,"3":13}},"oreB":{"name":"Protalrous","icon":15,"color":"Black","raw":{"1":15,"2":14,"3":13}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Lance","C":"Strong Patron Lance [Type C]","D":"Patron Lance [Rare D]"},"recipeIcons":{"B":446,"C":447,"D":448}},{"id":"w-siege-bow-65","cat":"weapon","base":"Siege Bow","level":65,"race":"all","name":"Saint Siege Bow","icon":233,"iconCat":"weapon","oreA":{"name":"Setalian","icon":19,"color":"Green","raw":{"1":12,"2":11,"3":10}},"oreB":{"name":"Dutalrous","icon":14,"color":"Green","raw":{"1":12,"2":11,"3":10}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Siege Bow [Rare B]","D":"Saint Siege Bow [Rare D]"},"recipeIcons":{"B":367,"D":368}},{"id":"w-siege-bow-67","cat":"weapon","base":"Siege Bow","level":67,"race":"all","name":"Advanced Saint Siege Bow","icon":233,"iconCat":"weapon","oreA":{"name":"Setalian","icon":19,"color":"Green","raw":{"1":12,"2":11,"3":10}},"oreB":{"name":"Dutalrous","icon":14,"color":"Green","raw":{"1":12,"2":11,"3":10}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Siege Bow","C":"Strong Advanced Saint Siege Bow [Type C]","D":"Advanced Saint Siege Bow [Rare D]"},"recipeIcons":{"B":406,"C":407,"D":408}},{"id":"w-siege-bow-70","cat":"weapon","base":"Siege Bow","level":70,"race":"all","name":"Patron Siege Bow","icon":267,"iconCat":"weapon","oreA":{"name":"Setalian","icon":19,"color":"Green","raw":{"1":12,"2":11,"3":10}},"oreB":{"name":"Dutalrous","icon":14,"color":"Green","raw":{"1":12,"2":11,"3":10}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Siege Bow","C":"Strong Patron Siege Bow [Type C]","D":"Patron Siege Bow [Rare D]"},"recipeIcons":{"B":450,"C":451,"D":452}},{"id":"w-gatling-65","cat":"weapon","base":"Gatling","level":65,"race":"all","name":"Saint Gettling","icon":234,"iconCat":"weapon","oreA":{"name":"Motalian","icon":17,"color":"Red","raw":{"1":6,"2":5,"3":4}},"oreB":{"name":"Niotalrous","icon":12,"color":"Red","raw":{"1":6,"2":5,"3":4}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Gettling [Rare B]","D":"Saint Gatling [Rare D]"},"recipeIcons":{"B":370,"D":371}},{"id":"w-gatling-67","cat":"weapon","base":"Gatling","level":67,"race":"all","name":"Advanced Saint Gatling","icon":234,"iconCat":"weapon","oreA":{"name":"Motalian","icon":17,"color":"Red","raw":{"1":6,"2":5,"3":4}},"oreB":{"name":"Niotalrous","icon":12,"color":"Red","raw":{"1":6,"2":5,"3":4}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Gatling","C":"Strong Advanced Saint Gatling [Type C]","D":"Advanced Saint Gatling [Rare D]"},"recipeIcons":{"B":410,"C":411,"D":412}},{"id":"w-gatling-70","cat":"weapon","base":"Gatling","level":70,"race":"all","name":"Patron Gatling","icon":268,"iconCat":"weapon","oreA":{"name":"Motalian","icon":17,"color":"Red","raw":{"1":6,"2":5,"3":4}},"oreB":{"name":"Niotalrous","icon":12,"color":"Red","raw":{"1":6,"2":5,"3":4}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Gatling","C":"Strong Patron Gatling [Type C]","D":"Patron Gatling [Rare D]"},"recipeIcons":{"B":454,"C":455,"D":456}},{"id":"w-flame-launcher-65","cat":"weapon","base":"Flame Launcher","level":65,"race":"acc","name":"Saint Frame Launcher","icon":235,"iconCat":"weapon","oreA":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Frame Launcher [Rare B]","D":"Saint Flame Launcher [Rare D]"},"recipeIcons":{"B":373,"D":374}},{"id":"w-flame-launcher-67","cat":"weapon","base":"Flame Launcher","level":67,"race":"acc","name":"Advanced Saint Flame Launcher","icon":235,"iconCat":"weapon","oreA":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Flame Launcher","C":"Strong Advanced Saint Flame Launcher [Type C]","D":"Advanced Saint Flame Launcher [Rare D]"},"recipeIcons":{"B":414,"C":415,"D":416}},{"id":"w-flame-launcher-70","cat":"weapon","base":"Flame Launcher","level":70,"race":"acc","name":"Patron Flame Launcher","icon":269,"iconCat":"weapon","oreA":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Flame Launcher","C":"Strong Patron Flame Launcher [Type C]","D":"Patron Flame Launcher [Rare D]"},"recipeIcons":{"B":458,"C":459,"D":460}},{"id":"w-grenade-launcher-65","cat":"weapon","base":"Grenade Launcher","level":65,"race":"acc","name":"Saint Granade Launcher","icon":238,"iconCat":"weapon","oreA":{"name":"Crotalian","icon":16,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"oreB":{"name":"Baytalrous","icon":11,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Saint Granade Launcher [Rare B]","D":"Saint Granade Launcher [Rare D]"},"recipeIcons":{"B":376,"D":377}},{"id":"w-grenade-launcher-67","cat":"weapon","base":"Grenade Launcher","level":67,"race":"acc","name":"Advanced Saint Grenade Launcher","icon":238,"iconCat":"weapon","oreA":{"name":"Crotalian","icon":16,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"oreB":{"name":"Baytalrous","icon":11,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Grenade Launcher","C":"Strong Advanced Saint Grenade Launcher [Type C]","D":"Advanced Saint Grenade Launcher [Rare D]"},"recipeIcons":{"B":418,"C":419,"D":420}},{"id":"w-grenade-launcher-70","cat":"weapon","base":"Grenade Launcher","level":70,"race":"acc","name":"Patron Grenade Launcher","icon":272,"iconCat":"weapon","oreA":{"name":"Crotalian","icon":16,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"oreB":{"name":"Baytalrous","icon":11,"color":"Blue","raw":{"1":3,"2":2,"3":1}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Grenade Launcher","C":"Strong Patron Grenade Launcher [Type C]","D":"Patron Grenade Launcher [Rare D]"},"recipeIcons":{"B":462,"C":463,"D":464}},{"id":"w-wing-65","cat":"weapon","base":"Wing","level":65,"race":"all","name":"Saint Wing","icon":236,"iconCat":"weapon","oreA":{"name":"Setalian","icon":19,"color":"Green","raw":{"1":12,"2":11,"3":10}},"oreB":{"name":"Dutalrous","icon":14,"color":"Green","raw":{"1":12,"2":11,"3":10}},"mat":{"flawless":150,"mec":14,"ore":150,"fee":2500000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Intense Saint Wing","D":"Saint Wing [Rare D]"},"recipeIcons":{"B":379,"D":380}},{"id":"w-wing-67","cat":"weapon","base":"Wing","level":67,"race":"all","name":"Advanced Saint Wing","icon":236,"iconCat":"weapon","oreA":{"name":"Setalian","icon":19,"color":"Green","raw":{"1":12,"2":11,"3":10}},"oreB":{"name":"Dutalrous","icon":14,"color":"Green","raw":{"1":12,"2":11,"3":10}},"mat":{"flawless":200,"mec":21,"ore":200,"fee":3000000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Saint Wing","C":"Strong Advanced Saint Wing [Type C]","D":"Advanced Saint Wing [Rare D]"},"recipeIcons":{"B":422,"C":423,"D":424}},{"id":"w-wing-70","cat":"weapon","base":"Wing","level":70,"race":"all","name":"Patron Wing","icon":270,"iconCat":"weapon","oreA":{"name":"Setalian","icon":19,"color":"Green","raw":{"1":12,"2":11,"3":10}},"oreB":{"name":"Dutalrous","icon":14,"color":"Green","raw":{"1":12,"2":11,"3":10}},"mat":{"flawless":250,"mec":35,"ore":250,"fee":3500000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Wing","C":"Strong Patron Wing [Type C]","D":"Patron Wing [Rare D]"},"recipeIcons":{"B":466,"C":467,"D":468}},{"id":"s-acc-65","cat":"shield","base":"Sirius Protector","level":65,"race":"acc","name":"Sirius Protector","icon":47,"iconCat":"shield","oreA":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":75,"mec":7,"ore":150,"fee":1300000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Sirius Protector [Rare B]","D":"Sirius Protector [Rare D]"},"recipeIcons":{"B":492,"D":493}},{"id":"s-acc-67","cat":"shield","base":"Advanced Sirius Protector","level":67,"race":"acc","name":"Advanced Sirius Protector","icon":47,"iconCat":"shield","oreA":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":100,"mec":11,"ore":200,"fee":1500000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Sirius Protector","C":"Solid Advanced Sirius Protector [Type C]","D":"Advanced Procyon Shield [Rare D]"},"recipeIcons":{"B":495,"C":496,"D":497}},{"id":"s-acc-70","cat":"shield","base":"Patron Sirius Protector","level":70,"race":"acc","name":"Patron Sirius Protector","icon":47,"iconCat":"shield","oreA":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":125,"mec":18,"ore":250,"fee":1800000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Sirius Protector","C":"Solid Patron Sirius Protector [Type C]","D":"Patron Procyon Shield [Rare D]"},"recipeIcons":{"B":499,"C":500,"D":501}},{"id":"s-belcor-65","cat":"shield","base":"Prokion Shield","level":65,"race":"belcor","name":"Prokion Shield","icon":48,"iconCat":"shield","oreA":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":75,"mec":7,"ore":150,"fee":1300000000},"chances":{"ore":{"B":20,"D":1,"fail":79},"recipe":{"B":40,"D":8}},"results":{"B":"Prokion Shield [Rare B]","D":"Procyon Shield [Rare D]"},"recipeIcons":{"B":503,"D":504}},{"id":"s-belcor-67","cat":"shield","base":"Advanced Procyon Shield","level":67,"race":"belcor","name":"Advanced Procyon Shield","icon":48,"iconCat":"shield","oreA":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":100,"mec":11,"ore":200,"fee":1500000000},"chances":{"ore":{"B":14,"C":5.5,"D":0.5,"fail":80},"recipe":{"B":30,"C":15,"D":5}},"results":{"B":"Intense Advanced Procyon Shield","C":"Solid Advanced Sirus Protector [Type C]","D":"Advanced Procyon Shield [Rare D]"},"recipeIcons":{"B":506,"C":507,"D":508}},{"id":"s-belcor-70","cat":"shield","base":"Patron Procyon Shield","level":70,"race":"belcor","name":"Patron Procyon Shield","icon":48,"iconCat":"shield","oreA":{"name":"Teitalrous","icon":13,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"oreB":{"name":"Tutalian","icon":18,"color":"Yellow","raw":{"1":9,"2":8,"3":7}},"mat":{"flawless":125,"mec":18,"ore":250,"fee":1800000000},"chances":{"ore":{"B":10,"C":4.8,"D":0.2,"fail":85},"recipe":{"B":20,"C":10,"D":3}},"results":{"B":"Intense Patron Procyon Shield","C":"Solid Patron Sirus Protector [Type C]","D":"Patron Procyon Shield [Rare D]"},"recipeIcons":{"B":510,"C":511,"D":512}}];
+
+  var root = document.getElementById("nvm-combine");
+  if (!root) return;
+  var grid = root.querySelector("#nvm-combine-grid");
+  var meta = root.querySelector("#nvm-combine-meta");
+  var empty = root.querySelector("#nvm-combine-empty");
+  var search = root.querySelector("#nvm-combine-search");
+  var levelSel = root.querySelector("#nvm-combine-level");
+  var raceSel = root.querySelector("#nvm-combine-race");
+  var pills = root.querySelectorAll("[data-nvm-combine-cat]");
+  var modal = root.querySelector("#nvm-combine-modal");
+  var modalBody = root.querySelector("#nvm-combine-modal-body");
+  var modalClose = root.querySelector("#nvm-combine-modal-close");
+
+  var state = { cat: "all", q: "", level: "all", race: "all" };
+
+  var RACE_LABEL = { all: "All Race", acc: "Accretia", belcor: "Bellato / Cora" };
+  var CAT_LABEL = { weapon: "Weapon", shield: "Shield" };
+
+  function raceMatches(c, race) {
+    if (race === "all") return true;
+    if (c.race === "all") return true;
+    if (race === "belcor") return c.race === "belcor";
+    return c.race === race;
+  }
+  function visible(c) {
+    if (state.cat !== "all" && c.cat !== state.cat) return false;
+    if (state.level !== "all" && String(c.level) !== state.level) return false;
+    if (!raceMatches(c, state.race)) return false;
+    if (state.q) {
+      var hay = (c.name + " " + c.base + " " + c.cat + " level " + c.level + " " + RACE_LABEL[c.race]).toLowerCase();
+      if (hay.indexOf(state.q) === -1) return false;
+    }
+    return true;
+  }
+
+  function cardHtml(c) {
+    return '<article class="nvm-combine__card" data-id="' + c.id + '" tabindex="0" role="button" aria-label="' + c.name + ' combination">'
+      + '<span class="nvm-combine__badge">' + CAT_LABEL[c.cat] + '</span>'
+      + '<img class="nvm-combine__card-img" src="' + iconUrl(c.iconCat, c.icon) + '" alt="' + c.name + '" loading="lazy" width="66" height="66">'
+      + '<span class="nvm-combine__card-name">' + c.name + '</span>'
+      + '<span class="nvm-combine__card-tags"><span class="nvm-combine__lv">Lv. ' + c.level + '</span><span class="nvm-combine__race">' + RACE_LABEL[c.race] + '</span></span>'
+      + '</article>';
+  }
+
+  function render() {
+    var list = COMBOS.filter(visible);
+    grid.innerHTML = list.map(cardHtml).join("");
+    meta.textContent = list.length + (list.length === 1 ? " combination" : " combinations") + " found — click an item to view details";
+    empty.hidden = list.length > 0;
+  }
+
+  /* ---------- modal ---------- */
+  var GRADE_CLASS = { B: "nvm-combine__grade-b", C: "nvm-combine__grade-c", D: "nvm-combine__grade-d" };
+
+  function slotHtml(img, qty, name, src) {
+    return '<div class="nvm-combine__slot"><img src="' + img + '" alt="" width="42" height="42" loading="lazy">'
+      + '<span class="nvm-combine__slot-qty">×' + qty + '</span>'
+      + '<span class="nvm-combine__slot-name">' + name + '</span>'
+      + (src ? '<span class="nvm-combine__slot-src">' + src + '</span>' : "") + '</div>';
+  }
+  function oreSourceHtml(ore) {
+    var c = ore.color;
+    var r = ore.raw;
+    return ore.name + ' — obtained from Processing ' + c + ' Ore +1 / +2 / +3'
+      + ' <span class="nvm-combine__mini-ores">'
+      + '<img src="' + iconUrl("ore", r["1"]) + '" alt="' + c + ' Ore +1" title="' + c + ' Ore +1" width="24" height="24" loading="lazy">'
+      + '<img src="' + iconUrl("ore", r["2"]) + '" alt="' + c + ' Ore +2" title="' + c + ' Ore +2" width="24" height="24" loading="lazy">'
+      + '<img src="' + iconUrl("ore", r["3"]) + '" alt="' + c + ' Ore +3" title="' + c + ' Ore +3" width="24" height="24" loading="lazy">'
+      + '</span>';
+  }
+
+  function detailHtml(c, mode) {
+    /* mode: "ore" | "B" | "C" | "D" */
+    var isRecipe = mode !== "ore";
+    var grade = isRecipe ? mode : null;
+    var m = c.mat;
+    var slots = [];
+    slots.push(slotHtml(iconUrl(c.iconCat, c.icon), 1, c.name, c.cat === "weapon"
+      ? "Obtained from Random Normal Weapon Box Level 65-70"
+      : "Obtained from its normal Shield source"));
+    slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Obtained from Monster Drop"));
+    slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", "Obtained from Cash Shop"));
+    slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA)));
+    if (isRecipe) {
+      var rn = "Lv." + c.level + " Type " + grade + " " + (c.cat === "weapon" ? "Weapon" : "Shield") + " Recipe";
+      slots.push(slotHtml(iconUrl("resource", c.recipeIcons[grade]), 1, rn, "Obtained from Gacha Box"));
+    } else {
+      slots.push(slotHtml(iconUrl("resource", c.oreB.icon), m.ore, c.oreB.name, oreSourceHtml(c.oreB)));
+    }
+
+    var ch = isRecipe ? c.chances.recipe : c.chances.ore;
+    var chanceLine = "";
+    if (isRecipe) {
+      chanceLine = Object.keys(ch).map(function (g) { return "Grade " + g + ": " + ch[g] + "%"; }).join(" &nbsp;•&nbsp; ");
+    } else {
+      var parts = [];
+      if (ch.B !== undefined) parts.push("Grade B: " + ch.B + "%");
+      if (ch.C !== undefined) parts.push("Grade C: " + ch.C + "%");
+      if (ch.D !== undefined) parts.push("Grade D: " + ch.D + "%");
+      parts.push("Fail: " + ch.fail + "%");
+      chanceLine = parts.join(" &nbsp;•&nbsp; ");
+    }
+
+    var results = [];
+    var grades = isRecipe ? [grade] : Object.keys(c.results);
+    grades.forEach(function (g) {
+      results.push('<div class="nvm-combine__result ' + GRADE_CLASS[g] + '"><img src="' + iconUrl(c.iconCat, c.icon) + '" alt="" width="42" height="42" loading="lazy"><div><span class="nvm-combine__result-grade">Grade ' + g + '</span><span class="nvm-combine__result-name">' + c.results[g] + '</span><span class="nvm-combine__result-note">+0, 7 Slots</span></div></div>');
+    });
+    if (!isRecipe) {
+      results.push('<div class="nvm-combine__result nvm-combine__result--fail"><div><span class="nvm-combine__result-grade">Fail</span><span class="nvm-combine__result-name">Keeps the input enhancement &amp; slots</span><span class="nvm-combine__result-note">The Normal item is returned as-is.</span></div></div>');
+    }
+
+    var tabs = ['<button type="button" class="nvm-combine__tab' + (mode === "ore" ? " is-active" : "") + '" data-mode="ore">With Ore</button>'];
+    ["B", "C", "D"].forEach(function (g) {
+      if (c.results[g]) {
+        tabs.push('<button type="button" class="nvm-combine__tab' + (mode === g ? " is-active" : "") + '" data-mode="' + g + '">Recipe ' + g + '</button>');
+      }
+    });
+
+    return '<div class="nvm-combine__modal-head">'
+      + '<img src="' + iconUrl(c.iconCat, c.icon) + '" alt="' + c.name + '" width="64" height="64">'
+      + '<div><h3>' + c.name + '</h3><p>' + CAT_LABEL[c.cat] + ' Combination — Level ' + c.level + '</p>'
+      + '<p class="nvm-combine__modal-race">' + RACE_LABEL[c.race] + '</p></div></div>'
+      + '<div class="nvm-combine__tabs" role="tablist">' + tabs.join("") + '</div>'
+      + '<div class="nvm-combine__modal-cols"><div class="nvm-combine__mats"><h4>Material Needed</h4><div class="nvm-combine__slots">' + slots.join("") + '</div></div>'
+      + '<div class="nvm-combine__side"><h4>Combination Fee</h4><p class="nvm-combine__fee">' + money(m.fee) + ' Money</p>'
+      + '<h4>Combination Chance</h4><p class="nvm-combine__chance">' + chanceLine + '</p>'
+      + '<h4>Combination Result</h4><div class="nvm-combine__results">' + results.join("") + '</div>'
+      + '<p class="nvm-combine__hint">Fail: keeps the input enhancement &amp; slots. • Success B/C/D: +0, 7 Slots.</p></div></div>';
+  }
+
+  var current = null, currentMode = "ore";
+  function openModal(id) {
+    var c = null;
+    for (var i = 0; i < COMBOS.length; i++) if (COMBOS[i].id === id) { c = COMBOS[i]; break; }
+    if (!c) return;
+    current = c; currentMode = "ore";
+    modalBody.innerHTML = detailHtml(c, "ore");
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+  function closeModal() {
+    modal.hidden = true;
+    document.body.style.overflow = "";
+    current = null;
+  }
+
+  grid.addEventListener("click", function (e) {
+    var card = e.target.closest(".nvm-combine__card");
+    if (card) openModal(card.getAttribute("data-id"));
+  });
+  grid.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" || e.key === " ") {
+      var card = e.target.closest(".nvm-combine__card");
+      if (card) { e.preventDefault(); openModal(card.getAttribute("data-id")); }
+    }
+  });
+  modalBody.addEventListener("click", function (e) {
+    var tab = e.target.closest(".nvm-combine__tab");
+    if (tab && current) {
+      currentMode = tab.getAttribute("data-mode");
+      modalBody.innerHTML = detailHtml(current, currentMode);
+    }
+  });
+  modalClose.addEventListener("click", closeModal);
+  modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) closeModal(); });
+
+  pills.forEach(function (p) {
+    p.addEventListener("click", function () {
+      pills.forEach(function (x) { x.classList.remove("is-active"); });
+      p.classList.add("is-active");
+      state.cat = p.getAttribute("data-nvm-combine-cat");
+      render();
+    });
+  });
+  search.addEventListener("input", function () { state.q = search.value.trim().toLowerCase(); render(); });
+  levelSel.addEventListener("change", function () { state.level = levelSel.value; render(); });
+  raceSel.addEventListener("change", function () { state.race = raceSel.value; render(); });
+
+  render();
+})();

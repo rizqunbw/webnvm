@@ -1,0 +1,43 @@
+<!-- RF NEVERMIND — Combine Guide loader (public/combine/loader.html)
+     CKEditor bootstrap. Install its contents in CKEditor ONCE; it automatically
+     retrieves combine.html, combine.css and combine.js from GitHub.
+     It pins the latest commit (via the GitHub API) so edits go live without
+     re-pasting, and falls back to the main branch when the API is unreachable.
+     Edit only combine.html / combine.css / combine.js for content changes. -->
+<div id="nvm-combine-loader">Loading Combination Guide…</div>
+<script>
+(function () {
+  var REPO = "rizqunbw/webnvm";
+  var BASE = "https://raw.githubusercontent.com/" + REPO + "/";
+  var API = "https://api.github.com/repos/" + REPO + "/commits?path=public/combine&per_page=1";
+  var slot = document.getElementById("nvm-combine-loader");
+  if (!slot) return;
+
+  function load(ref) {
+    var css = BASE + ref + "/public/combine/combine.css";
+    var html = BASE + ref + "/public/combine/combine.html";
+    var js = BASE + ref + "/public/combine/combine.js";
+    fetch(html).then(function (r) { if (!r.ok) throw new Error("combine.html " + r.status); return r.text(); })
+      .then(function (text) {
+        var link = document.createElement("link");
+        link.rel = "stylesheet"; link.href = css;
+        document.head.appendChild(link);
+        slot.outerHTML = text;
+        var s = document.createElement("script");
+        s.src = js; s.defer = true;
+        document.body.appendChild(s);
+      })
+      .catch(function (err) {
+        slot.textContent = "Combination Guide failed to load. Please refresh the page.";
+        if (window.console) console.error("[nvm-combine]", err);
+      });
+  }
+
+  fetch(API).then(function (r) { return r.json(); })
+    .then(function (arr) {
+      var sha = (arr && arr[0] && arr[0].sha) || "main";
+      load(sha);
+    })
+    .catch(function () { load("main"); });
+})();
+</script>
