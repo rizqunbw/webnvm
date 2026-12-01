@@ -46,7 +46,7 @@ Name rules (exact, typos kept — they are the real in-game names): Lv 65 "Saint
 
 **Slots (5):** (1) Normal item ×1 — weapon: "Random Normal Weapon Box Level 65-70"; shield: "its normal Shield source". (2) Flawless Metallic Crystal — Monster Drop. (3) Mega Energy Core — Cash Shop. (4) Ore A. (5) Ore B in With Ore mode, or "Lv.{level} Type {B|C|D} Weapon/Shield Recipe" ×1 from Gacha Box in Recipe mode.
 
-The Mega Energy Core slot shows the in-game Cash Shop button (`public/combine/cash-shop.png`, from `common-2-27.dds` in `F:\Edit RF\spr\commonCCR`) instead of the item icon (resource 347).
+The Mega Energy Core slot keeps its item icon (resource 347); the "Obtained from Cash Shop" source text is replaced by the in-game Cash Shop button (`public/combine/cash-shop.png`, from `common-2-27.dds` in `F:\Edit RF\spr\commonCCR`).
 
 **Chances (same for weapons and shields at a level):** Lv 65 With Ore — B 20%, D 1%, Fail 79%. Recipe — B 40%, D 8%. No C. Lv 67 With Ore — B 14%, C 5.5%, D 0.5%, Fail 80%. Recipe — B 30%, C 15%, D 5%. Lv 70 With Ore — B 10%, C 4.8%, D 0.2%, Fail 85%. Recipe — B 20%, C 10%, D 3%.
 
