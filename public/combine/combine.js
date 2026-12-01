@@ -51,7 +51,9 @@
   "use strict";
   var ICON_BASE = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/icons/";
   var FLAWLESS_ICON = 346; /* Flawless Metallic Crystal (resource) */
-  var MEC_ICON = 347;      /* Mega Energy Core (resource) */
+  /* Mega Energy Core is "Obtained from Cash Shop": show the in-game Cash Shop
+     button (common-2-27.dds, F:\Edit RF\spr\commonCCR) instead of the item icon. */
+  var CASH_SHOP_IMG = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/combine/cash-shop.png";
 
   function iconUrl(cat, n) {
     return ICON_BASE + cat + "/" + n + ".png";
@@ -137,8 +139,8 @@
   /* ---------- modal ---------- */
   var GRADE_CLASS = { B: "nvm-combine__grade-b", C: "nvm-combine__grade-c", D: "nvm-combine__grade-d" };
 
-  function slotHtml(img, qty, name, src) {
-    return '<div class="nvm-combine__slot"><img src="' + img + '" alt="" width="42" height="42" loading="lazy">'
+  function slotHtml(img, qty, name, src, imgCls) {
+    return '<div class="nvm-combine__slot"><img src="' + img + '" alt="" width="42" height="42" loading="lazy"' + (imgCls ? ' class="' + imgCls + '"' : "") + '>'
       + '<span class="nvm-combine__slot-qty">×' + qty + '</span>'
       + '<span class="nvm-combine__slot-name">' + name + '</span>'
       + (src ? '<span class="nvm-combine__slot-src">' + src + '</span>' : "") + '</div>';
@@ -162,7 +164,7 @@
     var slots = [];
     slots.push(slotHtml(iconUrl(c.iconCat, c.icon), 1, c.name, normalSourceHtml(c)));
     slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Obtained from Monster Drop"));
-    slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", "Obtained from Cash Shop"));
+    slots.push(slotHtml(CASH_SHOP_IMG, m.mec, "Mega Energy Core", "Obtained from Cash Shop", "nvm-combine__slot-img--wide"));
     slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA)));
     if (isRecipe) {
       var rn = "Lv. " + c.level + " Type " + grade + " " + RECIPE_WORD[c.cat] + " Recipe";
