@@ -11,6 +11,10 @@
    - ore icons (raw colored ores for the Processing source lines):
      Black +1/+2/+3 = 15/14/13, Blue = 3/2/1, Green = 12/11/10,
      Red = 6/5/4, Yellow = 9/8/7.
+   - raw ore comes from Mining, or from a Random Ore Box (BoxItem.xlsx,
+     icon 680: one random raw ore of Blue/Red/Yellow/Green/Black +1/+2/+3,
+     250 pcs) sold by the NPC "Ore" in every race HQ (StoreList:
+     NeutralA/B/C = Accretia/Bellato/Cora HQ).
    DATA SOURCE (2026-11-28): live CombineTable2.xlsx
    (Database/gu_in/ItemCombine.edf), links resolved via the link table,
    names + icons resolved from WeaponItem.xlsx / ResourceItem.xlsx.
@@ -52,6 +56,7 @@
   var ICON_BASE = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/icons/";
   var FLAWLESS_ICON = 346; /* Flawless Metallic Crystal (resource) */
   var MEC_ICON = 347;      /* Mega Energy Core (resource) */
+  var ORE_BOX_ICON = 680;  /* Random Ore Box (box) — sold by NPC "Ore" in race HQ */
   /* The "Obtained from Cash Shop" source text is shown as the in-game Cash Shop
      button (common-2-27.dds, F:\Edit RF\spr\commonCCR) instead of text. */
   var CASH_SHOP_IMG = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/combine/cash-shop.png";
@@ -154,7 +159,8 @@
       + '<img src="' + iconUrl("ore", r["1"]) + '" alt="' + c + ' Ore +1" title="' + c + ' Ore +1" width="24" height="24" loading="lazy">'
       + '<img src="' + iconUrl("ore", r["2"]) + '" alt="' + c + ' Ore +2" title="' + c + ' Ore +2" width="24" height="24" loading="lazy">'
       + '<img src="' + iconUrl("ore", r["3"]) + '" alt="' + c + ' Ore +3" title="' + c + ' Ore +3" width="24" height="24" loading="lazy">'
-      + '</span>';
+      + '</span>'
+      + '<br>Raw ore comes from Mining, or from a <img src="' + iconUrl("box", ORE_BOX_ICON) + '" alt="Random Ore Box" title="Random Ore Box" class="nvm-combine__ore-box" width="24" height="24" loading="lazy"> Random Ore Box sold by NPC Ore in your race HQ';
   }
 
   function detailHtml(c, mode) {

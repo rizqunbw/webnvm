@@ -44,9 +44,11 @@ Name rules (exact, typos kept — they are the real in-game names): Lv 65 "Saint
 
 **Shields:** Lv 65 — Flawless ×75, MEC ×7, Teitalrous ×150, Tutalian ×150, fee 1,300,000,000. Lv 67 — ×100 / ×11 / ×200 / ×200, fee 1,500,000,000. Lv 70 — ×125 / ×18 / ×250 / ×250, fee 1,800,000,000.
 
-**Slots (5):** (1) Normal item ×1 — weapon: "Random Normal Weapon Box Level 65-70"; shield: "its normal Shield source". (2) Flawless Metallic Crystal — Monster Drop. (3) Mega Energy Core — Cash Shop. (4) Ore A. (5) Ore B in With Ore mode, or "Lv.{level} Type {B|C|D} Weapon/Shield Recipe" ×1 from Gacha Box in Recipe mode.
+**Slots (5):** (1) Normal item ×1 — weapon: "Random Normal Weapon Box Level 65-70"; shield: "its normal Shield source". (2) Flawless Metallic Crystal — Monster Drop. (3) Mega Energy Core — "Can be bought at the" + Cash Shop button image. (4) Ore A — processed ore from Processing raw ore (+1/+2/+3); raw ore from Mining or Random Ore Box (box icon 680) sold by NPC Ore in your race HQ. (5) Ore B in With Ore mode, or "Lv.{level} Type {B|C|D} Weapon/Shield Recipe" ×1 from Gacha Box in Recipe mode.
 
 The Mega Energy Core slot keeps its item icon (resource 347); the "Obtained from Cash Shop" source text is replaced by the in-game Cash Shop button (`public/combine/cash-shop.png`, from `common-2-27.dds` in `F:\Edit RF\spr\commonCCR`).
+
+The ore slots show the processed ore's source: Processing raw ore (+1/+2/+3) of its color. Raw ore comes from Mining, or from a Random Ore Box (BoxItem.xlsx, icon 680 — one random raw ore of Blue/Red/Yellow/Green/Black +1/+2/+3, 250 pcs) sold by the NPC "Ore" in every race HQ (StoreList: NeutralA/B/C = Accretia/Bellato/Cora HQ).
 
 **Chances (same for weapons and shields at a level):** Lv 65 With Ore — B 20%, D 1%, Fail 79%. Recipe — B 40%, D 8%. No C. Lv 67 With Ore — B 14%, C 5.5%, D 0.5%, Fail 80%. Recipe — B 30%, C 15%, D 5%. Lv 70 With Ore — B 10%, C 4.8%, D 0.2%, Fail 85%. Recipe — B 20%, C 10%, D 3%.
 
