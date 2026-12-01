@@ -15,6 +15,9 @@
      icon 680: one random raw ore of Blue/Red/Yellow/Green/Black +1/+2/+3,
      250 pcs) sold by the NPC "Ore" in every race HQ (StoreList:
      NeutralA/B/C = Accretia/Bellato/Cora HQ).
+   - Flawless Metallic Crystal drops only from Prince Hellar (ItemLooting +
+     MonsterCharacter), which spawns in Sette (also a Daily Quest target:
+     150x Glasher + Flow + Prince Hellar).
    DATA SOURCE (2026-11-28): live CombineTable2.xlsx
    (Database/gu_in/ItemCombine.edf), links resolved via the link table,
    names + icons resolved from WeaponItem.xlsx / ResourceItem.xlsx.
@@ -170,7 +173,7 @@
     var m = c.mat;
     var slots = [];
     slots.push(slotHtml(iconUrl(c.iconCat, c.icon), 1, c.name, normalSourceHtml(c)));
-    slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Obtained from Monster Drop"));
+    slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Dropped by Prince Hellar in Sette"));
     slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", 'Can be bought at the <img src="' + CASH_SHOP_IMG + '" alt="Cash Shop" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy">'));
     slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA)));
     if (isRecipe) {
