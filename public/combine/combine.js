@@ -165,7 +165,7 @@
     var slots = [];
     slots.push(slotHtml(iconUrl(c.iconCat, c.icon), 1, c.name, normalSourceHtml(c)));
     slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Obtained from Monster Drop"));
-    slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", '<img src="' + CASH_SHOP_IMG + '" alt="Cash Shop" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy">'));
+    slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", '<img src="' + CASH_SHOP_IMG + '" alt="Cash Shop" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy"> Can be bought at the Cash Shop'));
     slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA)));
     if (isRecipe) {
       var rn = "Lv. " + c.level + " Type " + grade + " " + RECIPE_WORD[c.cat] + " Recipe";
