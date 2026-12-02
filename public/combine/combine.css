@@ -71,9 +71,32 @@
 #nvm-combine-modal .nvm-combine__modal-head p { margin: 4px 0 0; color: #b2c0ce; font-size: 14px; }
 #nvm-combine-modal .nvm-combine__modal-race { color: #72e5f3 !important; font-weight: 600; }
 #nvm-combine-modal .nvm-combine__tabs { display: flex; gap: 8px; flex-wrap: wrap; padding: 16px 22px 0; }
-#nvm-combine-modal .nvm-combine__tab { background: #152434; border: 1px solid #2a3a4c; color: #b2c0ce; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; cursor: pointer; }
-#nvm-combine-modal .nvm-combine__tab:hover { border-color: #72e5f3; color: #fff; }
-#nvm-combine-modal .nvm-combine__tab.is-active { background: #72e5f3; border-color: #72e5f3; color: #061012; }
+/* Tabs: grade-coloured outer stroke + travelling glow, like the Premium
+   Service groups on the Donate List (donatelist.css: conic-gradient border
+   + --nvm-border-angle spin). Owner 2026-12-02 18:39: "outer nya kasih stroke
+   dong sesuai warna grade nya biar player ngeh gitu kalo bisa di klik" — the
+   stroke colour is the tab's grade (With Ore = Normal #C8D9FF, Recipe B =
+   Rare B #FFFF80, Recipe C = Type C #FC9D07, Recipe D = Rare D #0099FF, the
+   same grade colours as the result rows). Inactive tabs spin the bright arc
+   around the border (the "click me" hint, like the donate page's closed
+   groups); the active tab is filled with its grade colour and holds a steady
+   border, so it reads as selected, not as another button. Fallbacks: a plain
+   grade-coloured border + dark fill are declared first, so a browser without
+   conic-gradient / color-mix / @property still shows a grade stroke. */
+@property --tab-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+#nvm-combine-modal .nvm-combine__tab[data-mode="ore"] { --tab-c: #C8D9FF; --tab-dim: rgba(200, 217, 255, .25); --tab-ink: #061012; }
+#nvm-combine-modal .nvm-combine__tab[data-mode="B"] { --tab-c: #FFFF80; --tab-dim: rgba(255, 255, 128, .25); --tab-ink: #061012; }
+#nvm-combine-modal .nvm-combine__tab[data-mode="C"] { --tab-c: #FC9D07; --tab-dim: rgba(252, 157, 7, .25); --tab-ink: #061012; }
+#nvm-combine-modal .nvm-combine__tab[data-mode="D"] { --tab-c: #0099FF; --tab-dim: rgba(0, 153, 255, .25); --tab-ink: #ffffff; }
+#nvm-combine-modal .nvm-combine__tab { --tab-angle: 0deg; background-color: #152434; border: 2px solid var(--tab-c); color: #b2c0ce; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; cursor: pointer; }
+@supports (background: conic-gradient(from 0deg, red 0deg, blue 360deg)) {
+  #nvm-combine-modal .nvm-combine__tab { background: linear-gradient(#152434, #152434) padding-box, conic-gradient(from var(--tab-angle), var(--tab-dim) 0deg, var(--tab-dim) 250deg, var(--tab-c) 290deg, #ffffff 320deg, var(--tab-dim) 360deg) border-box; border-color: transparent; }
+}
+#nvm-combine-modal .nvm-combine__tab:not(.is-active) { animation: nvm-combine-tab-spin 3s linear infinite; }
+@keyframes nvm-combine-tab-spin { to { --tab-angle: 360deg; } }
+#nvm-combine-modal .nvm-combine__tab:hover { color: #fff; box-shadow: 0 0 12px color-mix(in srgb, var(--tab-c) 55%, transparent); }
+#nvm-combine-modal .nvm-combine__tab.is-active { animation: none; background: var(--tab-c); border-color: var(--tab-c); color: var(--tab-ink); }
+@media (prefers-reduced-motion: reduce) { #nvm-combine-modal .nvm-combine__tab { animation: none !important; } }
 #nvm-combine-modal .nvm-combine__modal-cols { display: grid; grid-template-columns: 1.15fr .85fr; gap: 22px; padding: 18px 22px 22px; }
 #nvm-combine-modal .nvm-combine__mats h4, #nvm-combine-modal .nvm-combine__side h4 { margin: 0 0 12px; font-size: 12px; text-transform: uppercase; letter-spacing: 2px; color: #72e5f3; font-weight: 700; }
 #nvm-combine-modal .nvm-combine__slots { display: flex; flex-direction: column; gap: 10px; }
