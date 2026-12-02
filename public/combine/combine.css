@@ -115,7 +115,7 @@
   #nvm-combine .nvm-combine__grid { grid-template-columns: repeat(2, 1fr); }
   #nvm-combine .nvm-combine__title { font-size: 26px; }
 }
-/* ---------- hover tooltip (in-game style) + tap bottom sheet ---------- */
+/* ---------- hover tooltip (in-game style) ---------- */
 /* The tooltip element is appended to <body> by combine.js, so these rules
    are top-level (not under #nvm-combine). It mirrors the in-game tooltip:
    dark bg rgba(24,30,38), title color per grade from the data (REA FUN_005da000:
@@ -140,56 +140,19 @@
 .nvm-combine__tooltip .nvm-combine__tt-desc { color: #d1d1d1; }
 .nvm-combine__tooltip .nvm-combine__tt-feather { width: 14px; height: auto; vertical-align: middle; margin-right: 1px; }
 .nvm-combine__tooltip .nvm-combine__tt-action { width: 20px; height: 20px; vertical-align: middle; margin-right: 2px; }
-/* Preview frame: the item image itself is the affordance — a thin gold
-   gradient ring + soft glow around the icon, so players know the item can
-   be previewed. No magnifier badge (it was ugly and untappable on phones).
-   Desktop: hover lifts the icon and shows the tooltip. Touch: tapping the
-   icon — or the whole slot/result row — opens the tooltip as a bottom
-   sheet (see .nvm-combine__sheet). */
-.nvm-combine__img-wrap { position: relative; display: inline-block; cursor: pointer; border-radius: 10px; padding: 2px; background: linear-gradient(135deg, rgba(255, 209, 102, .85), rgba(255, 209, 102, .12) 45%, rgba(114, 229, 243, .45)); box-shadow: 0 0 0 1px rgba(0, 0, 0, .45), 0 0 12px rgba(255, 209, 102, .12); transition: transform .15s, box-shadow .15s; -webkit-tap-highlight-color: transparent; }
-.nvm-combine__img-wrap img { border-radius: 8px; }
-@media (hover: hover) {
-  .nvm-combine__img-wrap:hover { transform: translateY(-1px) scale(1.04); box-shadow: 0 0 0 1px rgba(0, 0, 0, .45), 0 0 18px rgba(255, 209, 102, .3); }
-}
+/* The item image itself is the affordance, with a SMALL magnifier badge in
+   its corner (owner 2026-12-02: back to the magnifier, but small — like it
+   was at the start, no design behind the icon). Desktop: hover shows the
+   tooltip. Touch: tapping the icon/badge shows the floating tooltip. */
+.nvm-combine__img-wrap { position: relative; display: inline-block; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.nvm-combine__preview-badge { position: absolute; right: -3px; bottom: -3px; width: 16px; height: 16px; border-radius: 50%; background: rgba(6, 18, 24, .88); border: 1px solid rgba(255, 255, 255, .4); color: #d7e6ef; display: flex; align-items: center; justify-content: center; pointer-events: auto; }
+.nvm-combine__preview-badge svg { display: block; }
 #nvm-combine .nvm-combine__card .nvm-combine__img-wrap { display: block; width: 72px; margin: 0 auto; }
 #nvm-combine-modal .nvm-combine__modal-head .nvm-combine__img-wrap { flex-shrink: 0; }
-/* Mini raw-ore icons inside a slot's source line stay frameless. */
-#nvm-combine-modal .nvm-combine__mini-ores .nvm-combine__img-wrap { padding: 0; background: none; box-shadow: none; border-radius: 0; }
-/* Hint line above the material list, so players know items are inspectable. */
-#nvm-combine-modal .nvm-combine__tap-hint { margin: 0; padding: 12px 22px 0; font-size: 12px; color: #7e93a6; }
-/* Whole slot / result rows are tappable on touch. */
-@media (hover: none) {
-  #nvm-combine-modal .nvm-combine__slot, #nvm-combine-modal .nvm-combine__result { cursor: pointer; }
-  #nvm-combine-modal .nvm-combine__slot:active, #nvm-combine-modal .nvm-combine__result:active { background: #0b1a1e; }
-}
-/* Bottom sheet: the in-game tooltip as a slide-up card on touch devices.
-   Sits above the modal (z 99999), so it works from the grid and from
-   inside an open modal alike. */
-.nvm-combine__sheet-backdrop { position: fixed; inset: 0; z-index: 100001; background: rgba(2, 6, 8, .62); backdrop-filter: blur(2px); opacity: 0; transition: opacity .2s; }
-.nvm-combine__sheet-backdrop[hidden] { display: none; }
-.nvm-combine__sheet-backdrop.is-open { opacity: 1; }
-.nvm-combine__sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 100002; background: #0d1a20; border-top: 2px solid #0099ff; border-radius: 18px 18px 0 0; box-shadow: 0 -12px 40px rgba(0, 0, 0, .6); padding: 18px 20px calc(20px + env(safe-area-inset-bottom, 0px)); max-height: 78vh; overflow-y: auto; transform: translateY(102%); transition: transform .25s ease; }
-.nvm-combine__sheet[hidden] { display: none; }
-.nvm-combine__sheet.is-open { transform: translateY(0); }
-.nvm-combine__sheet-handle { width: 40px; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, .25); margin: 2px auto 12px; }
-.nvm-combine__sheet-close { position: absolute; top: 12px; right: 14px; z-index: 2; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); color: #eaf2f8; font-size: 20px; line-height: 1; cursor: pointer; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; padding: 0; }
-.nvm-combine__sheet-close:hover { background: rgba(255, 255, 255, .16); }
-/* The tooltip HTML is reused inside the sheet: same rows, but static and
-   full-width instead of floating. */
-.nvm-combine__tooltip--sheet-body { position: relative; pointer-events: auto; width: auto; max-width: none; background: transparent; border: none; box-shadow: none; padding: 0; }
-.nvm-combine__tooltip--sheet-body .nvm-combine__tt-row { grid-template-columns: 104px 1fr; }
-/* The sheet shows the FULL tooltip, so give it air: roomier lines, a bigger
-   gap under the title, and space before the description (owner: the design
-   was too crowded — the detail itself was already right). */
-.nvm-combine__tooltip--sheet-body { line-height: 1.55; }
-.nvm-combine__tooltip--sheet-body .nvm-combine__tt-title { margin-bottom: 12px; }
-.nvm-combine__tooltip--sheet-body .nvm-combine__tt-desc { margin-top: 8px; }
-.nvm-combine__sheet-cta { display: block; width: 100%; margin-top: 14px; padding: 12px; border-radius: 10px; border: 1px solid rgba(114, 229, 243, .5); background: rgba(114, 229, 243, .12); color: #72e5f3; font-weight: 700; font-size: 15px; cursor: pointer; }
-.nvm-combine__sheet-cta:active { background: rgba(114, 229, 243, .22); }
+/* Mini raw-ore icons are too small for a badge — the icon itself stays tappable. */
+#nvm-combine-modal .nvm-combine__mini-ores .nvm-combine__preview-badge { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   #nvm-combine .nvm-combine__live-dot { animation: none; }
   #nvm-combine .nvm-combine__card { transition: none; }
-  .nvm-combine__img-wrap { transition: none; }
-  .nvm-combine__sheet, .nvm-combine__sheet-backdrop { transition: none; }
 }
