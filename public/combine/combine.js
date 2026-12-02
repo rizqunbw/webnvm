@@ -120,6 +120,7 @@
     h += ttRow(L.hand || "Hand(s) Used", d.hand);
     h += ttRow(L.race || "Race", d.race);
     h += ttRow(L.skill || "Required Skill", d.skill);
+    if (d.ammo) h += ttRow(L.ammo || "Ammo", d.ammo);
     h += ttRow(L.durability || "Durability", d.durability);
     h += ttRow(L.attack || "Attack:", d.attack);
     h += ttRow(L.force || "Force Attack", d.force);
