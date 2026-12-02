@@ -131,6 +131,35 @@
       h += ttRow(L.type || "Type", d.type, false, true);
       if (d.kind === "box") h += ttRow(L.level || "Required Level", d.reqLevel, false, true);
       h += ttRow("Action", a, false, true);
+    } else if (d.kind === "armor") {
+      /* REA armor/shield tooltip (row-builder FUN_005fc6e0 + 14 in-game
+         hovers 2 Dec: Sirius Protector, Saint Titan, Saint Antiless...):
+         Title, Type, Required Level, [Hand(s) — SHIELD ONLY], Race,
+         [Division — skipped for Accretia-only items], Required Skill,
+         Durability, Avg. Def. Pwr., Avg. Def. Range, Defense Success
+         Rate, Element, Special Effects (1st labelled, rest bare),
+         Upgrade, Action, [Rental], [Description]. */
+      h += ttRow(L.type || "Type", d.type, false, true);
+      h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
+      if (d.hand) h += ttRow(L.hand || "Hand(s) Used", d.hand, false, true);
+      h += ttRow(L.race || "Race", d.race);
+      if (d.division) h += ttRow(L.division || "Division", d.division);
+      h += ttRow(L.skill || "Required Skill", d.skill);
+      h += ttRow(L.durability || "Durability", d.durability);
+      h += ttRow(L.avgDefPwr || "Avg. Def. Pwr.", d.avgDefPwr);
+      h += ttRow(L.avgDefRange || "Avg. Def. Range", d.avgDefRange);
+      h += ttRow(L.defSuccessRate || "Defense Success Rate", d.defSuccessRate);
+      h += ttRow(L.element || "Element", d.element);
+      if (Array.isArray(d.special)) {
+        d.special.forEach(function (s, i) { h += ttRow(i === 0 ? (L.special || "Special Effects") : "", s); });
+      } else {
+        h += ttRow(L.special || "Special Effects", d.special);
+      }
+      var f = "", i;
+      for (i = 0; i < d.upgrade; i++) f += '<img class="nvm-combine__tt-feather" src="' + TT_ICONS.feather + '">';
+      h += ttRow(L.upgrade || "Upgrade", f);
+      h += ttRow("Action", a);
+      if (d.rental) h += ttRow(L.rental || "Rental period", d.rental);
     } else {
     h += ttRow(L.type || "Type", d.type, false, true);
     h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
@@ -182,6 +211,11 @@
      (owner 2026-12-02: back to the magnifier, but small — like it was at
      the start, no design behind the icon). On desktop the tooltip follows
      the mouse; on touch, tapping the icon/badge shows the floating tooltip. */
+  /* Tooltip key for a combo: weapons + all six armor/shield cats have
+     tooltip-data entries (key = combo id, or id + ":" + grade for the
+     graded result rows). Resources/ores/boxes use their own keys. */
+  var TT_CATS = { weapon: 1, shield: 1, helmet: 1, upper: 1, lower: 1, gauntlet: 1, shoe: 1 };
+  function ttKeyFor(c, grade) { return TT_CATS[c.cat] ? (grade ? c.id + ":" + grade : c.id) : null; }
   function previewImg(imgHtml, ttKeyArg) {
     if (!ttKeyArg) return imgHtml;
     return '<span class="nvm-combine__img-wrap" data-tt="' + ttKeyArg + '">' + imgHtml
@@ -299,7 +333,7 @@
   function cardHtml(c) {
     return '<article class="nvm-combine__card" data-id="' + c.id + '" tabindex="0" role="button" aria-label="' + c.name + ' combination">'
       + '<span class="nvm-combine__badge">' + CAT_LABEL[c.cat] + '</span>'
-      + previewImg('<img class="nvm-combine__card-img" src="' + iconUrl(c.iconCat, c.icon) + '" loading="lazy" width="66" height="66">', c.cat === "weapon" ? c.id : null)
+      + previewImg('<img class="nvm-combine__card-img" src="' + iconUrl(c.iconCat, c.icon) + '" loading="lazy" width="66" height="66">', ttKeyFor(c))
       + '<span class="nvm-combine__card-name">' + c.name + '</span>'
       + '<span class="nvm-combine__card-tags"><span class="nvm-combine__lv">Lv. ' + c.level + '</span><span class="nvm-combine__race">' + RACE_LABEL[c.race] + '</span></span>'
       + '</article>';
@@ -359,7 +393,7 @@
     var grade = isRecipe ? mode : null;
     var m = c.mat;
     var slots = [];
-    slots.push(slotHtml(iconUrl(c.iconCat, c.icon), 1, c.name, normalSourceHtml(c), c.cat === "weapon" ? c.id : null));
+    slots.push(slotHtml(iconUrl(c.iconCat, c.icon), 1, c.name, normalSourceHtml(c), ttKeyFor(c)));
     slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Dropped by Prince Hellar in Sette", "r-flawless"));
     slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", 'Can be bought at the <img src="' + CASH_SHOP_IMG + '" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy">', "r-mec"));
     slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA), resOreKey(c.oreA.name)));
@@ -386,12 +420,12 @@
     }
     var results = [];
     if (isRecipe) {
-      results.push(resultRow(100 - ch[grade], "nvm-combine__result--fail", c.name, "Normal — same + and slots", c.cat === "weapon" ? c.id : null));
-      results.push(resultRow(ch[grade], GRADE_CLASS[grade], c.results[grade], "+0, 7 Slots", c.cat === "weapon" ? c.id + ":" + grade : null));
+      results.push(resultRow(100 - ch[grade], "nvm-combine__result--fail", c.name, "Normal — same + and slots", ttKeyFor(c)));
+      results.push(resultRow(ch[grade], GRADE_CLASS[grade], c.results[grade], "+0, 7 Slots", ttKeyFor(c, grade)));
     } else {
-      results.push(resultRow(ch.fail, "nvm-combine__result--fail", c.name, "Normal — same + and slots", c.cat === "weapon" ? c.id : null));
+      results.push(resultRow(ch.fail, "nvm-combine__result--fail", c.name, "Normal — same + and slots", ttKeyFor(c)));
       Object.keys(c.results).forEach(function (g) {
-        results.push(resultRow(ch[g], GRADE_CLASS[g], c.results[g], "+0, 7 Slots", c.cat === "weapon" ? c.id + ":" + g : null));
+        results.push(resultRow(ch[g], GRADE_CLASS[g], c.results[g], "+0, 7 Slots", ttKeyFor(c, g)));
       });
     }
 
@@ -403,7 +437,7 @@
     });
 
     return '<div class="nvm-combine__modal-head">'
-      + previewImg('<img src="' + iconUrl(c.iconCat, c.icon) + '" width="64" height="64">', c.cat === "weapon" ? c.id : null)
+      + previewImg('<img src="' + iconUrl(c.iconCat, c.icon) + '" width="64" height="64">', ttKeyFor(c))
       + '<div><h3>' + c.name + '</h3><p>' + CAT_LABEL[c.cat] + ' Combination — Level ' + c.level + '</p>'
       + '<p class="nvm-combine__modal-race">' + RACE_LABEL[c.race] + '</p></div></div>'
       + '<div class="nvm-combine__tabs" role="tablist">' + tabs.join("") + '</div>'
