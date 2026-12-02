@@ -153,6 +153,13 @@
 /* Mini raw-ore icons (24px) get an even smaller badge, 10px. */
 #nvm-combine-modal .nvm-combine__mini-ores .nvm-combine__preview-badge { width: 10px; height: 10px; right: -1px; bottom: -1px; }
 #nvm-combine-modal .nvm-combine__mini-ores .nvm-combine__preview-badge svg { width: 6px; height: 6px; }
+/* Touch: grid cards have no badge — tapping a card opens its combination,
+   never a tooltip (owner 2026-12-02), so no badge may promise one. The
+   badge stays inside the modal, where tapping an icon shows the tooltip.
+   Desktop keeps the badge everywhere (hover shows the tooltip). */
+@media (hover: none) {
+  #nvm-combine .nvm-combine__card .nvm-combine__preview-badge { display: none; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   #nvm-combine .nvm-combine__live-dot { animation: none; }

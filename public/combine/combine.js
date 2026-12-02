@@ -189,6 +189,7 @@
   var IS_TOUCH = (window.matchMedia && window.matchMedia("(hover: none)").matches) || ("ontouchstart" in window);
   var ttTapOpen = false, ttTapEl = null; /* tooltip open from a tap, and which icon opened it */
   document.addEventListener("mouseover", function (e) {
+    if (IS_TOUCH) return; /* touch: the tap handler shows the tooltip — a hover here would flash it on grid taps */
     var t = e.target.closest ? e.target.closest("[data-tt]") : null;
     if (!t) return;
     var k = t.getAttribute("data-tt");
@@ -206,11 +207,13 @@
   });
   window.addEventListener("scroll", function () { ttKey = null; ttHide(); }, true);
   /* Tap to preview (touch only — desktop clicks keep their current meaning).
-     Capture phase: stopping the tap here keeps a grid-card image tap from
-     opening the combination modal (tap the card body for that). Tapping
-     anywhere else on a slot or result row previews that row's item; tapping
-     a raw-ore mini icon previews that ore. Tapping the same icon again, or
-     anywhere else, hides the tooltip. */
+     INSIDE the combination modal only (owner 2026-12-02): tapping an icon,
+     a slot/result row or a raw-ore mini icon shows the floating tooltip;
+     tapping the same icon again, or anywhere else, hides it. OUTSIDE the
+     modal (the grid) a tap must open the combination, never the tooltip —
+     so grid taps are NOT intercepted here and bubble to the grid handler.
+     Capture phase: stopping a modal tap here keeps it from closing the
+     modal behind it. */
   document.addEventListener("click", function (e) {
     if (!IS_TOUCH) return;
     var t = e.target.closest ? e.target.closest("[data-tt]") : null;
@@ -218,6 +221,7 @@
       var row = e.target.closest ? e.target.closest(".nvm-combine__slot, .nvm-combine__result") : null;
       if (row) t = row.querySelector("[data-tt]");
     }
+    if (t && !(t.closest && t.closest("#nvm-combine-modal"))) return; /* grid tap: open the combination */
     if (t) {
       var k = t.getAttribute("data-tt");
       if (!TT_DATA || !TT_DATA[k]) return;
@@ -398,7 +402,7 @@
     var c = null;
     for (var i = 0; i < COMBOS.length; i++) if (COMBOS[i].id === id) { c = COMBOS[i]; break; }
     if (!c) return;
-    ttKey = null; ttHide();
+    ttKey = null; ttHide(); ttTapEl = null; ttTapOpen = false;
     current = c; currentMode = "ore";
     /* Move the dialog to <body>: inside the article, an ancestor transform
        makes position:fixed relative to that ancestor, so the dialog lands
@@ -409,7 +413,7 @@
     document.body.style.overflow = "hidden";
   }
   function closeModal() {
-    ttKey = null; ttHide();
+    ttKey = null; ttHide(); ttTapEl = null; ttTapOpen = false;
     modal.hidden = true;
     document.body.style.overflow = "";
     current = null;
