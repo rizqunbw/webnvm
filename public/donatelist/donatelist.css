@@ -174,3 +174,72 @@
 #nvm-donatelist .nvm-donate__bp .nvm-donate__row-buy-btn{border-color:rgba(242,197,107,.45);background:rgba(242,197,107,.1);color:#ffe9bd}
 #nvm-donatelist .nvm-donate__bp .nvm-donate__row-buy-btn:hover{border-color:var(--nvm-gold);background:rgba(242,197,107,.2)}
 #nvm-donatelist .nvm-donate__bp-note{margin:10px 0 0;color:var(--nvm-muted);font-size:13px}
+
+/* ---------- How to donate — 3-step strip (owner 2026-12-02) ---------- */
+/* Directly under the hero, above Topup Now: three numbered steps, one
+   short line each, so a new player sees the whole flow at a glance. */
+#nvm-donatelist .nvm-donate__howto-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0;padding:0;list-style:none}
+#nvm-donatelist .nvm-donate__howto-steps li{display:flex;align-items:flex-start;gap:10px;padding:2px}
+#nvm-donatelist .nvm-donate__howto-num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border:1px solid rgba(105,228,242,.5);border-radius:50%;background:rgba(105,228,242,.12);color:var(--nvm-cyan);font-size:13px;font-weight:650}
+#nvm-donatelist .nvm-donate__howto-ic{flex:0 0 auto;margin-top:4px;color:var(--nvm-cyan);font-size:17px}
+#nvm-donatelist .nvm-donate__howto-steps li span:last-child{color:var(--nvm-muted);font-size:14px;line-height:1.5}
+#nvm-donatelist .nvm-donate__howto-steps li strong{color:var(--nvm-text)}
+@media (max-width:700px){#nvm-donatelist .nvm-donate__howto-steps{grid-template-columns:1fr;gap:8px}}
+
+/* ---------- In-game tooltips on coupon items (owner 2026-12-02) ---------- */
+/* Each tooltip item in a coupon "You will get" list is a small 20px icon
+   (from tooltip-data.json: public/icons/<cat>/<n>.png) + the item name,
+   with the same small magnifier badge as the combine guide (12px circle,
+   8px glyph). Hover shows the tooltip on desktop; tap shows it on touch.
+   Items with no tooltip data (the Normal item of the player's choice,
+   Money Potion) stay plain text — no badge, no fake tooltip. */
+#nvm-donatelist .nvm-donate__tt{display:inline-flex;align-items:center;gap:5px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#nvm-donatelist .nvm-donate__tt:hover{color:#fff}
+#nvm-donatelist .nvm-donate__tt-ic{position:relative;display:inline-flex;flex:0 0 auto;width:20px;height:20px}
+#nvm-donatelist .nvm-donate__tt-ic img{display:block;width:20px;height:20px;object-fit:contain;border-radius:4px;background:rgba(255,255,255,.04)}
+#nvm-donatelist .nvm-donate__tt-badge{position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;background:rgba(6,18,24,.88);border:1px solid rgba(255,255,255,.4);color:#d7e6ef;display:flex;align-items:center;justify-content:center;pointer-events:auto}
+#nvm-donatelist .nvm-donate__tt-badge svg{display:block}
+
+/* ---------- Sticky mobile Topup bar (owner 2026-12-02) ---------- */
+/* Phones only (<=700px): a slim fixed bottom bar with one big Topup Now
+   button + the international Discord link, so donating is one tap away
+   from anywhere on the page. Desktop has no bar. The section gets bottom
+   padding on mobile so the bar never covers the last rows. */
+#nvm-donatelist .nvm-donate__stickybar{display:none}
+@media (max-width:700px){
+  #nvm-donatelist{padding-bottom:78px}
+  #nvm-donatelist .nvm-donate__stickybar{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:90000;padding:10px 14px calc(10px + env(safe-area-inset-bottom, 0px));background:rgba(16,27,40,.97);border-top:1px solid var(--nvm-line);box-shadow:0 -10px 28px rgba(0,0,0,.45)}
+  #nvm-donatelist .nvm-donate__stickybar-btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:1px solid rgba(105,228,242,.5);border-radius:6px;background:rgba(105,228,242,.12);color:#fff;font-size:16px;font-weight:650;text-decoration:none}
+  #nvm-donatelist .nvm-donate__stickybar-intl{flex:0 0 auto;color:var(--nvm-muted);font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
+  #nvm-donatelist .nvm-donate__stickybar-intl:hover{color:#fff}
+}
+
+/* ---------- hover tooltip (in-game style, same system as combine) ---------- */
+/* The tooltip element is appended to <body> by donatelist.js, so these rules
+   are top-level (not under #nvm-donatelist) — the same exception as
+   combine's .nvm-combine__tooltip. It mirrors the in-game tooltip: dark bg
+   rgba(24,30,38), title color per item from the data (all coupon items are
+   Normal #C8D9FF), labels #8DACDA right-aligned, values #D1D1D1, icon box
+   top-right. Outer border: REA FUN_005eb660 draws a 1-px border in the
+   title colour (square corners, no shadow) — donatelist.js sets
+   borderColor per item. Only resource tooltips are used here (Title /
+   Type / Action / [Description]); the 160px label column is kept identical
+   to combine so the two pages render tooltips the same way. */
+.nvm-donate__tooltip{position:fixed;z-index:100000;pointer-events:none;background:rgba(24,30,38,.96);color:#eaf2f8;font-size:14px;line-height:1.5;padding:12px 14px;width:max-content;max-width:560px;border:1px solid #0099ff;box-shadow:0 12px 32px rgba(0,0,0,.6)}
+.nvm-donate__tooltip .nvm-donate__tt-row{display:grid;grid-template-columns:160px 1fr;gap:8px}
+.nvm-donate__tooltip[hidden]{display:none}
+.nvm-donate__tooltip .nvm-donate__tt-title{font-weight:600;margin-bottom:6px;text-align:center}
+.nvm-donate__tooltip .nvm-donate__tt-icon{position:absolute;top:36px;right:14px;width:64px;height:64px;background:#000;border:1px solid #46505f;display:flex;align-items:center;justify-content:center}
+.nvm-donate__tooltip .nvm-donate__tt-icon img{width:64px;height:64px;object-fit:contain}
+.nvm-donate__tooltip .nvm-donate__tt-row--icon{padding-right:79px}
+.nvm-donate__tooltip .nvm-donate__tt-label{color:#8dacda;text-align:right;white-space:nowrap}
+.nvm-donate__tooltip .nvm-donate__tt-value{color:#d1d1d1;white-space:nowrap}
+.nvm-donate__tooltip .nvm-donate__tt-value.is-red{color:#ff0000}
+.nvm-donate__tooltip .nvm-donate__tt-desc-label{color:#8dacda;margin-top:6px}
+.nvm-donate__tooltip .nvm-donate__tt-desc{color:#d1d1d1;max-width:320px}
+.nvm-donate__tooltip .nvm-donate__tt-action{width:20px;height:20px;vertical-align:middle;margin-right:2px}
+@media (max-width:700px){
+  .nvm-donate__tooltip{max-width:340px}
+  .nvm-donate__tooltip .nvm-donate__tt-row{grid-template-columns:118px 1fr}
+  .nvm-donate__tooltip .nvm-donate__tt-label,.nvm-donate__tooltip .nvm-donate__tt-value{white-space:normal}
+}
