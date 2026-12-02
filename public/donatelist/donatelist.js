@@ -8,6 +8,18 @@
   var root = document.getElementById("nvm-donatelist");
   if (!root) return;
 
+  // Sticky mobile Topup bar: move it out of the section to <body> (live
+  // fix 2026-12-02). The CKEditor wrapper on the live page has a CSS
+  // transform, and position:fixed inside a transformed ancestor anchors
+  // to that ancestor instead of the viewport — the bar scrolled away
+  // with the page instead of staying pinned. On <body> it pins to the
+  // viewport, like the tooltip div. Any bar moved by an earlier run is
+  // removed first so a script re-run never leaves two bars.
+  var oldSticky = document.querySelector("body > .nvm-donate__stickybar");
+  if (oldSticky) oldSticky.remove();
+  var stickyBar = root.querySelector(".nvm-donate__stickybar");
+  if (stickyBar) document.body.appendChild(stickyBar);
+
   // Internal rates, set on the section in donatelist.html.
   // $1 = Rp15,000 and ₱1 = Rp250: deliberately below the market rate
   // (about $1 = Rp18,275 and ₱1 = Rp286 on 17 Nov 2026) so the amount

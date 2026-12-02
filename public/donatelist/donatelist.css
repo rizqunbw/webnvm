@@ -213,6 +213,20 @@
   #nvm-donatelist .nvm-donate__stickybar-intl{flex:0 0 auto;color:var(--nvm-muted);font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
   #nvm-donatelist .nvm-donate__stickybar-intl:hover{color:#fff}
 }
+/* The bar itself is moved to <body> by donatelist.js (live fix 2026-12-02):
+   position:fixed inside the section anchors to the transformed CKEditor
+   wrapper on the live page, so the bar scrolled away with the page.
+   These top-level rules style the moved bar — same declarations as the
+   scoped ones above (colours written out: the --nvm-* tokens live on
+   #nvm-donatelist, which the moved bar is no longer inside). The scoped
+   rules stay for the in-section bar when JS is off. */
+body > .nvm-donate__stickybar{display:none}
+@media (max-width:700px){
+  body > .nvm-donate__stickybar{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:90000;padding:10px 14px calc(10px + env(safe-area-inset-bottom, 0px));background:rgba(16,27,40,.97);border-top:1px solid #2a3a4c;box-shadow:0 -10px 28px rgba(0,0,0,.45)}
+  body > .nvm-donate__stickybar-btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:1px solid rgba(105,228,242,.5);border-radius:6px;background:rgba(105,228,242,.12);color:#fff;font-size:16px;font-weight:650;text-decoration:none}
+  body > .nvm-donate__stickybar-intl{flex:0 0 auto;color:#b2c0ce;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
+  body > .nvm-donate__stickybar-intl:hover{color:#fff}
+}
 
 /* ---------- hover tooltip (in-game style, same system as combine) ---------- */
 /* The tooltip element is appended to <body> by donatelist.js, so these rules
