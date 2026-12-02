@@ -114,6 +114,18 @@
 @media (max-width: 680px) {
   #nvm-combine .nvm-combine__grid { grid-template-columns: repeat(2, 1fr); }
   #nvm-combine .nvm-combine__title { font-size: 26px; }
+  /* compact + premium on phones: smaller images, tighter spacing */
+  #nvm-combine { padding: 16px 12px 22px; }
+  #nvm-combine .nvm-combine__card { padding: 14px 10px 12px; gap: 8px; }
+  #nvm-combine .nvm-combine__card-img { width: 56px; height: 56px; }
+  #nvm-combine .nvm-combine__card .nvm-combine__img-wrap { width: 56px; }
+  #nvm-combine .nvm-combine__card-name { font-size: 13px; }
+  #nvm-combine-modal .nvm-combine__modal-head { padding: 16px 16px 14px; gap: 12px; }
+  #nvm-combine-modal .nvm-combine__modal-head img { width: 56px; height: 56px; }
+  #nvm-combine-modal .nvm-combine__modal-head h3 { font-size: 20px; }
+  #nvm-combine-modal .nvm-combine__modal-cols { padding: 14px 16px 16px; gap: 16px; }
+  #nvm-combine-modal .nvm-combine__slot img, #nvm-combine-modal .nvm-combine__result img { width: 38px; height: 38px; }
+  #nvm-combine-modal .nvm-combine__slot, #nvm-combine-modal .nvm-combine__result { padding: 8px 10px; gap: 10px; }
 }
 /* ---------- hover tooltip (in-game style) + preview badge ---------- */
 /* The tooltip element is appended to <body> by combine.js, so these rules
@@ -135,9 +147,10 @@
 .nvm-combine__tooltip .nvm-combine__tt-action { width: 20px; height: 20px; vertical-align: middle; margin-right: 2px; }
 /* Preview badge: a small magnifier on the image corner so players know
    the item can be hovered for a preview. The wrapper is position:relative;
-   the badge sits on the top-right corner of the image. */
+   the badge sits on the top-right corner of the image. Small + subtle
+   (dark glass, thin cyan ring) so it reads premium, not loud. */
 .nvm-combine__img-wrap { position: relative; display: inline-block; }
-.nvm-combine__preview-badge { position: absolute; top: -7px; right: -7px; width: 22px; height: 22px; border-radius: 50%; background: #72e5f3; color: #061012; display: flex; align-items: center; justify-content: center; font-size: 11px; box-shadow: 0 2px 6px rgba(0, 0, 0, .55); pointer-events: none; }
+.nvm-combine__preview-badge { position: absolute; top: -4px; right: -4px; width: 16px; height: 16px; border-radius: 50%; background: rgba(11, 26, 30, .92); border: 1px solid rgba(114, 229, 243, .65); color: #72e5f3; display: flex; align-items: center; justify-content: center; font-size: 8px; box-shadow: 0 1px 4px rgba(0, 0, 0, .5); pointer-events: none; }
 #nvm-combine .nvm-combine__card .nvm-combine__img-wrap { display: block; width: 72px; margin: 0 auto; }
 #nvm-combine-modal .nvm-combine__modal-head .nvm-combine__img-wrap { flex-shrink: 0; }
 
