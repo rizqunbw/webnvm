@@ -341,6 +341,17 @@
   function resRecipeKey(cat, level, grade) {
     return "r-recipe-" + RECIPE_WORD[cat].toLowerCase() + "-" + level + "-" + grade.toLowerCase();
   }
+  /* Recipe source: EVERY Lv. 65/67/70 Type B/C/D Weapon/Shield/Armor Recipe
+     (irnew03-irnew26) comes from ONE box — "Random Recipe Material Box"
+     (bxrec01, BoxItem.xlsx BoxItemOut, icon 682, LvLim 1, IsCash 1, all
+     races; desc: "1 random Recipe for Lv. 65, 67, or 70 Type B, C, or D
+     Weapon, Shield, or Armor"). One random recipe per box. The box is a
+     Cash Shop item (cashshop_bx.txt: bxrec01, 900000) — no price shown,
+     same as the MEC line (owner: "boxnya bisa dibeli di shop, yg jelas"). */
+  var RECIPE_BOX_ICON = 682;
+  function recipeSourceHtml() {
+    return 'Obtained from a <span class="nvm-combine__ore-box-wrap">' + previewImg('<img src="' + iconUrl("box", RECIPE_BOX_ICON) + '" title="Random Recipe Material Box" class="nvm-combine__ore-box" width="24" height="24" loading="lazy">', "b-box-recipe") + '</span> Random Recipe Material Box \u2014 can be bought at the <img src="' + CASH_SHOP_IMG + '" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy">';
+  }
 
   function detailHtml(c, mode) {
     /* mode: "ore" | "B" | "C" | "D" */
@@ -354,7 +365,7 @@
     slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA), resOreKey(c.oreA.name)));
     if (isRecipe) {
       var rn = "Lv. " + c.level + " Type " + grade + " " + RECIPE_WORD[c.cat] + " Recipe";
-      slots.push(slotHtml(iconUrl("resource", c.recipeIcons[grade]), 1, rn, "Obtained from Gacha Box", resRecipeKey(c.cat, c.level, grade)));
+      slots.push(slotHtml(iconUrl("resource", c.recipeIcons[grade]), 1, rn, recipeSourceHtml(), resRecipeKey(c.cat, c.level, grade)));
     } else {
       slots.push(slotHtml(iconUrl("resource", c.oreB.icon), m.ore, c.oreB.name, oreSourceHtml(c.oreB), resOreKey(c.oreB.name)));
     }

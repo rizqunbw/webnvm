@@ -5635,6 +5635,51 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "b-box-recipe": {
+   "kind": "box",
+   "name": "Random Recipe Material Box",
+   "icon": 682,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "reqLevel": 1,
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "1 random Recipe",
+     "#66FF00"
+    ],
+    [
+     " for ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65, 67, or 70",
+     "#FFD700"
+    ],
+    [
+     " ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B, C, or D",
+     "#00BFFF"
+    ],
+    [
+     " Weapon, Shield, or Armor.",
+     "#D1D1D1"
+    ]
+   ]
   }
  }
 }
