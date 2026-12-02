@@ -105,8 +105,8 @@
     document.body.appendChild(ttEl);
     return ttEl;
   }
-  function ttRow(label, valueHtml, valueRed) {
-    return '<div class="nvm-combine__tt-row"><span class="nvm-combine__tt-label">' + label + '</span>'
+  function ttRow(label, valueHtml, valueRed, iconRow) {
+    return '<div class="nvm-combine__tt-row' + (iconRow ? ' nvm-combine__tt-row--icon' : '') + '"><span class="nvm-combine__tt-label">' + label + '</span>'
       + '<span class="nvm-combine__tt-value' + (valueRed ? ' is-red' : '') + '">' + valueHtml + '</span></div>';
   }
   function ttHtml(key) {
@@ -115,9 +115,9 @@
     var L = TT_LABELS || {};
     var h = '<div class="nvm-combine__tt-title" style="color:' + (d.titleColor || "#0099ff") + '">' + d.name + '</div>'
       + '<div class="nvm-combine__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '" alt=""></div>';
-    h += ttRow(L.type || "Type", d.type);
-    h += ttRow(L.level || "Required Level", d.level, d.levelRed);
-    h += ttRow(L.hand || "Hand(s) Used", d.hand);
+    h += ttRow(L.type || "Type", d.type, false, true);
+    h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
+    h += ttRow(L.hand || "Hand(s) Used", d.hand, false, true);
     h += ttRow(L.race || "Race", d.race);
     h += ttRow(L.skill || "Required Skill", d.skill);
     if (d.ammo) h += ttRow(L.ammo || "Ammo", Array.isArray(d.ammo) ? d.ammo.join("<br>") : d.ammo);

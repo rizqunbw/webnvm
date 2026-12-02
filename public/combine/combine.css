@@ -123,10 +123,14 @@
    right-aligned, values #D1D1D1, red #FF0000, icon box top-right, no blue border. */
 .nvm-combine__tooltip { position: fixed; z-index: 100000; pointer-events: none; background: rgba(24, 30, 38, .96); color: #eaf2f8; font-size: 14px; line-height: 1.5; padding: 12px 14px; width: max-content; max-width: 340px; box-shadow: 0 12px 32px rgba(0, 0, 0, .6); }
 .nvm-combine__tooltip[hidden] { display: none; }
-.nvm-combine__tooltip .nvm-combine__tt-title { font-weight: 600; padding-right: 80px; margin-bottom: 6px; }
-.nvm-combine__tooltip .nvm-combine__tt-icon { position: absolute; top: 12px; right: 14px; width: 64px; height: 64px; background: #000; border: 1px solid #46505f; display: flex; align-items: center; justify-content: center; }
+.nvm-combine__tooltip .nvm-combine__tt-title { font-weight: 600; margin-bottom: 6px; }
+.nvm-combine__tooltip .nvm-combine__tt-icon { position: absolute; top: 36px; right: 14px; width: 64px; height: 64px; background: #000; border: 1px solid #46505f; display: flex; align-items: center; justify-content: center; }
 .nvm-combine__tooltip .nvm-combine__tt-icon img { width: 64px; height: 64px; object-fit: contain; }
 .nvm-combine__tooltip .nvm-combine__tt-row { display: grid; grid-template-columns: 118px 1fr; gap: 8px; }
+/* REA FUN_005eaf40: the 64x64 icon at top-right (below the title) reserves 79px
+   (64 icon + 15 gap) on lines 1-3 only (Type, Required Level, Hand). The title
+   sits above the icon and takes the full width; lines 4+ are below the icon. */
+.nvm-combine__tooltip .nvm-combine__tt-row--icon { padding-right: 79px; }
 .nvm-combine__tooltip .nvm-combine__tt-label { color: #8dacda; text-align: right; }
 .nvm-combine__tooltip .nvm-combine__tt-value { color: #d1d1d1; }
 .nvm-combine__tooltip .nvm-combine__tt-value.is-red { color: #ff0000; }
