@@ -180,6 +180,13 @@
   .nvm-combine__tooltip .nvm-combine__tt-row { grid-template-columns: 118px 1fr; }
   .nvm-combine__tooltip .nvm-combine__tt-label,
   .nvm-combine__tooltip .nvm-combine__tt-value { white-space: normal; }
+  /* Owner 2026-12-02 18:50 (phone screenshot): the 4 tabs wrapped to 2 rows
+     (Recipe D fell to a second line). On phones they shrink and share one
+     row: no wrap, equal widths (flex: 1), smaller text + padding, tighter
+     gap — verified to fit one line down to a 320px viewport. The 2px
+     grade-coloured stroke + spin stay untouched. */
+  #nvm-combine-modal .nvm-combine__tabs { flex-wrap: nowrap; gap: 6px; padding: 12px 12px 0; }
+  #nvm-combine-modal .nvm-combine__tab { flex: 1 1 0; min-width: 0; white-space: nowrap; text-align: center; padding: 8px 2px; font-size: 12px; }
 }
 .nvm-combine__tooltip .nvm-combine__tt-feather { width: 14px; height: auto; vertical-align: middle; margin-right: 1px; }
 .nvm-combine__tooltip .nvm-combine__tt-action { width: 20px; height: 20px; vertical-align: middle; margin-right: 2px; }
