@@ -151,30 +151,6 @@
     }
     return h;
   }
-  /* Bottom-sheet preview: SIMPLE version (owner 2026-12-02: "jgn keramean,
-     simple aja", full English — the RF site is English-only). Only the
-     essentials; the full in-game tooltip stays on desktop hover (ttHtml).
-     Weapons: Type, Required Level, Attack + description. Resources:
-     description only. No Action icons, no Upgrade feathers, no
-     [Description] label, no Hand/Race/Skill/Durability rows. */
-  function ttHtmlCompact(key) {
-    var d = TT_DATA && TT_DATA[key];
-    if (!d) return null;
-    var L = TT_LABELS || {};
-    var h = '<div class="nvm-combine__tt-title" style="color:' + (d.titleColor || "#0099ff") + '">' + d.name + '</div>'
-      + '<div class="nvm-combine__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '" alt=""></div>';
-    if (d.kind !== "resource") {
-      h += ttRow(L.type || "Type", d.type, false, true);
-      h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
-      h += ttRow(L.attack || "Attack:", d.attack);
-    }
-    if (d.desc && d.desc.length) {
-      h += '<div class="nvm-combine__tt-desc">';
-      d.desc.forEach(function (seg) { h += '<span style="color:' + seg[1] + '">' + seg[0] + '</span>'; });
-      h += '</div>';
-    }
-    return h;
-  }
   function ttPlace(x, y) {
     var el = ttElGet();
     var w = el.offsetWidth, hgt = el.offsetHeight;
@@ -250,7 +226,7 @@
     return sheetEl;
   }
   function sheetOpen(key) {
-    var html = ttHtmlCompact(key);
+    var html = ttHtml(key); /* full in-game detail — owner: detail was already right */
     if (!html) return;
     ttKey = null; ttHide();
     var el = sheetElGet();

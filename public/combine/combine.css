@@ -168,7 +168,7 @@
 .nvm-combine__sheet-backdrop { position: fixed; inset: 0; z-index: 100001; background: rgba(2, 6, 8, .62); backdrop-filter: blur(2px); opacity: 0; transition: opacity .2s; }
 .nvm-combine__sheet-backdrop[hidden] { display: none; }
 .nvm-combine__sheet-backdrop.is-open { opacity: 1; }
-.nvm-combine__sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 100002; background: #0d1a20; border-top: 2px solid #0099ff; border-radius: 18px 18px 0 0; box-shadow: 0 -12px 40px rgba(0, 0, 0, .6); padding: 10px 18px calc(18px + env(safe-area-inset-bottom, 0px)); max-height: 78vh; overflow-y: auto; transform: translateY(102%); transition: transform .25s ease; }
+.nvm-combine__sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 100002; background: #0d1a20; border-top: 2px solid #0099ff; border-radius: 18px 18px 0 0; box-shadow: 0 -12px 40px rgba(0, 0, 0, .6); padding: 18px 20px calc(20px + env(safe-area-inset-bottom, 0px)); max-height: 78vh; overflow-y: auto; transform: translateY(102%); transition: transform .25s ease; }
 .nvm-combine__sheet[hidden] { display: none; }
 .nvm-combine__sheet.is-open { transform: translateY(0); }
 .nvm-combine__sheet-handle { width: 40px; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, .25); margin: 2px auto 12px; }
@@ -178,7 +178,11 @@
    full-width instead of floating. */
 .nvm-combine__tooltip--sheet-body { position: relative; pointer-events: auto; width: auto; max-width: none; background: transparent; border: none; box-shadow: none; padding: 0; }
 .nvm-combine__tooltip--sheet-body .nvm-combine__tt-row { grid-template-columns: 104px 1fr; }
-/* The simple sheet has no [Description] label, so the desc text needs its own gap. */
+/* The sheet shows the FULL tooltip, so give it air: roomier lines, a bigger
+   gap under the title, and space before the description (owner: the design
+   was too crowded — the detail itself was already right). */
+.nvm-combine__tooltip--sheet-body { line-height: 1.55; }
+.nvm-combine__tooltip--sheet-body .nvm-combine__tt-title { margin-bottom: 12px; }
 .nvm-combine__tooltip--sheet-body .nvm-combine__tt-desc { margin-top: 8px; }
 .nvm-combine__sheet-cta { display: block; width: 100%; margin-top: 14px; padding: 12px; border-radius: 10px; border: 1px solid rgba(114, 229, 243, .5); background: rgba(114, 229, 243, .12); color: #72e5f3; font-weight: 700; font-size: 15px; cursor: pointer; }
 .nvm-combine__sheet-cta:active { background: rgba(114, 229, 243, .22); }
