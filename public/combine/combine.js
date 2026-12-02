@@ -180,7 +180,7 @@
   function previewImg(imgHtml, ttKeyArg) {
     if (!ttKeyArg) return imgHtml;
     return '<span class="nvm-combine__img-wrap" data-tt="' + ttKeyArg + '">' + imgHtml
-      + '<span class="nvm-combine__preview-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5" /><line x1="15.5" y1="15.5" x2="21" y2="21" /></svg></span></span>';
+      + '<span class="nvm-combine__preview-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="8" height="8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5" /><line x1="15.5" y1="15.5" x2="21" y2="21" /></svg></span></span>';
   }
   /* Touch devices have no hover: tapping an item shows the same floating
      tooltip (owner 2026-12-02: back to the small magnifier badge, no bottom

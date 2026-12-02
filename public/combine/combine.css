@@ -142,15 +142,17 @@
 .nvm-combine__tooltip .nvm-combine__tt-action { width: 20px; height: 20px; vertical-align: middle; margin-right: 2px; }
 /* The item image itself is the affordance, with a SMALL magnifier badge in
    its corner (owner 2026-12-02: back to the magnifier, but small — like it
-   was at the start, no design behind the icon). Desktop: hover shows the
+   was at the start, no design behind the icon; then smaller again, 12px,
+   and the raw-ore mini icons get one too, 10px). Desktop: hover shows the
    tooltip. Touch: tapping the icon/badge shows the floating tooltip. */
 .nvm-combine__img-wrap { position: relative; display: inline-block; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.nvm-combine__preview-badge { position: absolute; right: -3px; bottom: -3px; width: 16px; height: 16px; border-radius: 50%; background: rgba(6, 18, 24, .88); border: 1px solid rgba(255, 255, 255, .4); color: #d7e6ef; display: flex; align-items: center; justify-content: center; pointer-events: auto; }
+.nvm-combine__preview-badge { position: absolute; right: -2px; bottom: -2px; width: 12px; height: 12px; border-radius: 50%; background: rgba(6, 18, 24, .88); border: 1px solid rgba(255, 255, 255, .4); color: #d7e6ef; display: flex; align-items: center; justify-content: center; pointer-events: auto; }
 .nvm-combine__preview-badge svg { display: block; }
 #nvm-combine .nvm-combine__card .nvm-combine__img-wrap { display: block; width: 72px; margin: 0 auto; }
 #nvm-combine-modal .nvm-combine__modal-head .nvm-combine__img-wrap { flex-shrink: 0; }
-/* Mini raw-ore icons are too small for a badge — the icon itself stays tappable. */
-#nvm-combine-modal .nvm-combine__mini-ores .nvm-combine__preview-badge { display: none; }
+/* Mini raw-ore icons (24px) get an even smaller badge, 10px. */
+#nvm-combine-modal .nvm-combine__mini-ores .nvm-combine__preview-badge { width: 10px; height: 10px; right: -1px; bottom: -1px; }
+#nvm-combine-modal .nvm-combine__mini-ores .nvm-combine__preview-badge svg { width: 6px; height: 6px; }
 
 @media (prefers-reduced-motion: reduce) {
   #nvm-combine .nvm-combine__live-dot { animation: none; }
