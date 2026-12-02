@@ -115,6 +115,32 @@
   #nvm-combine .nvm-combine__grid { grid-template-columns: repeat(2, 1fr); }
   #nvm-combine .nvm-combine__title { font-size: 26px; }
 }
+/* ---------- hover tooltip (in-game style) + preview badge ---------- */
+/* The tooltip element is appended to <body> by combine.js, so these rules
+   are top-level (not under #nvm-combine). It mirrors the in-game tooltip:
+   dark bg rgba(24,30,38), blue title #0099FF, labels #8DACDA right-aligned,
+   values #D1D1D1, red #FF0000, icon box top-right, no blue border. */
+.nvm-combine__tooltip { position: fixed; z-index: 100000; pointer-events: none; background: rgba(24, 30, 38, .96); color: #eaf2f8; font-size: 14px; line-height: 1.5; padding: 12px 14px; width: max-content; max-width: 340px; box-shadow: 0 12px 32px rgba(0, 0, 0, .6); }
+.nvm-combine__tooltip[hidden] { display: none; }
+.nvm-combine__tooltip .nvm-combine__tt-title { color: #0099ff; font-weight: 600; padding-right: 80px; margin-bottom: 6px; }
+.nvm-combine__tooltip .nvm-combine__tt-icon { position: absolute; top: 12px; right: 14px; width: 64px; height: 64px; background: #000; border: 1px solid #46505f; display: flex; align-items: center; justify-content: center; }
+.nvm-combine__tooltip .nvm-combine__tt-icon img { width: 64px; height: 64px; object-fit: contain; }
+.nvm-combine__tooltip .nvm-combine__tt-row { display: grid; grid-template-columns: 118px 1fr; gap: 8px; }
+.nvm-combine__tooltip .nvm-combine__tt-label { color: #8dacda; text-align: right; }
+.nvm-combine__tooltip .nvm-combine__tt-value { color: #d1d1d1; }
+.nvm-combine__tooltip .nvm-combine__tt-value.is-red { color: #ff0000; }
+.nvm-combine__tooltip .nvm-combine__tt-desc-label { color: #8dacda; margin-top: 6px; }
+.nvm-combine__tooltip .nvm-combine__tt-desc { color: #d1d1d1; }
+.nvm-combine__tooltip .nvm-combine__tt-feather { width: 16px; height: 16px; vertical-align: middle; margin-right: 4px; }
+.nvm-combine__tooltip .nvm-combine__tt-action { width: 20px; height: 20px; vertical-align: middle; margin-right: 2px; }
+/* Preview badge: a small magnifier on the image corner so players know
+   the item can be hovered for a preview. The wrapper is position:relative;
+   the badge sits on the top-right corner of the image. */
+.nvm-combine__img-wrap { position: relative; display: inline-block; }
+.nvm-combine__preview-badge { position: absolute; top: -7px; right: -7px; width: 22px; height: 22px; border-radius: 50%; background: #72e5f3; color: #061012; display: flex; align-items: center; justify-content: center; font-size: 11px; box-shadow: 0 2px 6px rgba(0, 0, 0, .55); pointer-events: none; }
+#nvm-combine .nvm-combine__card .nvm-combine__img-wrap { display: block; width: 72px; margin: 0 auto; }
+#nvm-combine-modal .nvm-combine__modal-head .nvm-combine__img-wrap { flex-shrink: 0; }
+
 @media (prefers-reduced-motion: reduce) {
   #nvm-combine .nvm-combine__live-dot { animation: none; }
   #nvm-combine .nvm-combine__card { transition: none; }
