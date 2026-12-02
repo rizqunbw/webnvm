@@ -275,7 +275,7 @@
   var HQ_LABEL = { acc: "Accretia HQ", bel: "Bellato HQ", cor: "Cora HQ", belcor: "your race HQ", all: "your race HQ" };
   function normalSourceHtml(c) {
     var box = "Random Normal " + BOX_WORD[c.cat] + " Box Lv. 65, 67, 70";
-    return '<span class="nvm-combine__mini-ores">' + previewImg('<img src="' + iconUrl("box", BOX_ICON[c.cat]) + '" title="' + box + '" width="24" height="24" loading="lazy">', "b-box-" + BOX_WORD[c.cat].toLowerCase()) + '</span> '
+    return 'Obtained from a <span class="nvm-combine__mini-ores">' + previewImg('<img src="' + iconUrl("box", BOX_ICON[c.cat]) + '" title="' + box + '" width="24" height="24" loading="lazy">', "b-box-" + BOX_WORD[c.cat].toLowerCase()) + '</span> '
       + box + " \u2014 sold by Dragon Knight \u2014 NPC Boxes in " + HQ_LABEL[c.race];
   }
 
