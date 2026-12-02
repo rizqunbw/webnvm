@@ -151,6 +151,30 @@
     }
     return h;
   }
+  /* Bottom-sheet preview: SIMPLE version (owner 2026-12-02: "jgn keramean,
+     simple aja", full English — the RF site is English-only). Only the
+     essentials; the full in-game tooltip stays on desktop hover (ttHtml).
+     Weapons: Type, Required Level, Attack + description. Resources:
+     description only. No Action icons, no Upgrade feathers, no
+     [Description] label, no Hand/Race/Skill/Durability rows. */
+  function ttHtmlCompact(key) {
+    var d = TT_DATA && TT_DATA[key];
+    if (!d) return null;
+    var L = TT_LABELS || {};
+    var h = '<div class="nvm-combine__tt-title" style="color:' + (d.titleColor || "#0099ff") + '">' + d.name + '</div>'
+      + '<div class="nvm-combine__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '" alt=""></div>';
+    if (d.kind !== "resource") {
+      h += ttRow(L.type || "Type", d.type, false, true);
+      h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
+      h += ttRow(L.attack || "Attack:", d.attack);
+    }
+    if (d.desc && d.desc.length) {
+      h += '<div class="nvm-combine__tt-desc">';
+      d.desc.forEach(function (seg) { h += '<span style="color:' + seg[1] + '">' + seg[0] + '</span>'; });
+      h += '</div>';
+    }
+    return h;
+  }
   function ttPlace(x, y) {
     var el = ttElGet();
     var w = el.offsetWidth, hgt = el.offsetHeight;
@@ -226,7 +250,7 @@
     return sheetEl;
   }
   function sheetOpen(key) {
-    var html = ttHtml(key);
+    var html = ttHtmlCompact(key);
     if (!html) return;
     ttKey = null; ttHide();
     var el = sheetElGet();
@@ -237,7 +261,7 @@
       for (i = 0; i < COMBOS.length; i++) if (COMBOS[i].id === cid) { sheetComboId = cid; break; }
     }
     sheetBody.innerHTML = '<div class="nvm-combine__tooltip nvm-combine__tooltip--sheet-body">' + html + '</div>'
-      + (sheetComboId ? '<button type="button" class="nvm-combine__sheet-cta">Lihat Combination &rarr;</button>' : "");
+      + (sheetComboId ? '<button type="button" class="nvm-combine__sheet-cta">View Combination &rarr;</button>' : "");
     el.style.borderTopColor = d.titleColor || "#0099ff";
     if (sheetCloseTimer) { clearTimeout(sheetCloseTimer); sheetCloseTimer = null; }
     el.hidden = false;
@@ -279,7 +303,7 @@
   /* Tap to preview (touch only — desktop clicks keep their current meaning).
      Capture phase: stopping the tap here keeps a grid-card image tap from
      opening the combination modal behind the sheet (the sheet carries a
-     "Lihat Combination" button for that). Tapping anywhere else on a slot
+     "View Combination" button for that). Tapping anywhere else on a slot
      or result row previews that row's item; tapping a raw-ore mini icon
      previews that ore. */
   document.addEventListener("click", function (e) {
@@ -451,7 +475,7 @@
       + '<div><h3>' + c.name + '</h3><p>' + CAT_LABEL[c.cat] + ' Combination — Level ' + c.level + '</p>'
       + '<p class="nvm-combine__modal-race">' + RACE_LABEL[c.race] + '</p></div></div>'
       + '<div class="nvm-combine__tabs" role="tablist">' + tabs.join("") + '</div>'
-      + '<p class="nvm-combine__tap-hint">' + (IS_TOUCH ? "Ketuk item untuk melihat detailnya" : "Arahkan kursor ke item untuk melihat detailnya") + '</p>'
+      + '<p class="nvm-combine__tap-hint">' + (IS_TOUCH ? "Tap an item to see its details" : "Hover over an item to see its details") + '</p>'
       + '<div class="nvm-combine__modal-cols"><div class="nvm-combine__mats"><h4>Material Needed</h4><div class="nvm-combine__slots">' + slots.join("") + '</div></div>'
       + '<div class="nvm-combine__side"><h4>Combination Fee</h4><p class="nvm-combine__fee">' + money(m.fee) + ' Money</p>'
       + '<h4>Combination Result</h4><div class="nvm-combine__results">' + results.join("") + '</div>'

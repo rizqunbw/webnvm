@@ -178,6 +178,8 @@
    full-width instead of floating. */
 .nvm-combine__tooltip--sheet-body { position: relative; pointer-events: auto; width: auto; max-width: none; background: transparent; border: none; box-shadow: none; padding: 0; }
 .nvm-combine__tooltip--sheet-body .nvm-combine__tt-row { grid-template-columns: 104px 1fr; }
+/* The simple sheet has no [Description] label, so the desc text needs its own gap. */
+.nvm-combine__tooltip--sheet-body .nvm-combine__tt-desc { margin-top: 8px; }
 .nvm-combine__sheet-cta { display: block; width: 100%; margin-top: 14px; padding: 12px; border-radius: 10px; border: 1px solid rgba(114, 229, 243, .5); background: rgba(114, 229, 243, .12); color: #72e5f3; font-weight: 700; font-size: 15px; cursor: pointer; }
 .nvm-combine__sheet-cta:active { background: rgba(114, 229, 243, .22); }
 
