@@ -138,7 +138,7 @@
 .nvm-combine__tooltip .nvm-combine__tt-value.is-red { color: #ff0000; }
 .nvm-combine__tooltip .nvm-combine__tt-desc-label { color: #8dacda; margin-top: 6px; }
 .nvm-combine__tooltip .nvm-combine__tt-desc { color: #d1d1d1; }
-.nvm-combine__tooltip .nvm-combine__tt-feather { width: 16px; height: 16px; vertical-align: middle; margin-right: 4px; }
+.nvm-combine__tooltip .nvm-combine__tt-feather { width: 16px; height: auto; vertical-align: middle; margin-right: 4px; }
 .nvm-combine__tooltip .nvm-combine__tt-action { width: 20px; height: 20px; vertical-align: middle; margin-right: 2px; }
 /* Preview badge: a small magnifier on the image corner so players know
    the item can be hovered for a preview. The wrapper is position:relative;
