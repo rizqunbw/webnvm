@@ -118,11 +118,12 @@
 /* ---------- hover tooltip (in-game style) + preview badge ---------- */
 /* The tooltip element is appended to <body> by combine.js, so these rules
    are top-level (not under #nvm-combine). It mirrors the in-game tooltip:
-   dark bg rgba(24,30,38), blue title #0099FF, labels #8DACDA right-aligned,
-   values #D1D1D1, red #FF0000, icon box top-right, no blue border. */
+   dark bg rgba(24,30,38), title color per grade from the data (REA FUN_005da000:
+   Normal #C8D9FF, Rare B #FFFF80, Type C #FC9D07, Rare D #0099FF), labels #8DACDA
+   right-aligned, values #D1D1D1, red #FF0000, icon box top-right, no blue border. */
 .nvm-combine__tooltip { position: fixed; z-index: 100000; pointer-events: none; background: rgba(24, 30, 38, .96); color: #eaf2f8; font-size: 14px; line-height: 1.5; padding: 12px 14px; width: max-content; max-width: 340px; box-shadow: 0 12px 32px rgba(0, 0, 0, .6); }
 .nvm-combine__tooltip[hidden] { display: none; }
-.nvm-combine__tooltip .nvm-combine__tt-title { color: #0099ff; font-weight: 600; padding-right: 80px; margin-bottom: 6px; }
+.nvm-combine__tooltip .nvm-combine__tt-title { font-weight: 600; padding-right: 80px; margin-bottom: 6px; }
 .nvm-combine__tooltip .nvm-combine__tt-icon { position: absolute; top: 12px; right: 14px; width: 64px; height: 64px; background: #000; border: 1px solid #46505f; display: flex; align-items: center; justify-content: center; }
 .nvm-combine__tooltip .nvm-combine__tt-icon img { width: 64px; height: 64px; object-fit: contain; }
 .nvm-combine__tooltip .nvm-combine__tt-row { display: grid; grid-template-columns: 118px 1fr; gap: 8px; }

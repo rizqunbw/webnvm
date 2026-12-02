@@ -113,7 +113,7 @@
     var d = TT_DATA && TT_DATA[key];
     if (!d) return null;
     var L = TT_LABELS || {};
-    var h = '<div class="nvm-combine__tt-title">' + d.name + '</div>'
+    var h = '<div class="nvm-combine__tt-title" style="color:' + (d.titleColor || "#0099ff") + '">' + d.name + '</div>'
       + '<div class="nvm-combine__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '" alt=""></div>';
     h += ttRow(L.type || "Type", d.type);
     h += ttRow(L.level || "Required Level", d.level, d.levelRed);
