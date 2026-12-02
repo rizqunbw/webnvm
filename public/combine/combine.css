@@ -127,12 +127,15 @@
 /* Owner 2026-12-02 18:27 (Saint Nias Rove screenshot): "Defense Success Rate"
    must NOT wrap ("Rate" fell to a second line) and "Force Attack power %9
    Increase" must NOT wrap ("Increase" fell below) — in-game the tooltip just
-   gets WIDER sideways. So: the label column sizes to its widest label
-   (max-content, no fixed 118px), label + value never wrap, and the tooltip
-   cap is 560px instead of 340px. The [Description] still wraps (max 320px)
-   so a long desc does not drive the width. On narrow screens (<=700px) a
-   470px tooltip cannot fit, so wrapping is allowed there again. */
-.nvm-combine__tooltip .nvm-combine__tt-row { display: grid; grid-template-columns: max-content 1fr; gap: 8px; }
+   gets WIDER sideways. So: label + value never wrap, and the tooltip cap is
+   560px instead of 340px. The label column is ONE shared width (160px) so
+   all values start at the same x, like in-game (per-row max-content made the
+   values stair-step — each row is its own grid). 160px fits the longest
+   label, "Defense Success Rate" (~130px Titillium Web, ~155px DejaVu, with
+   margin). The [Description] still wraps (max 320px) so a long desc does not
+   drive the width. On narrow screens (<=700px) a ~470px tooltip cannot fit,
+   so the 340px cap + 118px column + wrapping return. */
+.nvm-combine__tooltip .nvm-combine__tt-row { display: grid; grid-template-columns: 160px 1fr; gap: 8px; }
 .nvm-combine__tooltip[hidden] { display: none; }
 .nvm-combine__tooltip .nvm-combine__tt-title { font-weight: 600; margin-bottom: 6px; text-align: center; }
 .nvm-combine__tooltip .nvm-combine__tt-icon { position: absolute; top: 36px; right: 14px; width: 64px; height: 64px; background: #000; border: 1px solid #46505f; display: flex; align-items: center; justify-content: center; }
@@ -147,9 +150,11 @@
 .nvm-combine__tooltip .nvm-combine__tt-desc-label { color: #8dacda; margin-top: 6px; }
 .nvm-combine__tooltip .nvm-combine__tt-desc { color: #d1d1d1; max-width: 320px; }
 @media (max-width: 700px) {
-  /* Narrow screens: a ~470px tooltip cannot fit, so the 340px cap + wrapping
-     return (same as before this fix). Desktop keeps the wide, no-wrap layout. */
+  /* Narrow screens: a ~470px tooltip cannot fit, so the 340px cap + 118px
+     column + wrapping return (same as before this fix). Desktop keeps the
+     wide, no-wrap layout. */
   .nvm-combine__tooltip { max-width: 340px; }
+  .nvm-combine__tooltip .nvm-combine__tt-row { grid-template-columns: 118px 1fr; }
   .nvm-combine__tooltip .nvm-combine__tt-label,
   .nvm-combine__tooltip .nvm-combine__tt-value { white-space: normal; }
 }
