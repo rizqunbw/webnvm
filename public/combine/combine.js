@@ -117,9 +117,9 @@
     if (!d) return null;
     var L = TT_LABELS || {};
     var h = '<div class="nvm-combine__tt-title" style="color:' + (d.titleColor || "#0099ff") + '">' + d.name + '</div>'
-      + '<div class="nvm-combine__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '" alt=""></div>';
+      + '<div class="nvm-combine__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '"></div>';
     var acts = ["exchange", "sell", "drop", "store"], a = "", j;
-    for (j = 0; j < 4; j++) a += '<img class="nvm-combine__tt-action" src="' + TT_ICONS[acts[j] + (d.action[j] ? "-yes" : "-no")] + '" alt="">';
+    for (j = 0; j < 4; j++) a += '<img class="nvm-combine__tt-action" src="' + TT_ICONS[acts[j] + (d.action[j] ? "-yes" : "-no")] + '">';
     if (d.kind === "resource") {
       /* REA resource tooltip (verified in-game, Newtalian): Title, Type,
          Quantity (live stack count — not on the website), Action,
@@ -139,7 +139,7 @@
     h += ttRow(L.element || "Element", d.element);
     h += ttRow(L.special || "Special Effects", d.special);
     var f = "", i;
-    for (i = 0; i < d.upgrade; i++) f += '<img class="nvm-combine__tt-feather" src="' + TT_ICONS.feather + '" alt="">';
+    for (i = 0; i < d.upgrade; i++) f += '<img class="nvm-combine__tt-feather" src="' + TT_ICONS.feather + '">';
     h += ttRow(L.upgrade || "Upgrade", f);
     h += ttRow("Action", a);
     if (d.rental) h += ttRow(L.rental || "Rental period", d.rental);
@@ -270,7 +270,7 @@
   var HQ_LABEL = { acc: "Accretia HQ", bel: "Bellato HQ", cor: "Cora HQ", belcor: "your race HQ", all: "your race HQ" };
   function normalSourceHtml(c) {
     var box = "Random Normal " + BOX_WORD[c.cat] + " Box Lv. 65, 67, 70";
-    return '<span class="nvm-combine__mini-ores"><img src="' + iconUrl("box", BOX_ICON[c.cat]) + '" alt="' + box + '" title="' + box + '" width="24" height="24" loading="lazy"></span> '
+    return '<span class="nvm-combine__mini-ores"><img src="' + iconUrl("box", BOX_ICON[c.cat]) + '" title="' + box + '" width="24" height="24" loading="lazy"></span> '
       + box + " \u2014 sold by Dragon Knight \u2014 NPC Boxes in " + HQ_LABEL[c.race];
   }
 
@@ -294,7 +294,7 @@
   function cardHtml(c) {
     return '<article class="nvm-combine__card" data-id="' + c.id + '" tabindex="0" role="button" aria-label="' + c.name + ' combination">'
       + '<span class="nvm-combine__badge">' + CAT_LABEL[c.cat] + '</span>'
-      + previewImg('<img class="nvm-combine__card-img" src="' + iconUrl(c.iconCat, c.icon) + '" alt="' + c.name + '" loading="lazy" width="66" height="66">', c.cat === "weapon" ? c.id : null)
+      + previewImg('<img class="nvm-combine__card-img" src="' + iconUrl(c.iconCat, c.icon) + '" loading="lazy" width="66" height="66">', c.cat === "weapon" ? c.id : null)
       + '<span class="nvm-combine__card-name">' + c.name + '</span>'
       + '<span class="nvm-combine__card-tags"><span class="nvm-combine__lv">Lv. ' + c.level + '</span><span class="nvm-combine__race">' + RACE_LABEL[c.race] + '</span></span>'
       + '</article>';
@@ -311,7 +311,7 @@
   var GRADE_CLASS = { B: "nvm-combine__grade-b", C: "nvm-combine__grade-c", D: "nvm-combine__grade-d" };
 
   function slotHtml(img, qty, name, src, ttKeyArg) {
-    return '<div class="nvm-combine__slot">' + previewImg('<img src="' + img + '" alt="" width="42" height="42" loading="lazy">', ttKeyArg)
+    return '<div class="nvm-combine__slot">' + previewImg('<img src="' + img + '" width="42" height="42" loading="lazy">', ttKeyArg)
       + '<span class="nvm-combine__slot-qty">×' + qty + '</span>'
       + '<span class="nvm-combine__slot-name">' + name + '</span>'
       + (src ? '<span class="nvm-combine__slot-src">' + src + '</span>' : "") + '</div>';
@@ -321,7 +321,7 @@
     var r = ore.raw;
     function rawOreImg(plus) {
       var key = "r-ore-" + c.toLowerCase() + "-" + plus;
-      return previewImg('<img src="' + iconUrl("ore", r[plus]) + '" alt="' + c + ' Ore +' + plus + '" title="' + c + ' Ore +' + plus + '" width="24" height="24" loading="lazy">', key);
+      return previewImg('<img src="' + iconUrl("ore", r[plus]) + '" title="' + c + ' Ore +' + plus + '" width="24" height="24" loading="lazy">', key);
     }
     return ore.name + ' — obtained from Processing ' + c + ' Ore +1 / +2 / +3'
       + ' <span class="nvm-combine__mini-ores">'
@@ -329,7 +329,7 @@
       + rawOreImg("2")
       + rawOreImg("3")
       + '</span>'
-      + '<br>Raw ore comes from Mining, or from a <img src="' + iconUrl("box", ORE_BOX_ICON) + '" alt="Random Ore Box" title="Random Ore Box" class="nvm-combine__ore-box" width="24" height="24" loading="lazy"> Random Ore Box sold by NPC Ore in your race HQ';
+      + '<br>Raw ore comes from Mining, or from a <img src="' + iconUrl("box", ORE_BOX_ICON) + '" title="Random Ore Box" class="nvm-combine__ore-box" width="24" height="24" loading="lazy"> Random Ore Box sold by NPC Ore in your race HQ';
   }
 
   function resOreKey(name) { return "r-" + name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
@@ -345,7 +345,7 @@
     var slots = [];
     slots.push(slotHtml(iconUrl(c.iconCat, c.icon), 1, c.name, normalSourceHtml(c), c.cat === "weapon" ? c.id : null));
     slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Dropped by Prince Hellar in Sette", "r-flawless"));
-    slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", 'Can be bought at the <img src="' + CASH_SHOP_IMG + '" alt="Cash Shop" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy">', "r-mec"));
+    slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", 'Can be bought at the <img src="' + CASH_SHOP_IMG + '" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy">', "r-mec"));
     slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA), resOreKey(c.oreA.name)));
     if (isRecipe) {
       var rn = "Lv. " + c.level + " Type " + grade + " " + RECIPE_WORD[c.cat] + " Recipe";
@@ -363,7 +363,7 @@
        grade result at +0, 7 Slots. */
     var ch = isRecipe ? c.chances.recipe : c.chances.ore;
     function resultRow(pctVal, gradeClass, name, note, ttKeyArg) {
-      return '<div class="nvm-combine__result ' + gradeClass + '">' + previewImg('<img src="' + iconUrl(c.iconCat, c.icon) + '" alt="" width="42" height="42" loading="lazy">', ttKeyArg) + '<div class="nvm-combine__result-body">'
+      return '<div class="nvm-combine__result ' + gradeClass + '">' + previewImg('<img src="' + iconUrl(c.iconCat, c.icon) + '" width="42" height="42" loading="lazy">', ttKeyArg) + '<div class="nvm-combine__result-body">'
         + '<span class="nvm-combine__result-pct">' + pct(pctVal) + '%</span>'
         + '<span class="nvm-combine__result-name">' + name + '</span>'
         + '<span class="nvm-combine__result-note">' + note + '</span></div></div>';
@@ -387,7 +387,7 @@
     });
 
     return '<div class="nvm-combine__modal-head">'
-      + previewImg('<img src="' + iconUrl(c.iconCat, c.icon) + '" alt="' + c.name + '" width="64" height="64">', c.cat === "weapon" ? c.id : null)
+      + previewImg('<img src="' + iconUrl(c.iconCat, c.icon) + '" width="64" height="64">', c.cat === "weapon" ? c.id : null)
       + '<div><h3>' + c.name + '</h3><p>' + CAT_LABEL[c.cat] + ' Combination — Level ' + c.level + '</p>'
       + '<p class="nvm-combine__modal-race">' + RACE_LABEL[c.race] + '</p></div></div>'
       + '<div class="nvm-combine__tabs" role="tablist">' + tabs.join("") + '</div>'
