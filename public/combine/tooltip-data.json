@@ -5315,6 +5315,7 @@
    "iconCat": "box",
    "titleColor": "#C8D9FF",
    "type": "Box item",
+   "reqLevel": 1,
    "action": [
     true,
     true,
@@ -5351,6 +5352,7 @@
    "iconCat": "box",
    "titleColor": "#C8D9FF",
    "type": "Box item",
+   "reqLevel": 1,
    "action": [
     true,
     true,
@@ -5387,6 +5389,7 @@
    "iconCat": "box",
    "titleColor": "#C8D9FF",
    "type": "Box item",
+   "reqLevel": 1,
    "action": [
     true,
     true,
@@ -5423,6 +5426,7 @@
    "iconCat": "box",
    "titleColor": "#C8D9FF",
    "type": "Box item",
+   "reqLevel": 1,
    "action": [
     true,
     true,
@@ -5491,6 +5495,7 @@
    "iconCat": "box",
    "titleColor": "#C8D9FF",
    "type": "Box item",
+   "reqLevel": 1,
    "action": [
     true,
     true,
@@ -5527,6 +5532,7 @@
    "iconCat": "box",
    "titleColor": "#C8D9FF",
    "type": "Box item",
+   "reqLevel": 1,
    "action": [
     true,
     true,
@@ -5563,6 +5569,7 @@
    "iconCat": "box",
    "titleColor": "#C8D9FF",
    "type": "Box item",
+   "reqLevel": 1,
    "action": [
     true,
     true,
@@ -5599,6 +5606,7 @@
    "iconCat": "box",
    "titleColor": "#C8D9FF",
    "type": "Box item",
+   "reqLevel": 1,
    "action": [
     true,
     true,

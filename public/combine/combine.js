@@ -121,12 +121,15 @@
     var acts = ["exchange", "sell", "drop", "store"], a = "", j;
     for (j = 0; j < 4; j++) a += '<img class="nvm-combine__tt-action" src="' + TT_ICONS[acts[j] + (d.action[j] ? "-yes" : "-no")] + '">';
     if (d.kind === "resource" || d.kind === "box") {
-      /* REA resource/box tooltip (resource verified in-game, Newtalian;
-         boxes same shape: categories 29/30/31 skip Hand/Ammo/Attack/Force
-         Attack): Title, Type, Quantity (live stack count — not on the
-         website), Action, [Description]. The 64x64 icon sits on the
-         Type/Action rows. Box Type "Box item" = Language serial 2162. */
+      /* REA resource/box tooltip (both verified in-game 2 Dec: Newtalian +
+         Mega Energy Core for resources; 250x Random Normal Weapon Box +
+         Gpack Starter for boxes): Title, Type, [Required Level — BOXES
+         ONLY, BoxItem.xlsx LvLim; resources show none], Quantity (live
+         stack count — not on the website), Action, [Description]. The
+         64x64 icon sits on the Type/Required Level/Action rows. Box Type
+         "Box item" = Language serial 2162 (box builder FUN_00600520). */
       h += ttRow(L.type || "Type", d.type, false, true);
+      if (d.kind === "box") h += ttRow(L.level || "Required Level", d.reqLevel, false, true);
       h += ttRow("Action", a, false, true);
     } else {
     h += ttRow(L.type || "Type", d.type, false, true);
