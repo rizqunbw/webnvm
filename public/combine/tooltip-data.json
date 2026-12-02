@@ -5307,6 +5307,326 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "b-box-gloves": {
+   "kind": "box",
+   "name": "Random Normal Gloves Box Lv. 65, 67, 70",
+   "icon": 259,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "1 random Normal Gloves",
+     "#66FF00"
+    ],
+    [
+     " of ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65, Lv. 67, or Lv. 70",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "b-box-helmet": {
+   "kind": "box",
+   "name": "Random Normal Helmet Box Lv. 65, 67, 70",
+   "icon": 256,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "1 random Normal Helmet",
+     "#66FF00"
+    ],
+    [
+     " of ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65, Lv. 67, or Lv. 70",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "b-box-lower": {
+   "kind": "box",
+   "name": "Random Normal Lower Box Lv. 65, 67, 70",
+   "icon": 258,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "1 random Normal Lower",
+     "#66FF00"
+    ],
+    [
+     " of ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65, Lv. 67, or Lv. 70",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "b-box-ore": {
+   "kind": "box",
+   "name": "Random Ore Box",
+   "icon": 680,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "250 pcs random Ore",
+     "#66FF00"
+    ],
+    [
+     " (+1, +2, +3): ",
+     "#D1D1D1"
+    ],
+    [
+     "Blue",
+     "#00BFFF"
+    ],
+    [
+     ", ",
+     "#D1D1D1"
+    ],
+    [
+     "Red",
+     "#FF5555"
+    ],
+    [
+     ", ",
+     "#D1D1D1"
+    ],
+    [
+     "Yellow",
+     "#FFD700"
+    ],
+    [
+     ", ",
+     "#D1D1D1"
+    ],
+    [
+     "Green",
+     "#55DD55"
+    ],
+    [
+     ", or ",
+     "#D1D1D1"
+    ],
+    [
+     "Black",
+     "#AAAAAA"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "b-box-shield": {
+   "kind": "box",
+   "name": "Random Normal Shield Box Lv. 65, 67, 70",
+   "icon": 266,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "1 random Normal Shield",
+     "#66FF00"
+    ],
+    [
+     " of ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65, Lv. 67, or Lv. 70",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "b-box-shoes": {
+   "kind": "box",
+   "name": "Random Normal Shoes Box Lv. 65, 67, 70",
+   "icon": 260,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "1 random Normal Shoes",
+     "#66FF00"
+    ],
+    [
+     " of ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65, Lv. 67, or Lv. 70",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "b-box-upper": {
+   "kind": "box",
+   "name": "Random Normal Upper Box Lv. 65, 67, 70",
+   "icon": 257,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "1 random Normal Upper",
+     "#66FF00"
+    ],
+    [
+     " of ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65, Lv. 67, or Lv. 70",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "b-box-weapon": {
+   "kind": "box",
+   "name": "Random Normal Weapon Box Lv. 65, 67, 70",
+   "icon": 245,
+   "iconCat": "box",
+   "titleColor": "#C8D9FF",
+   "type": "Box item",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "This box contains ",
+     "#D1D1D1"
+    ],
+    [
+     "1 random Normal Weapon",
+     "#66FF00"
+    ],
+    [
+     " of ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65, Lv. 67, or Lv. 70",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
   }
  }
 }

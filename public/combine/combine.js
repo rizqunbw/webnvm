@@ -120,10 +120,12 @@
       + '<div class="nvm-combine__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '"></div>';
     var acts = ["exchange", "sell", "drop", "store"], a = "", j;
     for (j = 0; j < 4; j++) a += '<img class="nvm-combine__tt-action" src="' + TT_ICONS[acts[j] + (d.action[j] ? "-yes" : "-no")] + '">';
-    if (d.kind === "resource") {
-      /* REA resource tooltip (verified in-game, Newtalian): Title, Type,
-         Quantity (live stack count — not on the website), Action,
-         [Description]. The 64x64 icon sits on the Type/Action rows. */
+    if (d.kind === "resource" || d.kind === "box") {
+      /* REA resource/box tooltip (resource verified in-game, Newtalian;
+         boxes same shape: categories 29/30/31 skip Hand/Ammo/Attack/Force
+         Attack): Title, Type, Quantity (live stack count — not on the
+         website), Action, [Description]. The 64x64 icon sits on the
+         Type/Action rows. Box Type "Box item" = Language serial 2162. */
       h += ttRow(L.type || "Type", d.type, false, true);
       h += ttRow("Action", a, false, true);
     } else {
@@ -270,7 +272,7 @@
   var HQ_LABEL = { acc: "Accretia HQ", bel: "Bellato HQ", cor: "Cora HQ", belcor: "your race HQ", all: "your race HQ" };
   function normalSourceHtml(c) {
     var box = "Random Normal " + BOX_WORD[c.cat] + " Box Lv. 65, 67, 70";
-    return '<span class="nvm-combine__mini-ores"><img src="' + iconUrl("box", BOX_ICON[c.cat]) + '" title="' + box + '" width="24" height="24" loading="lazy"></span> '
+    return '<span class="nvm-combine__mini-ores">' + previewImg('<img src="' + iconUrl("box", BOX_ICON[c.cat]) + '" title="' + box + '" width="24" height="24" loading="lazy">', "b-box-" + BOX_WORD[c.cat].toLowerCase()) + '</span> '
       + box + " \u2014 sold by Dragon Knight \u2014 NPC Boxes in " + HQ_LABEL[c.race];
   }
 
@@ -329,7 +331,7 @@
       + rawOreImg("2")
       + rawOreImg("3")
       + '</span>'
-      + '<br>Raw ore comes from Mining, or from a <img src="' + iconUrl("box", ORE_BOX_ICON) + '" title="Random Ore Box" class="nvm-combine__ore-box" width="24" height="24" loading="lazy"> Random Ore Box sold by NPC Ore in your race HQ';
+      + '<br>Raw ore comes from Mining, or from a <span class="nvm-combine__ore-box-wrap">' + previewImg('<img src="' + iconUrl("box", ORE_BOX_ICON) + '" title="Random Ore Box" class="nvm-combine__ore-box" width="24" height="24" loading="lazy">', "b-box-ore") + '</span> Random Ore Box sold by NPC Ore in your race HQ';
   }
 
   function resOreKey(name) { return "r-" + name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
