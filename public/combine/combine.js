@@ -76,10 +76,13 @@
   }
 
   /* ---------- hover tooltip (in-game style) ---------- */
-  /* Tooltip data: generated from WeaponItem.xlsx + Language.xlsx +
-     TimerItem.xlsx by ~/workspace/rea-work/gen_tooltip_data.py.
-     Keyed by combo id ("w-beam-saber-65") for the Normal weapon and
-     "<id>:<grade>" for a result ("w-beam-saber-65:D"). NO item codes
+  /* Tooltip data: generated from WeaponItem.xlsx + ResourceItem.xlsx +
+     OreItem.xlsx + Language.xlsx + TimerItem.xlsx by
+     ~/workspace/rea-work/gen_tooltip_data.py (weapons) and
+     gen_resource_tooltip_data.py (resources). Keyed by combo id
+     ("w-beam-saber-65") for the Normal weapon and "<id>:<grade>" for a
+     result ("w-beam-saber-65:D"); resources by slug ("r-newtalian",
+     "r-flawless", "r-recipe-weapon-65-b", "r-ore-blue-3"). NO item codes
      are published — the JSON holds names + stats only. */
   var TT_DATA_URL = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/combine/tooltip-data.json";
   var TT_ICONS = {
@@ -115,6 +118,15 @@
     var L = TT_LABELS || {};
     var h = '<div class="nvm-combine__tt-title" style="color:' + (d.titleColor || "#0099ff") + '">' + d.name + '</div>'
       + '<div class="nvm-combine__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '" alt=""></div>';
+    var acts = ["exchange", "sell", "drop", "store"], a = "", j;
+    for (j = 0; j < 4; j++) a += '<img class="nvm-combine__tt-action" src="' + TT_ICONS[acts[j] + (d.action[j] ? "-yes" : "-no")] + '" alt="">';
+    if (d.kind === "resource") {
+      /* REA resource tooltip (verified in-game, Newtalian): Title, Type,
+         Quantity (live stack count — not on the website), Action,
+         [Description]. The 64x64 icon sits on the Type/Action rows. */
+      h += ttRow(L.type || "Type", d.type, false, true);
+      h += ttRow("Action", a, false, true);
+    } else {
     h += ttRow(L.type || "Type", d.type, false, true);
     h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
     h += ttRow(L.hand || "Hand(s) Used", d.hand, false, true);
@@ -126,13 +138,12 @@
     h += ttRow(L.force || "Force Attack", d.force);
     h += ttRow(L.element || "Element", d.element);
     h += ttRow(L.special || "Special Effects", d.special);
-    var f = "", i, j;
+    var f = "", i;
     for (i = 0; i < d.upgrade; i++) f += '<img class="nvm-combine__tt-feather" src="' + TT_ICONS.feather + '" alt="">';
     h += ttRow(L.upgrade || "Upgrade", f);
-    var acts = ["exchange", "sell", "drop", "store"], a = "";
-    for (j = 0; j < 4; j++) a += '<img class="nvm-combine__tt-action" src="' + TT_ICONS[acts[j] + (d.action[j] ? "-yes" : "-no")] + '" alt="">';
     h += ttRow("Action", a);
     if (d.rental) h += ttRow(L.rental || "Rental period", d.rental);
+    }
     if (d.desc && d.desc.length) {
       h += '<div class="nvm-combine__tt-desc-label">' + (L.desc || "[Description]") + '</div><div class="nvm-combine__tt-desc">';
       d.desc.forEach(function (seg) { h += '<span style="color:' + seg[1] + '">' + seg[0] + '</span>'; });
@@ -164,7 +175,8 @@
   function ttHide() { if (ttEl) ttEl.hidden = true; }
   /* Wraps an item image: carries the tooltip key and a small magnifier
      badge on the image corner so players know the item can be previewed.
-     Only for weapons (tooltip data covers weapons only for now). */
+     Weapons (tooltip data covers weapons) and resources (processed ores,
+     Flawless, MEC, recipes, raw ores). */
   function previewImg(imgHtml, ttKeyArg) {
     if (!ttKeyArg) return imgHtml;
     return '<span class="nvm-combine__img-wrap" data-tt="' + ttKeyArg + '">' + imgHtml
@@ -270,13 +282,22 @@
   function oreSourceHtml(ore) {
     var c = ore.color;
     var r = ore.raw;
+    function rawOreImg(plus) {
+      var key = "r-ore-" + c.toLowerCase() + "-" + plus;
+      return previewImg('<img src="' + iconUrl("ore", r[plus]) + '" alt="' + c + ' Ore +' + plus + '" title="' + c + ' Ore +' + plus + '" width="24" height="24" loading="lazy">', key);
+    }
     return ore.name + ' — obtained from Processing ' + c + ' Ore +1 / +2 / +3'
       + ' <span class="nvm-combine__mini-ores">'
-      + '<img src="' + iconUrl("ore", r["1"]) + '" alt="' + c + ' Ore +1" title="' + c + ' Ore +1" width="24" height="24" loading="lazy">'
-      + '<img src="' + iconUrl("ore", r["2"]) + '" alt="' + c + ' Ore +2" title="' + c + ' Ore +2" width="24" height="24" loading="lazy">'
-      + '<img src="' + iconUrl("ore", r["3"]) + '" alt="' + c + ' Ore +3" title="' + c + ' Ore +3" width="24" height="24" loading="lazy">'
+      + rawOreImg("1")
+      + rawOreImg("2")
+      + rawOreImg("3")
       + '</span>'
       + '<br>Raw ore comes from Mining, or from a <img src="' + iconUrl("box", ORE_BOX_ICON) + '" alt="Random Ore Box" title="Random Ore Box" class="nvm-combine__ore-box" width="24" height="24" loading="lazy"> Random Ore Box sold by NPC Ore in your race HQ';
+  }
+
+  function resOreKey(name) { return "r-" + name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
+  function resRecipeKey(cat, level, grade) {
+    return "r-recipe-" + RECIPE_WORD[cat].toLowerCase() + "-" + level + "-" + grade.toLowerCase();
   }
 
   function detailHtml(c, mode) {
@@ -286,14 +307,14 @@
     var m = c.mat;
     var slots = [];
     slots.push(slotHtml(iconUrl(c.iconCat, c.icon), 1, c.name, normalSourceHtml(c), c.cat === "weapon" ? c.id : null));
-    slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Dropped by Prince Hellar in Sette"));
-    slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", 'Can be bought at the <img src="' + CASH_SHOP_IMG + '" alt="Cash Shop" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy">'));
-    slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA)));
+    slots.push(slotHtml(iconUrl("resource", FLAWLESS_ICON), m.flawless, "Flawless Metallic Crystal", "Dropped by Prince Hellar in Sette", "r-flawless"));
+    slots.push(slotHtml(iconUrl("resource", MEC_ICON), m.mec, "Mega Energy Core", 'Can be bought at the <img src="' + CASH_SHOP_IMG + '" alt="Cash Shop" class="nvm-combine__cash-shop-btn" width="70" height="20" loading="lazy">', "r-mec"));
+    slots.push(slotHtml(iconUrl("resource", c.oreA.icon), m.ore, c.oreA.name, oreSourceHtml(c.oreA), resOreKey(c.oreA.name)));
     if (isRecipe) {
       var rn = "Lv. " + c.level + " Type " + grade + " " + RECIPE_WORD[c.cat] + " Recipe";
-      slots.push(slotHtml(iconUrl("resource", c.recipeIcons[grade]), 1, rn, "Obtained from Gacha Box"));
+      slots.push(slotHtml(iconUrl("resource", c.recipeIcons[grade]), 1, rn, "Obtained from Gacha Box", resRecipeKey(c.cat, c.level, grade)));
     } else {
-      slots.push(slotHtml(iconUrl("resource", c.oreB.icon), m.ore, c.oreB.name, oreSourceHtml(c.oreB)));
+      slots.push(slotHtml(iconUrl("resource", c.oreB.icon), m.ore, c.oreB.name, oreSourceHtml(c.oreB), resOreKey(c.oreB.name)));
     }
 
     /* Result list: one row per Excel outcome. Each row shows its % chance

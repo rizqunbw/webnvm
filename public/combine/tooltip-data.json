@@ -3887,6 +3887,1426 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "r-baytalrous": {
+   "kind": "resource",
+   "name": "Baytalrous",
+   "icon": 11,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Staff, Pants and Cora Armour production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-crotalian": {
+   "kind": "resource",
+   "name": "Crotalian",
+   "icon": 16,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Staff, Pants and Accretia Armor production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-dutalrous": {
+   "kind": "resource",
+   "name": "Dutalrous",
+   "icon": 14,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Arrow, Gloves and Cora Armour production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-flawless": {
+   "kind": "resource",
+   "name": "Flawless Metallic Crystal",
+   "icon": 346,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Required ",
+     "#D1D1D1"
+    ],
+    [
+     "crafting material",
+     "#66FF00"
+    ],
+    [
+     " for high-level weapon, shield, and armor combinations at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-mec": {
+   "kind": "resource",
+   "name": "Mega Energy Core",
+   "icon": 347,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "An ",
+     "#D1D1D1"
+    ],
+    [
+     "energy material",
+     "#66FF00"
+    ],
+    [
+     " used in high-level equipment combinations at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-motalian": {
+   "kind": "resource",
+   "name": "Motalian",
+   "icon": 17,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Firearm, Helmet and Accretia Armor production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-newtalian": {
+   "kind": "resource",
+   "name": "Newtalian",
+   "icon": 20,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Melee Weapon, Shoes and Accretia Armor production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-niotalrous": {
+   "kind": "resource",
+   "name": "Niotalrous",
+   "icon": 12,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Firearm, Helmet and Cora Armour production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-black-1": {
+   "kind": "resource",
+   "name": "Black Ore+1",
+   "icon": 15,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Low quality black ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-black-2": {
+   "kind": "resource",
+   "name": "Black Ore+2",
+   "icon": 14,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Middle quality black ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-black-3": {
+   "kind": "resource",
+   "name": "Black Ore+3",
+   "icon": 13,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "High quality black ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-blue-1": {
+   "kind": "resource",
+   "name": "Blue Ore+1",
+   "icon": 3,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Low quality blue ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-blue-2": {
+   "kind": "resource",
+   "name": "Blue Ore+2",
+   "icon": 2,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Middle quality blue ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-blue-3": {
+   "kind": "resource",
+   "name": "Blue Ore+3",
+   "icon": 1,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "High quality blue ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-green-1": {
+   "kind": "resource",
+   "name": "Green Ore+1",
+   "icon": 12,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Low quality green ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-green-2": {
+   "kind": "resource",
+   "name": "Green Ore+2",
+   "icon": 11,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Middle quality green ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-green-3": {
+   "kind": "resource",
+   "name": "Green Ore+3",
+   "icon": 10,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "High quality green ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-red-1": {
+   "kind": "resource",
+   "name": "Red Ore+1",
+   "icon": 6,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Low quality red ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-red-2": {
+   "kind": "resource",
+   "name": "Red Ore+2",
+   "icon": 5,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Middle quality red ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-red-3": {
+   "kind": "resource",
+   "name": "Red Ore+3",
+   "icon": 4,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "High quality red ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-yellow-1": {
+   "kind": "resource",
+   "name": "Yellow Ore+1",
+   "icon": 9,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Low quality yellow ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-yellow-2": {
+   "kind": "resource",
+   "name": "Yellow Ore+2",
+   "icon": 8,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Middle quality yellow ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-ore-yellow-3": {
+   "kind": "resource",
+   "name": "Yellow Ore+3",
+   "icon": 7,
+   "iconCat": "ore",
+   "titleColor": "#C8D9FF",
+   "type": "Ore",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "High quality yellow ores acquired from processed Halostone",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-protalrous": {
+   "kind": "resource",
+   "name": "Protalrous",
+   "icon": 15,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Melee Weapon, Shoes and Cora Armour production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-armor-65-b": {
+   "kind": "resource",
+   "name": "Lv. 65 Type B Armor Recipe",
+   "icon": 513,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-armor-65-d": {
+   "kind": "resource",
+   "name": "Lv. 65 Type D Armor Recipe",
+   "icon": 514,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-armor-67-b": {
+   "kind": "resource",
+   "name": "Lv. 67 Type B Armor Recipe",
+   "icon": 515,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-armor-67-c": {
+   "kind": "resource",
+   "name": "Lv. 67 Type C Armor Recipe",
+   "icon": 516,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-armor-67-d": {
+   "kind": "resource",
+   "name": "Lv. 67 Type D Armor Recipe",
+   "icon": 517,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-armor-70-b": {
+   "kind": "resource",
+   "name": "Lv. 70 Type B Armor Recipe",
+   "icon": 518,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-armor-70-c": {
+   "kind": "resource",
+   "name": "Lv. 70 Type C Armor Recipe",
+   "icon": 519,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-armor-70-d": {
+   "kind": "resource",
+   "name": "Lv. 70 Type D Armor Recipe",
+   "icon": 520,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-shield-65-b": {
+   "kind": "resource",
+   "name": "Lv. 65 Type B Shield Recipe",
+   "icon": 338,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-shield-65-d": {
+   "kind": "resource",
+   "name": "Lv. 65 Type D Shield Recipe",
+   "icon": 339,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-shield-67-b": {
+   "kind": "resource",
+   "name": "Lv. 67 Type B Shield Recipe",
+   "icon": 340,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-shield-67-c": {
+   "kind": "resource",
+   "name": "Lv. 67 Type C Shield Recipe",
+   "icon": 341,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-shield-67-d": {
+   "kind": "resource",
+   "name": "Lv. 67 Type D Shield Recipe",
+   "icon": 342,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-shield-70-b": {
+   "kind": "resource",
+   "name": "Lv. 70 Type B Shield Recipe",
+   "icon": 343,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-shield-70-c": {
+   "kind": "resource",
+   "name": "Lv. 70 Type C Shield Recipe",
+   "icon": 344,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-shield-70-d": {
+   "kind": "resource",
+   "name": "Lv. 70 Type D Shield Recipe",
+   "icon": 345,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-weapon-65-b": {
+   "kind": "resource",
+   "name": "Lv. 65 Type B Weapon Recipe",
+   "icon": 330,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-weapon-65-d": {
+   "kind": "resource",
+   "name": "Lv. 65 Type D Weapon Recipe",
+   "icon": 331,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-weapon-67-b": {
+   "kind": "resource",
+   "name": "Lv. 67 Type B Weapon Recipe",
+   "icon": 332,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-weapon-67-c": {
+   "kind": "resource",
+   "name": "Lv. 67 Type C Weapon Recipe",
+   "icon": 333,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-weapon-67-d": {
+   "kind": "resource",
+   "name": "Lv. 67 Type D Weapon Recipe",
+   "icon": 334,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-weapon-70-b": {
+   "kind": "resource",
+   "name": "Lv. 70 Type B Weapon Recipe",
+   "icon": 335,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-weapon-70-c": {
+   "kind": "resource",
+   "name": "Lv. 70 Type C Weapon Recipe",
+   "icon": 336,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-recipe-weapon-70-d": {
+   "kind": "resource",
+   "name": "Lv. 70 Type D Weapon Recipe",
+   "icon": 337,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Use this ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " as a material when combining ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-setalian": {
+   "kind": "resource",
+   "name": "Setalian",
+   "icon": 19,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Arrow, Gloves and Accretia Armor production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-teitalrous": {
+   "kind": "resource",
+   "name": "Teitalrous",
+   "icon": 13,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Shield, Shirt and Cora Armour production.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "r-tutalian": {
+   "kind": "resource",
+   "name": "Tutalian",
+   "icon": 18,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in Shield, Shirt and Accretia Armor production.",
+     "#D1D1D1"
+    ]
+   ]
   }
  }
 }
