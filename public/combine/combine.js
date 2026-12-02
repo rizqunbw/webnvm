@@ -156,6 +156,8 @@
     if (!html) return;
     var el = ttElGet();
     el.innerHTML = html;
+    /* REA FUN_005eb660: the outer border is 1 px in the title/grade colour. */
+    el.style.borderColor = (TT_DATA[key] && TT_DATA[key].titleColor) || "#0099ff";
     el.hidden = false;
     ttPlace(x, y);
   }

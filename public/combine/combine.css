@@ -120,8 +120,10 @@
    are top-level (not under #nvm-combine). It mirrors the in-game tooltip:
    dark bg rgba(24,30,38), title color per grade from the data (REA FUN_005da000:
    Normal #C8D9FF, Rare B #FFFF80, Type C #FC9D07, Rare D #0099FF), labels #8DACDA
-   right-aligned, values #D1D1D1, red #FF0000, icon box top-right, no blue border. */
-.nvm-combine__tooltip { position: fixed; z-index: 100000; pointer-events: none; background: rgba(24, 30, 38, .96); color: #eaf2f8; font-size: 14px; line-height: 1.5; padding: 12px 14px; width: max-content; max-width: 340px; box-shadow: 0 12px 32px rgba(0, 0, 0, .6); }
+   right-aligned, values #D1D1D1, red #FF0000, icon box top-right. Outer border:
+   REA FUN_005eb660 draws a 1-px border in the title/grade colour (square corners,
+   no shadow, no second border) — combine.js sets borderColor per item. */
+.nvm-combine__tooltip { position: fixed; z-index: 100000; pointer-events: none; background: rgba(24, 30, 38, .96); color: #eaf2f8; font-size: 14px; line-height: 1.5; padding: 12px 14px; width: max-content; max-width: 340px; border: 1px solid #0099ff; box-shadow: 0 12px 32px rgba(0, 0, 0, .6); }
 .nvm-combine__tooltip[hidden] { display: none; }
 .nvm-combine__tooltip .nvm-combine__tt-title { font-weight: 600; margin-bottom: 6px; text-align: center; }
 .nvm-combine__tooltip .nvm-combine__tt-icon { position: absolute; top: 36px; right: 14px; width: 64px; height: 64px; background: #000; border: 1px solid #46505f; display: flex; align-items: center; justify-content: center; }
