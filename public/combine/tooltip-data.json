@@ -33,7 +33,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -65,7 +65,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -97,7 +97,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -129,7 +129,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -161,7 +161,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -193,7 +193,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -225,7 +225,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -257,7 +257,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -289,7 +289,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -321,7 +321,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -353,7 +353,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -385,7 +385,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -417,7 +417,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -449,7 +449,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -481,7 +481,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -513,7 +513,7 @@
    "force": "3156 - 4741",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -545,7 +545,7 @@
    "force": "3945 - 5926",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -577,7 +577,7 @@
    "force": "4931 - 7407",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -609,7 +609,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -641,7 +641,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -673,7 +673,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -705,7 +705,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -737,7 +737,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -769,7 +769,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -801,7 +801,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -833,7 +833,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -865,7 +865,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -897,7 +897,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -929,7 +929,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -961,7 +961,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -993,7 +993,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1025,7 +1025,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1057,7 +1057,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1089,7 +1089,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1121,7 +1121,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1153,7 +1153,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1185,7 +1185,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1217,7 +1217,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1249,7 +1249,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1281,7 +1281,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1313,7 +1313,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1345,7 +1345,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1377,7 +1377,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1409,7 +1409,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1441,7 +1441,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1473,7 +1473,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1505,7 +1505,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1537,7 +1537,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1569,7 +1569,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1601,7 +1601,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1633,7 +1633,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1665,7 +1665,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1697,7 +1697,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1729,7 +1729,7 @@
    "force": "3629 - 5452",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1761,7 +1761,7 @@
    "force": "4536 - 6815",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1793,7 +1793,7 @@
    "force": "4536 - 6815",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1825,7 +1825,7 @@
    "force": "5670 - 8518",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1857,7 +1857,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1889,7 +1889,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1921,7 +1921,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1953,7 +1953,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -1985,7 +1985,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2017,7 +2017,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2049,7 +2049,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2081,7 +2081,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2113,7 +2113,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2145,7 +2145,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2177,7 +2177,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2209,7 +2209,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2241,7 +2241,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2273,7 +2273,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2305,7 +2305,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2337,7 +2337,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2369,7 +2369,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2401,7 +2401,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2433,7 +2433,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2465,7 +2465,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2497,7 +2497,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2529,7 +2529,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2561,7 +2561,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2593,7 +2593,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2625,7 +2625,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2657,7 +2657,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2689,7 +2689,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2721,7 +2721,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2753,7 +2753,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2785,7 +2785,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2817,7 +2817,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2849,7 +2849,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2881,7 +2881,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2913,7 +2913,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2945,7 +2945,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -2977,7 +2977,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3009,7 +3009,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3041,7 +3041,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3073,7 +3073,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3105,7 +3105,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3137,7 +3137,7 @@
    "force": "4104 - 6164",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3169,7 +3169,7 @@
    "force": "5130 - 7705",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3201,7 +3201,7 @@
    "force": "5130 - 7705",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3233,7 +3233,7 @@
    "force": "6412 - 9631",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3265,7 +3265,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3297,7 +3297,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3329,7 +3329,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3361,7 +3361,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3393,7 +3393,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3425,7 +3425,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3457,7 +3457,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3489,7 +3489,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3521,7 +3521,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3553,7 +3553,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3585,7 +3585,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3617,7 +3617,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3649,7 +3649,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3681,7 +3681,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3713,7 +3713,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3745,7 +3745,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3777,7 +3777,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3809,7 +3809,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3841,7 +3841,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
@@ -3873,7 +3873,7 @@
    "force": "0 - 0",
    "element": "None",
    "special": "None",
-   "upgrade": 5,
+   "upgrade": 7,
    "action": [
     true,
     true,
