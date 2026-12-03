@@ -127,3 +127,23 @@
 #nvm-shop .nvm-shop__race-pill { background: #0b1a1e; border: 1px solid #1e3238; color: #b2c0ce; border-radius: 999px; padding: 3px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
 #nvm-shop .nvm-shop__race-pill:hover { border-color: #72e5f3; color: #fff; }
 #nvm-shop .nvm-shop__race-pill.is-active { background: #72e5f3; border-color: #72e5f3; color: #061012; }
+
+@media (max-width: 700px) {
+  /* Phones: the WHOLE modal (nameplate + Trade window + note) must fit
+     the viewport height with NO scrolling (owner 2026-12-04: "kegedean
+     di hp" — at 342px wide the window alone is 768px tall, so Total/OK
+     fell below the fold on a 390x844 phone). The window height follows
+     from its aspect-ratio, so cap the inner WIDTH by the available
+     height: (viewport height − 170px budget for nameplate + note +
+     overlay padding) × 228/512. Measured on 390x844: nameplate 80px
+     (with race pills), note 42px, overlay padding 24px = 146px; the
+     170px budget leaves ~24px slack. Width-based sizing (NOT a
+     transform scale) keeps tap tooltip coordinates (clientX/Y) aligned
+     with the slots. The 100dvh line overrides 100vh where supported
+     (mobile toolbars); desktop widths are untouched. */
+  #nvm-shop { padding: 12px; }
+  #nvm-shop .nvm-shop__shop-inner {
+    width: min(342px, 94vw, calc((100vh - 170px) * 228 / 512));
+    width: min(342px, 94vw, calc((100dvh - 170px) * 228 / 512));
+  }
+}
