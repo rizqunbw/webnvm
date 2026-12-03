@@ -1,0 +1,128 @@
+/* RF NEVERMIND — NPC Shops (public/npclist/shop.css)
+   Recreates the in-game Trade > Purchase window for the web.
+   The window frame is the REAL extracted sprite (shop.spr, group 0 entry 0:
+   public/npclist/shop-frame.png, 228x424 content) and the tabs are the real
+   button sprites (btn-active.png / btn.png, 92x22). Element placement
+   follows REA FUN_006b7360 (npc-spr-mapping.md §3) as verified against the
+   owner's in-game screenshot (Trade window, Ore NPC Minohr):
+     - item grid: 5 cols x 3 rows = 15 slots/page, cell 34x34, pitch 38,
+       origin (win+22, win+63) — frame slots sit at (21,64), 1px off, invisible.
+     - tabs: Purchase (968) / Sell (970) at (18,31) and (120,31), 92x22.
+     - page row: Back / page box / Next at y 223 (Back 58x17, page box 75x16).
+     - Total section: label "Total" at y 261; 6 currency rows (Disena, Gold,
+       PVP, Process, Hunting, GP), value boxes 15px tall at pitch 29 from
+       y 295 — the client draws these rows TALLER than the frame's baked-in
+       14px rows, so the web Total panel is opaque and covers the frame's
+       rows (they would otherwise peek through between the web rows).
+     - OK button ("Confirm", serial 1029): glossy black, ~76x30 at (76,466).
+   DISCREPANCIES (REA vs frame/screenshot, noted per the owner's rule):
+     - REA's second grid (y=339) and lower controls (473, 502, 538) do NOT
+       match the NPC shop window — they belong to the taller player-trade
+       window (trade.spr, 256x1024, two panels). The NPC shop's Total/OK sit
+       at the frame/screenshot positions above; REA's (105,12) page-label
+       size also does not match the visible 75x16 page box.
+     - The frame draws a 4th slot row (y 178-211) that REA never populates
+       (15 slots = 3 rows). It stays visible as empty background slots,
+       exactly like in-game.
+   The window is a 228x512 coordinate space rendered at 1.5x (342px wide);
+   container-type: inline-size + cqw units make every position, size and
+   font scale proportionally on any screen (the frame is the background of
+   the top 424px; below it the plain panel colour #212628 continues).
+   The inner width is capped at 342px so the whole window + nameplate +
+   note fits a 900px viewport; the overlay uses margin:auto on the inner
+   wrapper so a taller-than-viewport window starts at the top and scrolls
+   instead of being centred with its title cut off.
+   Palette follows the combine guide: deep teal bg #061012, panels #0b1a1e,
+   borders #1e3238, cyan #72e5f3, gold #ffd166.
+   Scoping: page rules start with #nvm-shop; the shop window lives under its
+   own id #nvm-shop (it is moved to <body> on open — inside the article
+   an ancestor transform breaks position:fixed and the dialog lands cut off).
+   The tooltip element is appended to <body> by shop.js, so its rules are
+   top-level under .nvm-shop__tooltip (same geometry as the combine tooltip:
+   dark bg rgba(24,30,38), 1px border in the title colour, labels #8DACDA
+   right-aligned, values #D1D1D1, 160px label column, no-wrap on desktop). */
+
+/* ---------- shop window (own scope: #nvm-shop, moved to <body>) ----------
+   The window is a 228x512 coordinate space (REA window, frame 228x424 on
+   top). It renders at 2x = 456px wide; cqw units scale everything. */
+#nvm-shop { position: fixed; inset: 0; z-index: 99999; background: rgba(2, 6, 8, .82); backdrop-filter: blur(5px); display: flex; align-items: flex-start; justify-content: center; padding: 20px; overflow-y: auto; }
+#nvm-shop[hidden] { display: none; }
+#nvm-shop .nvm-shop__shop-inner { position: relative; width: min(342px, 94vw); margin: auto; }
+#nvm-shop .nvm-shop__close { position: absolute; top: -12px; right: -12px; z-index: 3; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .2); color: #eaf2f8; font-size: 20px; line-height: 1; cursor: pointer; width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; padding: 0; }
+#nvm-shop .nvm-shop__close:hover { background: rgba(255, 255, 255, .2); }
+/* NPC nameplate (in-game it floats above the window: shop name over NPC name). */
+#nvm-shop .nvm-shop__nameplate { text-align: center; background: #0b1a1e; border: 1px solid #2a3a4c; border-bottom: 2px solid #8b1a1a; border-radius: 8px 8px 0 0; padding: 8px 12px 7px; margin-bottom: 6px; }
+#nvm-shop .nvm-shop__np-shop { display: block; font-weight: 700; color: #ffd166; font-size: 15px; }
+#nvm-shop .nvm-shop__np-name { display: block; color: #eaf2f8; font-size: 13px; }
+/* The Trade window: frame sprite as the background of the top 424/512. */
+#nvm-shop .nvm-shop__window { position: relative; width: 100%; aspect-ratio: 228 / 512; container-type: inline-size; background-color: #212628; background-image: url("shop-frame.png"); background-repeat: no-repeat; background-position: top left; background-size: 100% 82.8125%; box-shadow: 0 24px 60px rgba(0, 0, 0, .6); }
+#nvm-shop .nvm-shop__window * { box-sizing: border-box; }
+#nvm-shop .nvm-shop__win-title { position: absolute; left: 0; top: 0.98%; width: 100%; height: 3.91%; margin: 0; display: flex; align-items: center; justify-content: center; font-size: 5.7cqw; font-weight: 700; color: #fff; letter-spacing: 1px; }
+#nvm-shop .nvm-shop__win-tab { position: absolute; top: 6.05%; width: 40.35%; height: 4.3%; padding: 0; border: none; cursor: pointer; background-color: transparent; background-repeat: no-repeat; background-size: 100% 100%; color: #eaf2f8; font-size: 4.82cqw; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+#nvm-shop .nvm-shop__win-tab[data-tab="purchase"] { left: 7.89%; }
+#nvm-shop .nvm-shop__win-tab[data-tab="sell"] { left: 52.63%; }
+#nvm-shop .nvm-shop__win-tab.is-active { background-image: url("btn-active.png"); color: #fff; }
+#nvm-shop .nvm-shop__win-tab:not(.is-active) { background-image: url("btn.png"); color: #b2c0ce; }
+/* Item grid: REA (win+22, win+63), cell 34x34, pitch 38, 15 slots/page.
+   The slot button is transparent — the frame's baked-in slot box shows
+   through; the icon (32x32) sits centred inside it. */
+#nvm-shop .nvm-shop__slot { position: absolute; width: 14.91%; height: 6.64%; padding: 0; background: transparent; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+#nvm-shop .nvm-shop__slot img { width: 94%; height: 94%; object-fit: contain; }
+#nvm-shop .nvm-shop__slot.is-selected { outline: 2px solid #ffd166; outline-offset: -2px; box-shadow: 0 0 12px rgba(255, 209, 102, .5); }
+#nvm-shop .nvm-shop__slot-sell-empty { position: absolute; left: 9.65%; top: 12.3%; width: 80.7%; height: 19.92%; display: flex; align-items: center; justify-content: center; text-align: center; color: #b2c0ce; font-size: 4.39cqw; line-height: 1.5; }
+/* Page row (frame lines at y 223/240): Back / page box / Next. */
+#nvm-shop .nvm-shop__page-btn { position: absolute; top: 43.55%; width: 25.44%; height: 3.32%; padding: 0; background: #040404; border: 1px solid #46505f; color: #eaf2f8; font-size: 3.95cqw; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+#nvm-shop .nvm-shop__page-btn[data-page="prev"] { left: 7.89%; }
+#nvm-shop .nvm-shop__page-btn[data-page="next"] { left: 67.11%; }
+#nvm-shop .nvm-shop__page-btn:disabled { opacity: .4; cursor: default; }
+#nvm-shop .nvm-shop__page-label { position: absolute; left: 33.33%; top: 43.55%; width: 32.89%; height: 3.13%; background: #040404; border: 1px solid #46505f; color: #eaf2f8; font-size: 4.39cqw; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+/* Total section: the web panel (opaque #212628) covers the frame's baked-in
+   14px rows; the client-drawn rows are 15px tall at pitch 29 from y 295. */
+#nvm-shop .nvm-shop__total-label { position: absolute; left: 0; top: 50.98%; width: 100%; height: 2.73%; margin: 0; display: flex; align-items: center; justify-content: center; font-size: 4.82cqw; font-weight: 700; color: #eaf2f8; }
+#nvm-shop .nvm-shop__total { position: absolute; left: 4.39%; top: 53.71%; width: 91.23%; height: 36.13%; background: #212628; border: 1px solid #46505f; }
+#nvm-shop .nvm-shop__total-row { position: absolute; left: 7.21%; width: 88.94%; height: 8.11%; display: flex; align-items: stretch; gap: 3.37%; }
+#nvm-shop .nvm-shop__total-val { flex: 0 0 62.63%; background: #040404; border: 1px solid #46505f; color: #e8e8e8; font-size: 4.82cqw; font-weight: 700; display: flex; align-items: center; justify-content: flex-end; padding-right: 6%; font-variant-numeric: tabular-nums; }
+#nvm-shop .nvm-shop__total-cur { flex: 0 0 29.19%; background: #363836; border: 1px solid #565656; color: #e8e8e8; font-size: 4.82cqw; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+/* OK button ("Confirm", serial 1029): glossy black, from the screenshot. */
+#nvm-shop .nvm-shop__win-ok { position: absolute; left: 33.33%; top: 91.02%; width: 33.33%; height: 5.86%; padding: 0; border: 1px solid #6a7076; border-radius: 2px; background: linear-gradient(180deg, #3a3f42 0%, #101214 45%, #050606 100%); color: #e8e8e8; font-size: 5.26cqw; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+#nvm-shop .nvm-shop__win-ok:disabled { opacity: .45; cursor: default; }
+#nvm-shop .nvm-shop__note { text-align: center; color: #b2c0ce; font-size: 12px; padding: 12px 6px 0; margin: 0; }
+#nvm-shop .nvm-shop__note strong { color: #ffd166; }
+
+/* ---------- hover tooltip (in-game style; same geometry as combine) ---------- */
+.nvm-shop__tooltip { position: fixed; z-index: 100000; pointer-events: none; background: rgba(24, 30, 38, .96); color: #eaf2f8; font-size: 14px; line-height: 1.5; padding: 12px 14px; width: max-content; max-width: 560px; border: 1px solid #0099ff; box-shadow: 0 12px 32px rgba(0, 0, 0, .6); }
+.nvm-shop__tooltip[hidden] { display: none; }
+.nvm-shop__tooltip .nvm-shop__tt-row { display: grid; grid-template-columns: 160px 1fr; gap: 8px; }
+.nvm-shop__tooltip .nvm-shop__tt-title { font-weight: 600; margin-bottom: 6px; text-align: center; }
+.nvm-shop__tooltip .nvm-shop__tt-icon { position: absolute; top: 36px; right: 14px; width: 64px; height: 64px; background: #000; border: 1px solid #46505f; display: flex; align-items: center; justify-content: center; }
+.nvm-shop__tooltip .nvm-shop__tt-icon img { width: 64px; height: 64px; object-fit: contain; }
+.nvm-shop__tooltip .nvm-shop__tt-row--icon { padding-right: 79px; }
+.nvm-shop__tooltip .nvm-shop__tt-label { color: #8dacda; text-align: right; white-space: nowrap; }
+.nvm-shop__tooltip .nvm-shop__tt-value { color: #d1d1d1; white-space: nowrap; }
+.nvm-shop__tooltip .nvm-shop__tt-value.is-red { color: #ff0000; }
+.nvm-shop__tooltip .nvm-shop__tt-price { color: #ffd166; font-weight: 700; }
+.nvm-shop__tooltip .nvm-shop__tt-desc-label { color: #8dacda; margin-top: 6px; }
+.nvm-shop__tooltip .nvm-shop__tt-desc { color: #d1d1d1; max-width: 320px; }
+.nvm-shop__tooltip .nvm-shop__tt-feather { width: 14px; height: auto; vertical-align: middle; margin-right: 1px; }
+.nvm-shop__tooltip .nvm-shop__tt-action { width: 20px; height: 20px; vertical-align: middle; margin-right: 2px; }
+@media (max-width: 700px) {
+  .nvm-shop__tooltip { max-width: 340px; }
+  .nvm-shop__tooltip .nvm-shop__tt-row { grid-template-columns: 118px 1fr; }
+  .nvm-shop__tooltip .nvm-shop__tt-label,
+  .nvm-shop__tooltip .nvm-shop__tt-value { white-space: normal; }
+}
+.nvm-shop__img-wrap { position: relative; display: inline-block; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.nvm-shop__preview-badge { position: absolute; right: -2px; bottom: -2px; width: 10px; height: 10px; border-radius: 50%; background: rgba(6, 18, 24, .88); border: 1px solid rgba(255, 255, 255, .4); color: #d7e6ef; display: flex; align-items: center; justify-content: center; pointer-events: auto; }
+.nvm-shop__preview-badge svg { display: block; }
+@media (hover: none) {
+  /* Touch: no magnifier badge inside the shop window; tapping an icon
+     shows the tooltip instead. */
+  #nvm-shop .nvm-shop__preview-badge { display: none; }
+}
+
+/* Race pills in the nameplate (multi-race groups: Type N/A/B, Buffer,
+   Ore, Dragon Knight). */
+#nvm-shop .nvm-shop__race-pills { display: flex; gap: 6px; justify-content: center; margin-top: 7px; flex-wrap: wrap; }
+#nvm-shop .nvm-shop__race-pill { background: #0b1a1e; border: 1px solid #1e3238; color: #b2c0ce; border-radius: 999px; padding: 3px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
+#nvm-shop .nvm-shop__race-pill:hover { border-color: #72e5f3; color: #fff; }
+#nvm-shop .nvm-shop__race-pill.is-active { background: #72e5f3; border-color: #72e5f3; color: #061012; }

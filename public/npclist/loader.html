@@ -10,7 +10,9 @@
   var target = document.getElementById(TARGET_ID);
   if (!target || target.dataset.nvmLiveStarted === "1") return;
   target.dataset.nvmLiveStarted = "1";
-  var lastHTML = null, lastCSS = null, currentCommit = null, etag = null, busy = false, lastFallback = 0;
+  var lastHTML = null, lastCSS = null, lastShopCSS = null, currentCommit = null, etag = null, busy = false, lastFallback = 0;
+  var shopJsInjected = false;
+  var SHOP_STYLE_ID = "nvm-shop-style";
   var searchValue = "";
   function getRaw(name, ref) {
     return fetch(RAW + ref + "/public/npclist/" + name, { cache:"force-cache", headers:{"Accept":"text/plain"} })
@@ -51,17 +53,42 @@
       card.className="nvm-npc__card";top.className="nvm-npc__card-top";
       icon.className="fa-solid "+(typeof n.icon==="string" && /^fa-[a-z-]+$/.test(n.icon)?n.icon:"fa-user");icon.setAttribute("aria-hidden","true");heading.append(icon,document.createTextNode(n.name));top.appendChild(heading);card.appendChild(top);
       detail(card,"Location",n.location||"Not specified");detail(card,"Service",n.service||"Not specified");
+      if(typeof n.shop==="string"&&n.shop.trim()){
+        var btn=document.createElement("button");
+        btn.type="button";btn.className="nvm-npc__shop-btn";btn.setAttribute("data-shop",n.shop);
+        var bicon=document.createElement("i");bicon.className="fa-solid fa-store";bicon.setAttribute("aria-hidden","true");
+        btn.append(bicon,document.createTextNode("View shop"));card.appendChild(btn);
+      }
       fragment.appendChild(card);
     });
     results.appendChild(fragment);
   }
-  function render(files) {
+  function render(files, ref) {
     if(!document.documentElement.contains(target))return;
     var native=document.querySelector(".sidebar h3, .sidebar h2, aside h3, aside h2, .left-sidebar h3, .left-sidebar h2, header nav a, .navbar a, nav a")||document.body;
     target.style.setProperty("--nvm-native-font",getComputedStyle(native).fontFamily);
     var style=document.getElementById(STYLE_ID);
     if(!style){style=document.createElement("style");style.id=STYLE_ID;document.head.appendChild(style);}
     if(files[1]!==lastCSS){style.textContent=files[1]+"\n#nvm-npclist{font-family:var(--nvm-native-font,inherit)!important}";lastCSS=files[1];}
+    /* Shop window CSS (files[2]) + JS (files[3]): the shop frame and tab
+       images are relative in shop.css, so rewrite them to absolute raw
+       URLs at this commit (raw.githubusercontent serves text/plain +
+       nosniff, so <link>/<script src> would not work). The shop script is
+       injected ONCE — it guards against double-init itself, and the modal
+       it creates lives on <body>, so directory re-renders never destroy
+       an open shop. */
+    if(files[2]&&files[2]!==lastShopCSS){
+      var shopStyle=document.getElementById(SHOP_STYLE_ID);
+      if(!shopStyle){shopStyle=document.createElement("style");shopStyle.id=SHOP_STYLE_ID;document.head.appendChild(shopStyle);}
+      shopStyle.textContent=files[2].replace(/url\(\s*"([^":]+)"\s*\)/g,function(m,name){return 'url("'+RAW+ref+"/public/npclist/"+name+'")';});
+      lastShopCSS=files[2];
+    }
+    if(files[3]&&!shopJsInjected){
+      var shopScript=document.createElement("script");
+      shopScript.textContent=files[3];
+      document.head.appendChild(shopScript);
+      shopJsInjected=true;
+    }
     if(files[0]!==lastHTML){
       target.innerHTML=files[0];
       lastHTML=files[0];
@@ -85,14 +112,14 @@
     latestCommit().then(function(commit){
       if(!commit||!commit.sha||commit.sha===currentCommit)return;
       var sha=commit.sha;
-      return Promise.all([getRaw("npclist.html",sha),getRaw("npclist.css",sha)]).then(function(files){
-        render(files);currentCommit=sha;console.info("[NVM NPC List] Updated "+sha.slice(0,7));
+      return Promise.all([getRaw("npclist.html",sha),getRaw("npclist.css",sha),getRaw("shop.css",sha),getRaw("shop.js",sha)]).then(function(files){
+        render(files,sha);currentCommit=sha;console.info("[NVM NPC List] Updated "+sha.slice(0,7));
       });
     }).catch(function(err){
       var now=Date.now();if(now-lastFallback<15000)return;lastFallback=now;
-      return Promise.all(["npclist.html","npclist.css"].map(function(name){
+      return Promise.all(["npclist.html","npclist.css","shop.css","shop.js"].map(function(name){
         return fetch(RAW+"refs/heads/main/public/npclist/"+name+"?cb="+now,{cache:"no-store"}).then(function(r){if(!r.ok)throw Error(name+" fallback HTTP "+r.status);return r.text();});
-      })).then(function(files){render(files);console.warn("[NVM NPC List] Branch fallback:",err.message);});
+      })).then(function(files){render(files,"refs/heads/main");console.warn("[NVM NPC List] Branch fallback:",err.message);});
     }).catch(function(err){
       if(lastHTML===null)target.textContent="NPC List sedang disiapkan...";
       console.warn("[NVM NPC List]",err.message);
