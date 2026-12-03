@@ -1,8 +1,8 @@
 /* RF NEVERMIND — Discord join popup
    (public/site-popup/popup.js)
    Loaded by loader.html (fetch as text, injected into a <script>).
-   - Popup: shows 1.2s after load, once per visitor (localStorage).
-     Member count comes live from the public Discord invite API.
+   - Popup: shows 1.2s after load, on EVERY load (owner decision 2026-12-03:
+     refresh always brings it back; dismiss only closes the current view).
    No item codes or secrets are published here.
    (News injector removed 2026-12-03: the owner posts GPACK news himself
    via CKEditor, so injecting it again would duplicate the item.) */
@@ -11,26 +11,19 @@
 
   var INVITE_URL = "https://discord.gg/gNxWnfUe55";
   var INVITE_API = "https://discord.com/api/v10/invites/gNxWnfUe55?with_counts=true";
-  var STORAGE_KEY = "nvm-discord-popup";
 
   /* ---------- Discord popup ---------- */
 
   var root = document.getElementById("nvm-discord-popup");
   if (!root) return;
 
-  function storageGet() {
-    try { return window.localStorage.getItem(STORAGE_KEY); } catch (e) { return null; }
-  }
-  function storageSet(value) {
-    try { window.localStorage.setItem(STORAGE_KEY, value); } catch (e) { /* private mode — ignore */ }
-  }
-
   function fmt(n) {
     return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
   }
 
   function dismiss() {
-    storageSet("dismissed");
+    /* Closes the popup for THIS page view only — owner decision 2026-12-03:
+       the popup comes back on every refresh/load, it is never remembered. */
     root.classList.remove("is-visible");
     window.setTimeout(function () {
       if (root.parentNode) root.parentNode.removeChild(root);
@@ -38,7 +31,6 @@
   }
 
   function show() {
-    if (storageGet() === "dismissed") return;
     root.hidden = false;
     window.requestAnimationFrame(function () { root.classList.add("is-visible"); });
     /* Live member count (total members, not just online). */
