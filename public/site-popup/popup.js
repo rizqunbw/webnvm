@@ -1,61 +1,17 @@
-/* RF NEVERMIND — Discord join popup + GPACK news injector
+/* RF NEVERMIND — Discord join popup
    (public/site-popup/popup.js)
    Loaded by loader.html (fetch as text, injected into a <script>).
    - Popup: shows 1.2s after load, once per visitor (localStorage).
      Member count comes live from the public Discord invite API.
-   - News: prepends the GPACK Guild flyer as the top news item in the
-     homepage #AllPost and #news panes, mirroring the site's own markup.
-   No item codes or secrets are published here. */
+   No item codes or secrets are published here.
+   (News injector removed 2026-12-03: the owner posts GPACK news himself
+   via CKEditor, so injecting it again would duplicate the item.) */
 (function () {
   "use strict";
 
   var INVITE_URL = "https://discord.gg/gNxWnfUe55";
   var INVITE_API = "https://discord.com/api/v10/invites/gNxWnfUe55?with_counts=true";
-  /* News image URL: set in the loader snippet (window.NVM_NEWS_IMAGE)
-     so the owner can swap it in the template without a GitHub push.
-     Falls back to the flyer in the repo. */
-  var FLYER_URL = window.NVM_NEWS_IMAGE || "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/news/flyer-gpack-guild.png";
   var STORAGE_KEY = "nvm-discord-popup";
-
-  /* ---------- GPACK news injector (runs immediately, any page) ---------- */
-
-  function newsItemHTML(prefix) {
-    var hId = "h" + prefix + "0";
-    var pId = prefix + "0";
-    return '<div class="omg" role="tab" id="' + hId + '" data-toggle="collapse" data-parent="#' + prefix + '" href="#' + pId + '" aria-controls="' + pId + '" role="button">' +
-      '<a>[NEWS] GPACK GUILD IS OPEN!</a> <font class="pull-right"> [03-12-2026]</font></div>' +
-      '<div id="' + pId + '" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="' + hId + '">' +
-      '<article class="post">' +
-      '<div class="post-date-wrapper"><div class="post-date"><div class="day">03</div><div class="month">December 2026</div></div>' +
-      '<div class="post-type"><i class="fa fa-newspaper"> </i></div></div>' +
-      '<div class="post-body"><h2>GPACK GUILD IS OPEN!</h2>' +
-      '<p style="text-align:center"><span style="font-size:18px"><span style="font-family:Lucida Sans Unicode,Lucida Grande,sans-serif"><a href="https://discord.gg/gNxWnfUe55" target="_blank"><img src="' + FLYER_URL + '" /></a></span></span></p>' +
-      '<div class="post-info"><span>Posted by: Bocinista</span></div>' +
-      '</div></article></div>';
-  }
-
-  function injectInto(pane, prefix, oldPanelId) {
-    var tmp = document.createElement("div");
-    tmp.innerHTML = newsItemHTML(prefix);
-    var frag = document.createDocumentFragment();
-    while (tmp.firstChild) frag.appendChild(tmp.firstChild);
-    pane.insertBefore(frag, pane.firstChild);
-    /* Close the previously-open first item so only the new one is open. */
-    var old = document.getElementById(oldPanelId);
-    if (old) old.classList.remove("in");
-  }
-
-  function injectNews() {
-    var all = document.getElementById("AllPost");
-    if (!all) return; /* not the homepage — skip silently */
-    if (all.dataset.nvmNewsInjected === "1") return;
-    all.dataset.nvmNewsInjected = "1";
-    injectInto(all, "AllPost", "AllPost1");
-    var news = document.getElementById("news");
-    if (news) injectInto(news, "news", "news1");
-  }
-
-  injectNews();
 
   /* ---------- Discord popup ---------- */
 
