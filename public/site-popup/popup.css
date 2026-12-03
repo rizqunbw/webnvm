@@ -73,7 +73,7 @@
   justify-content: center;
   box-shadow: 0 8px 24px rgba(88, 101, 242, 0.5);
 }
-#nvm-discord-popup .nvm-discord-popup__logo svg {
+#nvm-discord-popup .nvm-discord-popup__logo img {
   display: block;
 }
 #nvm-discord-popup .nvm-discord-popup__title {
