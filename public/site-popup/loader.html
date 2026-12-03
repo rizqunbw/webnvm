@@ -1,0 +1,79 @@
+<!-- RF NEVERMIND — Site-wide Discord popup + news loader (public/site-popup/loader.html)
+     SITE-WIDE bootstrap. Paste this snippet into the site template ONCE,
+     just before </body>, so it runs on EVERY page of rfnvm.com.
+     It automatically retrieves popup.html, popup.css and popup.js from GitHub.
+     Pattern copied from the Combine Guide loader (public/combine/loader.html):
+     ALL THREE files are fetched as TEXT via fetch() and injected inline — a
+     <style> element for the CSS and a <script> element with textContent for
+     the JS. This matters because raw.githubusercontent.com serves every file
+     as text/plain with X-Content-Type-Options: nosniff, so a <link
+     rel="stylesheet"> or <script src="..."> pointing there is REFUSED by the
+     browser (the CSS never applies and the JS never runs). Fetch + inline
+     injection has no MIME-type check, so it always works.
+     On ANY load failure this loader only logs a console warning — it NEVER
+     breaks the page or shows a visible error.
+     Edit only popup.html / popup.css / popup.js for content changes. -->
+<div id="nvm-discord-loader" style="display:none"></div>
+<script>
+(function () {
+  "use strict";
+
+  var target = document.getElementById("nvm-discord-loader");
+  if (!target || target.dataset.nvmLiveStarted === "1") return;
+  target.dataset.nvmLiveStarted = "1";
+
+  var BASE = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/site-popup/";
+  var STYLE_ID = "nvm-discord-popup-style";
+  var script = null;
+
+  function getFile(name, required) {
+    var url = BASE + name + "?v=" + Date.now();
+    return fetch(url, { cache: "no-store" }).then(function (response) {
+      if (!response.ok) throw new Error(name + " HTTP " + response.status);
+      return response.text();
+    }).catch(function (error) {
+      if (required) throw error;
+      console.warn("[NVM Discord Popup] Optional " + name + ":", error.message);
+      return null;
+    });
+  }
+
+  function applyHTML(html) {
+    var parsed = document.createElement("div");
+    parsed.innerHTML = html;
+    if (!parsed.querySelector("#nvm-discord-popup")) throw new Error("Discord popup HTML is missing its root element");
+    /* Append to <body> (not inside the marker): a transformed ancestor
+       would break the popup's position:fixed overlay. */
+    document.body.appendChild(parsed.firstElementChild);
+  }
+
+  function applyCSS(css) {
+    var style = document.getElementById(STYLE_ID);
+    if (!style) {
+      style = document.createElement("style");
+      style.id = STYLE_ID;
+      document.head.appendChild(style);
+    }
+    style.textContent = css;
+  }
+
+  function applyJS(js) {
+    if (!js) return;
+    if (script) script.remove();
+    script = document.createElement("script");
+    script.textContent = js;
+    document.head.appendChild(script);
+  }
+
+  getFile("popup.html", true).then(function (html) {
+    applyHTML(html);
+    return Promise.all([
+      getFile("popup.css", false).then(function (css) { if (css) applyCSS(css); }),
+      getFile("popup.js", false).then(function (js) { if (js) applyJS(js); })
+    ]);
+  }).catch(function (error) {
+    /* Site-wide loader: never break the page, never show a visible error. */
+    console.warn("[NVM Discord Popup] Failed to load:", error.message);
+  });
+})();
+</script>
