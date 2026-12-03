@@ -16,10 +16,14 @@ news-post body must stay under ~1,400 chars:
 
 | piece | chars |
 |---|---|
-| `<h2>GPACK GUILD IS OPEN! CLAIM NOW!</h2>` | 40 |
 | image HTML (owner's CKEditor pattern + Blogger URL) | 491 |
 | `loader.html` (minified) | 859 |
-| **total** | **1,390** (96 chars of margin) |
+| **total** | **1,350** (136 chars of margin) |
+
+NO `<h2>` in the body: the site template already renders the post title
+above the body, so a body h2 showed the title TWICE (owner 2026-12-03
+17:05: "textnya jadi banyak harusnya news image doang"). Body = image +
+loader only.
 
 The owner changes the news image by editing the `<img src>` in CKEditor —
 the loader does not carry an image URL anymore (no news injector in
