@@ -6,13 +6,31 @@
    btn.png, 92x22). Element placement follows REA FUN_006b7360
    (npc-spr-mapping.md §3) as verified against the owner's in-game
    screenshot (Trade window, Ore NPC Minohr):
-     grid 5x3 = 15 slots/page, cell 34x34, pitch 38, origin (win+22, win+63);
+     grid 5x4 = 20 slots/page, cell 34x34, pitch 38, origin (win+22, win+63);
      tabs Purchase/Sell at (18,31)/(120,31); page row at y 223; Total label
-     y 261, 6 currency rows (Disena, Gold, PVP, Process, Hunting, GP) with
+     y 261, 6 currency rows (race currency, Gold, PVP, Process, Hunting, GP) with
      value boxes 15px tall at pitch 29 from y 295; OK button ("Confirm",
      serial 1029) at (76,466). The window is a 228x512 coordinate space
      rendered at 2x (456px); positions are emitted as % of 228x512 so the
      layout scales with the container (cqw fonts in shop.css).
+   Prices: NPC price = PriceSet x StdPrice x 1.01 in 32-bit float (owner
+   formula, verified: Random Ore Box 3,000,000,000 Disena). Computed by
+   gen_shop_data.py into shop-prices.json; this file only displays them.
+   Prices are ARRAYS aligned with each NPC's item list (not name-keyed:
+   names repeat, e.g. "Speed Potion" twice in Buffer).
+   Currency is PER ITEM (owner fix 2, 2026-12-04; Language serials 10
+   Dalant, 11 Disena, 12 CP): Bellato items Dalant, Cora items Disena,
+   Accretia items CP. Each shop-data.json item carries its race; all-
+   races items fall back to the shop variant's race, Sette all-races
+   items to Disena. The Total first row and the tooltip "[Price info]"
+   line use that currency; the other Total rows stay Gold/PVP/Process/
+   Hunting/GP. Price NUMBERS never change.
+   Tooltips: the Action icon row (4 hvn.spr icons) is rendered for EVERY
+   item kind (owner fix 5 — the display path injects it; REA B.3). The
+   Trade row (serial 1157, "Possibility") is builder-only and filtered
+   by the display layer in-game — it is NEVER rendered here. The
+   Upgrade row appears only when the item's Upgrade value is > 0
+   (owner fix 6 — Mining Tool has none; Bone Knife has 7 feathers).
    Prices: NPC price = PriceSet x StdPrice x 1.01 in 32-bit float (owner
    formula, verified: Random Ore Box 3,000,000,000 Disena). Computed by
    gen_shop_data.py into shop-prices.json; this file only displays them.
@@ -23,7 +41,7 @@
    shop-tooltip-data.json (weapon/armor/resource tooltips); box tooltips
    come from the combine guide's tooltip-data.json. The tooltip rendering
    is the combine guide's in-game-style tooltip plus the "[Price info]
-   Purchase Price X Disena" line (FUN_005fab50, serials 875/876).
+   Purchase Price X <race currency>" line (FUN_005fab50, serials 875/876).
    Shop data is LAZY-LOADED on the first "View shop" click so the
    directory page itself stays light. Groups with one NPC per race show
    race pills in the nameplate area to switch races.
@@ -43,8 +61,17 @@
     ttNpc: DATA_BASE + "npclist/shop-tooltip-data.json",
     ttCombine: DATA_BASE + "combine/tooltip-data.json"
   };
-  var PAGE_SIZE = 15; /* REA: 15 slots per page */
-  var CURRENCIES = ["Disena", "Gold", "PVP", "Process", "Hunting", "GP"];
+  var PAGE_SIZE = 20; /* in-game: 20 slots per page (owner 2026-12-04;
+     the frame draws 4 slot rows; REA's 15-slot finding is superseded) */
+  /* Race currency (Language serials 10/11/12): the Total first row and
+     the tooltip [Price info] line use the ITEM's race; all-races items
+     fall back to the shop variant's race, Sette all-races to Disena. */
+  var RACE_CURRENCY = { bellato: "Dalant", cora: "Disena", accretia: "CP" };
+  function itemCurrency(item, npc) {
+    if (item && RACE_CURRENCY[item.race]) return RACE_CURRENCY[item.race];
+    if (npc && RACE_CURRENCY[npc.race]) return RACE_CURRENCY[npc.race];
+    return "Disena";
+  }
 
   var TT_ICONS = {
     'feather': "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAWCAYAAADwza0nAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAqtJREFUeNqMU0tvkkEUvXwMrwIttMgjoU2TzxUQN5gmdkGiG7VbE000McaYdOWPcG+66rpqfOxMbFz4A1jUuPIRkLQkUEtjaQELBUpbWjxnEkhFmzrJhJlv7rn3nHsulunpaRles7OzEovFxO12i8Vi0fvk5ER6vR7PllKpdFMNgxiUyWT0mWCr1SojIyNSKBSkWq2KYRgep9N5/S9gH4yAQTXubrcrjUaDLC6jctWQcxbpcR0dHUm73WbCGVx/Gf8Dwgqi6n3otI+Pj1+q1+vv1Hkgu93u39nZeZbNZue8Xu8d0DW3trZCZwKpSyll7u7uLhaLxRtMNDY2Nre+vk6d984EgtZMPp9/Uy6XTXRRgsGggKLwjCR19S+KsCCJJrwEJZPBrVZL+xgOhyUQCMjm5uY35XA4BgBu6LiaSqWWV1dXvZVKRQ4PD2V/f197yViAyviWVy6Xa6CJGxmvwWwN4uTwnVbQ12g0Si9fw5YvitPBSqQAKo/S6fQ8suok1MVp6XQ6Mjo6StAGGvSCI2n0KWI/WFlZWcTjBd5ZoVar6c07gaFQ6Mfx8fHXXC4nil2y2WxhNOLJ3t6eg5pYDQEC/3Q10kUl2d7efgudnPOeQhaBnruYxcjExIQGsJMcbibhJmX8ZtbW1pYIYk/UwcHBRXj1EIE2BhFAmh6PR9vAxpim2UbCpxi3et82BfGpZrMZJyW2nSB6honRwMnJSVrxAayeAzjw20DGGDXRXOoliP8Cgnw+n8Tj8Y9I8rifsL8NVGzxI+jqRoC6bo7f75dkMvkJXt6G/p/8dtpvA+1/Dz0lgjDUejoikUgvkUgs4H4LujdOg/rLilZXYL5ramrqCh4UziV4Ng/QAt4bpA+b/gDp5qBbXXTyO86voJfmf0bQMisPB59evwUYADsyhRpdSCe9AAAAAElFTkSuQmCC",
@@ -84,16 +111,16 @@
     return '<div class="nvm-shop__tt-row' + (iconRow ? ' nvm-shop__tt-row--icon' : '') + '"><span class="nvm-shop__tt-label">' + label + '</span>'
       + '<span class="nvm-shop__tt-value' + (valueRed ? ' is-red' : '') + '">' + valueHtml + '</span></div>';
   }
-  function ttHtml(key, price) {
+  function ttHtml(key, price, currency) {
     var d = TT_DATA && TT_DATA[key];
     if (!d) return null;
     var L = TT_LABELS || {};
     var h = '<div class="nvm-shop__tt-title" style="color:' + (d.titleColor || "#0099ff") + '">' + esc(d.name) + '</div>'
       + '<div class="nvm-shop__tt-icon"><img src="' + iconUrl(d.iconCat, d.icon) + '"></div>';
     var acts = ["exchange", "sell", "drop", "store"], a = "", j;
-    /* Action icons exist only for kinds whose builder emits them
-       (resource/box/armor/weapon); potion/trap/tower/accessory have no
-       'action' field. */
+    /* Action icons are injected by the display path for EVERY tooltip
+       (REA B.3) — the generator supplies 'action' for every kind, so
+       this row is always rendered; the Trade row is never rendered. */
     if (Array.isArray(d.action)) {
       for (j = 0; j < 4; j++) a += '<img class="nvm-shop__tt-action" src="' + TT_ICONS[acts[j] + (d.action[j] ? "-yes" : "-no")] + '">';
     }
@@ -118,7 +145,7 @@
       } else {
         h += ttRow(L.special || "Special Effects", d.special);
       }
-      if (d.upgrade != null) {
+      if (d.upgrade) {
         var f = "", i;
         for (i = 0; i < d.upgrade; i++) f += '<img class="nvm-shop__tt-feather" src="' + TT_ICONS.feather + '">';
         h += ttRow(L.upgrade || "Upgrade", f);
@@ -127,9 +154,11 @@
       if (d.rental) h += ttRow(L.rental || "Rental period", d.rental);
     } else if (d.kind === "accessory") {
       /* REA FUN_005fd720 (NOT the armor builder): no Hand, Division,
-         Required Skill, Durability, Avg. Def., Defense Success Rate,
-         Upgrade or Action rows. Row order: Level, Type, Race, Special
-         Effects, Element, Rental, Trade. */
+         Required Skill, Durability, Avg. Def., Defense Success Rate
+         or Upgrade rows. Row order: Level, Type, Race, Special
+         Effects, Element, Rental, Action (display-path icons). The
+         Trade row is builder-only and filtered in-game (REA B.3) —
+         never rendered. */
       h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
       h += ttRow(L.type || "Type", d.type, false, true);
       h += ttRow(L.race || "Race", d.race, false, true);
@@ -140,12 +169,13 @@
       }
       h += ttRow(L.element || "Element", d.element);
       if (d.rental) h += ttRow(L.rental || "Rental period", d.rental);
-      h += ttRow(L.trade || "Trade", d.trade);
+      h += ttRow("Action", a);
     } else if (d.kind === "potion") {
-      /* REA FUN_005fd180: no Action icons, no Quantity (live count), no
-         Special Effects rows (unresolved, report §6.5). Row order:
-         Level (only if UpLevelLim != -1), Type, Race, Target, Rental,
-         Cast Delay, Trade, Use Status. */
+      /* REA FUN_005fd180: no Quantity (live count), no Special Effects
+         rows (unresolved, report §6.5). Row order: Level (only if
+         UpLevelLim != -1), Type, Race, Target, Rental, Cast Delay,
+         Use Status, Action (display-path icons). The Trade row is
+         builder-only and filtered in-game (REA B.3) — never rendered. */
       if (d.level != null) h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
       h += ttRow(L.type || "Type", d.type, false, true);
       h += ttRow(L.race || "Race", d.race, false, true);
@@ -154,27 +184,28 @@
       }
       if (d.rental) h += ttRow(L.rental || "Rental period", d.rental);
       h += ttRow(L.castDelay || "Cast Delay", d.castDelay);
-      h += ttRow(L.trade || "Trade", d.trade);
       h += ttRow(L.useStatus || "Use Status", d.useStatus);
+      h += ttRow("Action", a);
     } else if (d.kind === "trap") {
       /* REA FUN_005fe1d0: Quantity is a live count (blank on the
          website); the second blank line is the Action-icon slot. No
-         combat stats are ever shown. */
+         combat stats are ever shown. The Trade row is builder-only
+         and filtered in-game (REA B.3) — never rendered. */
       h += ttRow(L.type || "Type", d.type, false, true);
       if (d.level != null) h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
       h += '<div>&nbsp;</div>';
       if (d.rental) h += ttRow(L.rental || "Rental period", d.rental);
-      h += ttRow(L.trade || "Trade", d.trade);
-      h += '<div>&nbsp;</div>';
+      h += ttRow("Action", a);
     } else if (d.kind === "tower") {
       /* REA FUN_005fe6a0: no Required Level row, no Race row, no Rental
          row, no stats. The material rows are unresolved (report §6.6)
          and omitted; the '[requried material]' header (typo verbatim)
-         is still shown. */
+         is still shown. The Trade row is builder-only and filtered
+         in-game (REA B.3) — never rendered. */
       h += ttRow(L.type || "Type", d.type, false, true);
       h += '<div>&nbsp;</div>';
       h += '<div class="nvm-shop__tt-desc-label">' + (L.material || "[requried material]") + '</div>';
-      h += ttRow(L.trade || "Trade", d.trade);
+      h += ttRow("Action", a);
     } else {
       h += ttRow(L.type || "Type", d.type, false, true);
       h += ttRow(L.level || "Required Level", d.level, d.levelRed, true);
@@ -187,9 +218,11 @@
       h += ttRow(L.force || "Force Attack", d.force);
       h += ttRow(L.element || "Element", d.element);
       h += ttRow(L.special || "Special Effects", d.special);
-      var f2 = "", i2;
-      for (i2 = 0; i2 < d.upgrade; i2++) f2 += '<img class="nvm-shop__tt-feather" src="' + TT_ICONS.feather + '">';
-      h += ttRow(L.upgrade || "Upgrade", f2);
+      if (d.upgrade) {
+        var f2 = "", i2;
+        for (i2 = 0; i2 < d.upgrade; i2++) f2 += '<img class="nvm-shop__tt-feather" src="' + TT_ICONS.feather + '">';
+        h += ttRow(L.upgrade || "Upgrade", f2);
+      }
       h += ttRow("Action", a);
       if (d.rental) h += ttRow(L.rental || "Rental period", d.rental);
     }
@@ -199,11 +232,12 @@
       h += '</div>';
     }
     /* [Price info] (FUN_005fab50, serials 875/876) — in-game it follows the
-       description: "Purchase Price 3,000,000,000 Disena". */
+       description: "Purchase Price 3,000,000,000 Disena". The currency
+       is the ITEM's race currency (owner fix 2: Dalant / Disena / CP). */
     h += '<div class="nvm-shop__tt-desc-label">[Price info]</div>'
       + '<div class="nvm-shop__tt-row"><span class="nvm-shop__tt-label">Purchase Price</span>'
       + '<span class="nvm-shop__tt-value' + (price == null ? '' : ' nvm-shop__tt-price') + '">'
-      + (price == null ? '—' : money(price) + ' Disena') + '</span></div>';
+      + (price == null ? '—' : money(price) + ' ' + (currency || 'Disena')) + '</span></div>';
     return h;
   }
   function ttPlace(x, y) {
@@ -217,8 +251,8 @@
     el.style.left = left + "px";
     el.style.top = top + "px";
   }
-  function ttShow(key, price, x, y) {
-    var html = ttHtml(key, price);
+  function ttShow(key, price, currency, x, y) {
+    var html = ttHtml(key, price, currency);
     if (!html) return;
     var el = ttElGet();
     el.innerHTML = html;
@@ -227,9 +261,9 @@
     ttPlace(x, y);
   }
   function ttHide() { if (ttEl) ttEl.hidden = true; }
-  function previewImg(imgHtml, ttKeyArg, price) {
+  function previewImg(imgHtml, ttKeyArg, price, currency) {
     if (!ttKeyArg) return imgHtml;
-    return '<span class="nvm-shop__img-wrap" data-tt="' + ttKeyArg + '" data-price="' + (price == null ? '' : price) + '">' + imgHtml
+    return '<span class="nvm-shop__img-wrap" data-tt="' + ttKeyArg + '" data-price="' + (price == null ? '' : price) + '" data-cur="' + (currency || 'Disena') + '">' + imgHtml
       + '<span class="nvm-shop__preview-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="6" height="6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5" /><line x1="15.5" y1="15.5" x2="21" y2="21" /></svg></span></span>';
   }
   var IS_TOUCH = (window.matchMedia && window.matchMedia("(hover: none)").matches) || ("ontouchstart" in window);
@@ -242,7 +276,7 @@
     if (k !== ttKey) {
       ttKey = k;
       var p = t.getAttribute("data-price");
-      ttShow(k, p === "" ? null : Number(p), e.clientX, e.clientY);
+      ttShow(k, p === "" ? null : Number(p), t.getAttribute("data-cur"), e.clientX, e.clientY);
     }
   });
   document.addEventListener("mousemove", function (e) {
@@ -274,7 +308,7 @@
       }
       var p = t.getAttribute("data-price");
       ttTapEl = t; ttTapOpen = true; ttKey = k;
-      ttShow(k, p === "" ? null : Number(p), e.clientX, e.clientY);
+      ttShow(k, p === "" ? null : Number(p), t.getAttribute("data-cur"), e.clientX, e.clientY);
       return;
     }
     if (ttTapOpen) { ttTapEl = null; ttTapOpen = false; ttKey = null; ttHide(); }
@@ -360,9 +394,8 @@
     if (currentTab === "sell") {
       body += '<div class="nvm-shop__slot-sell-empty">Your inventory is not available on the website.<br>Sell items in-game.</div>';
     } else {
-      /* Only items on this page get a slot button; empty slots are the
-         frame's baked-in slot boxes showing through (in-game the 4th frame
-         row is likewise drawn but never populated — REA: 15 slots/page). */
+      /* 20 slots/page (5x4): the 4th frame row is populated with items
+         in-game (owner 2026-12-04), at y 177 = 63 + 3*38. */
       for (var i = 0; i < pageItems.length; i++) {
         var item = pageItems[i];
         var col = i % 5, row = Math.floor(i / 5);
@@ -370,20 +403,22 @@
         var price = itemPrice(npc, gi);
         var img = '<img src="' + iconUrl(item.iconCat, item.icon) + '">';
         body += '<button type="button" class="nvm-shop__slot' + (selected === gi ? ' is-selected' : '') + '" data-slot="' + gi + '" aria-label="' + esc(item.name) + '" style="left:' + pctX(22 + col * 38) + ';top:' + pctY(63 + row * 38) + '">'
-          + previewImg(img, item.tt, price) + '</button>';
+          + previewImg(img, item.tt, price, itemCurrency(item, npc)) + '</button>';
       }
     }
     body += '<button type="button" class="nvm-shop__page-btn" data-page="prev"' + (currentPage <= 1 ? ' disabled' : '') + '>&#9664; Back</button>'
       + '<span class="nvm-shop__page-label">' + currentPage + ' / ' + pages + '</span>'
       + '<button type="button" class="nvm-shop__page-btn" data-page="next"' + (currentPage >= pages ? ' disabled' : '') + '>Next &#9654;</button>';
-    var disena = 0;
-    if (selected != null && npc.items[selected]) {
-      var sp = itemPrice(npc, selected);
-      disena = sp == null ? 0 : sp;
-    }
+    var selItem = (selected != null && npc.items[selected]) ? npc.items[selected] : null;
+    var selPrice = selItem ? itemPrice(npc, selected) : null;
+    /* Total first row: the SELECTED item's race currency (Dalant /
+       Disena / CP); with nothing selected, the shop variant's race
+       currency (Sette shops: Disena). The other rows never change. */
+    var firstCur = itemCurrency(selItem, npc);
+    var totalCurs = [firstCur, "Gold", "PVP", "Process", "Hunting", "GP"];
     body += '<h4 class="nvm-shop__total-label">Total</h4><div class="nvm-shop__total">';
-    CURRENCIES.forEach(function (c, ci) {
-      body += '<div class="nvm-shop__total-row" style="top:' + TOTAL_ROW_TOPS[ci] + '%"><span class="nvm-shop__total-val">' + money(c === "Disena" ? disena : 0) + '</span><span class="nvm-shop__total-cur">' + c + '</span></div>';
+    totalCurs.forEach(function (c, ci) {
+      body += '<div class="nvm-shop__total-row" style="top:' + TOTAL_ROW_TOPS[ci] + '%"><span class="nvm-shop__total-val">' + money(ci === 0 ? (selPrice == null ? 0 : selPrice) : 0) + '</span><span class="nvm-shop__total-cur">' + c + '</span></div>';
     });
     body += '</div>'
       + '<button type="button" class="nvm-shop__win-ok" id="nvm-shop-confirm"' + (selected == null ? ' disabled' : '') + '>OK</button>'
@@ -495,7 +530,7 @@
       TT_DATA = Object.assign({}, combTT.items || {}, npcTT.items || {});
       /* Combine labels win on shared keys; the shop labels add the
          potion/trap/tower/accessory rows (target, castDelay, useStatus,
-         trade, material). */
+         material). */
       TT_LABELS = Object.assign({}, npcTT.labels || {}, combTT.labels || {});
       return true;
     }).catch(function (err) {

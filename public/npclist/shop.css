@@ -5,12 +5,14 @@
    button sprites (btn-active.png / btn.png, 92x22). Element placement
    follows REA FUN_006b7360 (npc-spr-mapping.md §3) as verified against the
    owner's in-game screenshot (Trade window, Ore NPC Minohr):
-     - item grid: 5 cols x 3 rows = 15 slots/page, cell 34x34, pitch 38,
+     - item grid: 5 cols x 4 rows = 20 slots/page, cell 34x34, pitch 38,
        origin (win+22, win+63) — frame slots sit at (21,64), 1px off, invisible.
+       (Owner 2026-12-04: in-game the grid holds 20 items/page; REA's
+       15-slot finding is superseded by the owner + the frame's 4 rows.)
      - tabs: Purchase (968) / Sell (970) at (18,31) and (120,31), 92x22.
      - page row: Back / page box / Next at y 223 (Back 58x17, page box 75x16).
-     - Total section: label "Total" at y 261; 6 currency rows (Disena, Gold,
-       PVP, Process, Hunting, GP), value boxes 15px tall at pitch 29 from
+     - Total section: label "Total" at y 261; 6 currency rows (race
+       currency, Gold, PVP, Process, Hunting, GP), value boxes 15px tall at pitch 29 from
        y 295 — the client draws these rows TALLER than the frame's baked-in
        14px rows, so the web Total panel is opaque and covers the frame's
        rows (they would otherwise peek through between the web rows).
@@ -21,9 +23,8 @@
        window (trade.spr, 256x1024, two panels). The NPC shop's Total/OK sit
        at the frame/screenshot positions above; REA's (105,12) page-label
        size also does not match the visible 75x16 page box.
-     - The frame draws a 4th slot row (y 178-211) that REA never populates
-       (15 slots = 3 rows). It stays visible as empty background slots,
-       exactly like in-game.
+     - The frame draws a 4th slot row (y 178-211) that the website now
+       populates (20 slots/page) — in-game it holds items too.
    The window is a 228x512 coordinate space rendered at 1.5x (342px wide);
    container-type: inline-size + cqw units make every position, size and
    font scale proportionally on any screen (the frame is the background of
@@ -63,7 +64,7 @@
 #nvm-shop .nvm-shop__win-tab[data-tab="sell"] { left: 52.63%; }
 #nvm-shop .nvm-shop__win-tab.is-active { background-image: url("btn-active.png"); color: #fff; }
 #nvm-shop .nvm-shop__win-tab:not(.is-active) { background-image: url("btn.png"); color: #b2c0ce; }
-/* Item grid: REA (win+22, win+63), cell 34x34, pitch 38, 15 slots/page.
+/* Item grid: REA (win+22, win+63), cell 34x34, pitch 38, 20 slots/page.
    The slot button is transparent — the frame's baked-in slot box shows
    through; the icon (32x32) sits centred inside it. */
 #nvm-shop .nvm-shop__slot { position: absolute; width: 14.91%; height: 6.64%; padding: 0; background: transparent; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; }
@@ -120,8 +121,8 @@
   #nvm-shop .nvm-shop__preview-badge { display: none; }
 }
 
-/* Race pills in the nameplate (multi-race groups: Type N/A/B, Buffer,
-   Ore, Dragon Knight). */
+/* Race pills in the nameplate (multi-race groups: the split
+   weapon/armor/shield shops, Buffer, Ore, Dragon Knight). */
 #nvm-shop .nvm-shop__race-pills { display: flex; gap: 6px; justify-content: center; margin-top: 7px; flex-wrap: wrap; }
 #nvm-shop .nvm-shop__race-pill { background: #0b1a1e; border: 1px solid #1e3238; color: #b2c0ce; border-radius: 999px; padding: 3px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
 #nvm-shop .nvm-shop__race-pill:hover { border-color: #72e5f3; color: #fff; }

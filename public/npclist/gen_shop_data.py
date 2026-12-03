@@ -18,24 +18,24 @@ Sources (all local, read-only):
 SHOP RESOLUTION (from StoreList, verified 2026-12-04 — see report):
   - NPC Buffer -> 'NPC Buffer' (CouponMan, PriceSet 1055841): 3/3/1
     potions per race (ipbuf01-03 Bel, ipbuf04-06 Cora, ipbuf07 Acc).
-  - NPC Weapon Armor Shield Type N (Lv. 35-60) -> 4 rows/race: Weapon
-    Type N [35-60] + Armor Type N [35-50] + Armor Type N [53-60] +
-    Shield Type N [35-60] (PriceSet 30): 240/240/245 items.
-  - NPC Weapon Type A (Lv. 35-50) -> Weapon Type A [35-40] + Weapon
-    Type A [45-50] (PriceSet 60): 384 items/race. NOTE: 'Shield Type A
-    [35-50]' rows (96 shields) are EXCLUDED — the directory service text
-    says "Weapons" only, and the entry is named "NPC Weapon Type A"
-    (unlike Type N/B which say "Weapon Armor Shield").
-  - NPC Weapon Armor Shield Type B (Lv. 35-55) -> Weapon Type B [35-55]
-    (PriceSet 90) + Armor Type B [35-55] + Shield Type B [35-55]
-    (PriceSet 54): 214/214/219 items.
-  - NPC Dragon Knight -> 'Dragon Knight - NPC Boxes' (PriceSet 9900990):
+  - One directory entry per StoreList shop row (owner fix 1, 2026-12-04):
+    Weapon Type N [35—60] (63/63/68), Armor Type N [35—50] (120x3),
+    Armor Type N [53—60] (45x3), Shield Type N [35—60] (12x3),
+    Weapon Type A [35—40] (192x3), Weapon Type A [45—50] (192x3),
+    Shield Type A [35—50] (96x3, previously excluded — now its own
+    entry), Weapon Type B [35—55] (54/54/59), Armor Type B [35—55]
+    (150x3), Shield Type B [35—55] (10x3). PriceSets: N 30, A 60,
+    B weapon 90 / armor+shield 54.
+  - NPC Dragon Knight -> 'Dragon Knight — NPC Boxes' (PriceSet 9900990):
     7 Random Normal boxes/race, 3,000,000,000 each (v1, verified).
-  - Ore NPCs -> 'Ore' (PriceSet 9900990): 5 items each (v1, verified).
+  - Ore NPCs -> ONE entry 'Ore' (owner fix 4: the 6 Ore NPCs sell the
+    identical 5 items, so one entry with race pills; variants kept are
+    Durba/Bellato, Minohr/Cora, NC-69800/Accretia — Brook, Hoder and
+    NC-13567 are dropped as exact duplicates). PriceSet 9900990.
   - NPC Elemental High -> 'NPC Elemental High' (Baffrium, Sette,
     PriceSet 2970297030, race -1): 17 accessories (8 amulet + 9 ring),
     3,000,000,000 each.
-  - NPC Trap & Tower (Lv. 45-65) -> 'NPC Trap & Tower [45-65]'
+  - NPC Trap & Tower (Lv. 45-65) -> 'NPC Trap & Tower [45—65]'
     (SnaryHorn, Sette, PriceSet 9900991, race -1): 9 traps + 24 guard
     towers. Prices are ODD (10,000,001 for StdPrice 1) — that is what
     float32(9900991 x StdPrice x 1.01) gives; not a bug, not rounded.
@@ -43,6 +43,9 @@ SHOP RESOLUTION (from StoreList, verified 2026-12-04 — see report):
     exchange NPC, not a shop. NO shop button.
   - Quest NPC: 2 rows (Crodiam Sette, Q-83A5 Elan), ListCount 0, ZERO
     items — a quest giver, not a shop. NO shop button.
+  - Entry + nameplate names are the StoreList NPCName VERBATIM (owner
+    fix 7): 'Dark Ambassador' (no 'NPC ' prefix), 'Dragon Knight —
+    NPC Boxes', 'NPC Trap & Tower [45—65]' (brackets + em-dash).
 
 RULES (same as the combine guide + v1 shop):
   - NO item codes are published: the public JSONs hold names + icons
@@ -62,6 +65,31 @@ RULES (same as the combine guide + v1 shop):
   - Race mapping (verified from item codes): storecli Race 0 = Bellato,
     1 = Cora, 2 = Accretia, -1 = all races. MAPCode NeutralA = Accretia
     HQ, NeutralB = Bellato HQ, NeutralC = Cora HQ, Sette = Sette.
+  - RACE CURRENCY (owner fix 2, 2026-12-04; Language serials 10 Dalant,
+    11 Disena, 12 CP): the currency is PER ITEM, from the item's race
+    (Civil bitfield via race_serial: 6 Bellato -> Dalant, 7 Cora ->
+    Disena, 8 Accretia -> CP). The Excel 'Money' column is NOT the
+    price-type — it does not correlate with race (all 17 elemental
+    items are Money 0 across all three races). All-races / multi-race
+    items fall back to the shop variant's race; Sette shops (race -1)
+    with an all-races item fall back to Disena. Price NUMBERS never
+    change. Each shop-data.json item carries 'race' (bellato / cora /
+    accretia / all) for the shop.js currency lookup.
+  - UPGRADE (owner fix 6, 2026-12-04): the Upgrade row comes FROM THE
+    DATA, never hardcoded. ItemUpCode (StoreList col 22 / storecli col
+    224) observed values: '7F000000' on weapon shops, '7F555555' on
+    armor/shield shops, 'FFFFFFFF' (-1) on shops whose items are not
+    upgradeable (Ore, Buffer, Dragon Knight, Elemental, Trap&Tower).
+    The low bits encode TALICS per upgrade level (owner: "slot 7, +6
+    igno talic, ada favor talic") — the exact bit layout is pending a
+    binary REA pass and is NOT claimed here; talics appear in the
+    upgrade window, not the shop tooltip, so they do not affect the
+    feather rule. The item Excel 'Upgrade' column is cross-checked
+    against ItemUpCode per shop (7F shops: every item Upgrade == 7;
+    FFFFFFFF shops: Upgrade 0 or no column); any disagreement is
+    reported, never guessed. Upgrade 0 (Mining Tool iwmtb01, Ore shop
+    FFFFFFFF) -> NO Upgrade row at all; 7 (Bone Knife iwkna35, Weapon
+    Type N) -> 7 feathers.
 
 TOOLTIP KEYS:
   - Boxes reuse the combine guide's tooltip-data.json keys (b-box-*).
@@ -114,33 +142,32 @@ RING_XLSX = os.path.join(REAW, 'rIngItem.xlsx')
 TRAP_XLSX = os.path.join(REAW, 'TrapItem.xlsx')
 TOWER_XLSX = os.path.join(REAW, 'GuardTowerItem.xlsx')
 
-# Directory group -> StoreList NPCName values (in shop display order).
+# Directory group -> (directory name, StoreList NPCName). One group per
+# StoreList shop row (owner fix 1); the directory name IS the StoreList
+# NPCName verbatim (owner fix 7). Every group has exactly one shop name.
 GROUPS = {
-    'buffer': ('NPC Buffer', ['NPC Buffer']),
-    'type-n': ('NPC Weapon Armor Shield Type N (Lv. 35–60)',
-               ['Weapon Type N [35—60]', 'Armor Type N [35—50]',
-                'Armor Type N [53—60]', 'Shield Type N [35—60]']),
-    'type-a': ('NPC Weapon Type A (Lv. 35–50)',
-               ['Weapon Type A [35—40]', 'Weapon Type A [45—50]']),
-    'type-b': ('NPC Weapon Armor Shield Type B (Lv. 35–55)',
-               ['Weapon Type B [35—55]', 'Armor Type B [35—55]',
-                'Shield Type B [35—55]']),
-    'dragon-knight': ('NPC Dragon Knight', ['Dragon Knight — NPC Boxes']),
-    'elemental-high': ('NPC Elemental High', ['NPC Elemental High']),
-    'trap-tower': ('NPC Trap & Tower (Lv. 45–65)',
-                   ['NPC Trap & Tower [45—65]']),
-    # Ore: one group per NPC (each directory card is its own shop).
-    'ore-durba': ('Durba', ['Ore']),
-    'ore-brook': ('Brook', ['Ore']),
-    'ore-minohr': ('Minohr', ['Ore']),
-    'ore-hoder': ('Hoder', ['Ore']),
-    'ore-nc-69800': ('NC-69800', ['Ore']),
-    'ore-nc-13567': ('NC-13567', ['Ore']),
+    'buffer': ('NPC Buffer', 'NPC Buffer'),
+    'weapon-n': ('Weapon Type N [35—60]', 'Weapon Type N [35—60]'),
+    'armor-n-35-50': ('Armor Type N [35—50]', 'Armor Type N [35—50]'),
+    'armor-n-53-60': ('Armor Type N [53—60]', 'Armor Type N [53—60]'),
+    'shield-n': ('Shield Type N [35—60]', 'Shield Type N [35—60]'),
+    'weapon-a-35-40': ('Weapon Type A [35—40]', 'Weapon Type A [35—40]'),
+    'weapon-a-45-50': ('Weapon Type A [45—50]', 'Weapon Type A [45—50]'),
+    'shield-a': ('Shield Type A [35—50]', 'Shield Type A [35—50]'),
+    'weapon-b': ('Weapon Type B [35—55]', 'Weapon Type B [35—55]'),
+    'armor-b': ('Armor Type B [35—55]', 'Armor Type B [35—55]'),
+    'shield-b': ('Shield Type B [35—55]', 'Shield Type B [35—55]'),
+    'dragon-knight': ('Dragon Knight — NPC Boxes',
+                      'Dragon Knight — NPC Boxes'),
+    'ore': ('Ore', 'Ore'),
+    'elemental-high': ('NPC Elemental High', 'NPC Elemental High'),
+    'trap-tower': ('NPC Trap & Tower [45—65]',
+                   'NPC Trap & Tower [45—65]'),
 }
-# Ore groups only take the storecli row with this NPCMapName.
-ORE_MAP = {'ore-durba': 'Durba', 'ore-brook': 'Brook',
-           'ore-minohr': 'Minohr', 'ore-hoder': 'Hoder',
-           'ore-nc-69800': 'NC-69800', 'ore-nc-13567': 'NC-13567'}
+# Ore: one group, one variant per race (owner fix 4 — the 6 Ore NPCs sell
+# identical shops). Brook / Hoder / NC-13567 are dropped as exact
+# duplicates of Durba / Minohr / NC-69800.
+ORE_PICK = {'bellato': 'Durba', 'cora': 'Minohr', 'accretia': 'NC-69800'}
 
 RACE = {0: 'bellato', 1: 'cora', 2: 'accretia', -1: 'all'}
 RACE_LABEL = {'bellato': 'Bellato', 'cora': 'Cora',
@@ -278,7 +305,7 @@ def weapon_tooltip_entry(lang, weapons, dec, descs, timer, code):
         'attack': f"{it['GAMinAF']} - {it['GAMaxAF']}",
         'force': f"{it['MAMinAF']} - {it['MAMaxAF']}",
         'element': lang[103], 'special': lang[103],
-        'upgrade': 7,
+        'upgrade': int(it.get('Upgrade') or 0),
         'action': [bool(it.get('IsExchange')), bool(it.get('IsSell')),
                    bool(it.get('IsGround')), bool(it.get('IsStore'))],
         'rental': rental,
@@ -337,21 +364,12 @@ def armor_tooltip_entry(lang, cat, items, dec, descs, code):
         'defSuccessRate': gat.def_success_rate(it),
         'element': element,
         'special': special,
-        'upgrade': int(it.get('Upgrade') or 7),
+        'upgrade': int(it.get('Upgrade') or 0),
         'action': [bool(it.get('IsExchange')), bool(it.get('IsSell')),
                    bool(it.get('IsGround')), bool(it.get('IsStore'))],
         'rental': None,
         'desc': segs,
     }
-
-
-def trade_text(lang, it):
-    """Trade row (FUN_005fb730): 'Possibility' if the EDF +0x74 flag != 0,
-    else 'Impossibility'. The Excel column behind the flag is unresolved
-    (report §6.9); every shop item in these categories has IsExchange=1
-    and IsSell=1, so all render 'Possibility' — IsExchange is the
-    closest semantic match and is used here if a future item differs."""
-    return lang[886] if it.get('IsExchange') else lang[887]
 
 
 def fmt_cast_delay(lang, ms):
@@ -369,11 +387,12 @@ def accessory_tooltip_entry(lang, cat, items, descs, timer, code):
     """One amulet/ring tooltip entry (REA FUN_005fd720 — NOT the armor
     builder; report §4). Rows: Title / Required Level (always) / Type
     (39 Amulet / 40 Ring) / Race / Special Effects (up to 4, 'None'
-    fallback) / Element / Rental (timed only) / Trade / [Description] /
+    fallback) / Element / Rental (timed only) / Action (display-path
+    icons — owner fix 5: ALWAYS shown, the Trade row is builder-only
+    and filtered by the display layer, REA B.3) / [Description] /
     [Price info]. Confirmed ABSENT: Hand, Division, Required Skill,
-    Durability, Avg. Def. Pwr./Range, Defense Success Rate, Upgrade,
-    Action icons. Tolerances use the lowercase fire/water/soil/wind
-    columns."""
+    Durability, Avg. Def. Pwr./Range, Defense Success Rate, Upgrade.
+    Tolerances use the lowercase fire/water/soil/wind columns."""
     it = items[code]
     lvl = it['LvLim']
     uplvl = it.get('UpLevelLim')
@@ -408,7 +427,8 @@ def accessory_tooltip_entry(lang, cat, items, descs, timer, code):
         'race': lang[rs] if isinstance(rs, int) else rs,
         'special': special,
         'element': element,
-        'trade': trade_text(lang, it),
+        'action': [bool(it.get('IsExchange')), bool(it.get('IsSell')),
+                   bool(it.get('IsGround')), bool(it.get('IsStore'))],
         'rental': rental,
         'desc': segs,
     }
@@ -424,14 +444,15 @@ POTION_USE_STATUS_SERIAL = [3546, 3548, 3547, 3604]
 def potion_tooltip_entry(lang, items, descs, timer, code):
     """One potion tooltip entry (REA FUN_005fd180; report §1). Rows:
     Title / Required Level (only if UpLevelLim != -1) / Type (group 2) /
-    Race / Target rows / Cast Delay (always) / Trade / Use Status /
-    [Description] / [Price info]. NO Action icons, NO Quantity (live
-    stack count), NO Special Effects rows — the potion effect strings
-    come from PotionItemEffect data via FUN_006021d0 (EffCode 365 is
-    outside the 1-35 table) and cannot be computed from PotionItem.xlsx
-    alone (report §6.5), so they are omitted, never invented. Type
-    index is the KindClt-200 hypothesis (§6.1); Race / Target /
-    Cast Delay / Use Status are derived per §6.2-6.4."""
+    Race / Target rows / Cast Delay (always) / Use Status / Action
+    (display-path icons — owner fix 5; the Trade row is builder-only
+    and filtered, REA B.3) / [Description] / [Price info]. NO Quantity
+    (live stack count), NO Special Effects rows — the potion effect
+    strings come from PotionItemEffect data via FUN_006021d0 (EffCode
+    365 is outside the 1-35 table) and cannot be computed from
+    PotionItem.xlsx alone (report §6.5), so they are omitted, never
+    invented. Type index is the KindClt-200 hypothesis (§6.1); Race /
+    Target / Cast Delay / Use Status are derived per §6.2-6.4."""
     it = items[code]
     idx = (it.get('KindClt') or 0) - 200
     type_txt = (lang[POTION_TYPE_SERIAL[idx]] if 0 <= idx < 8
@@ -464,8 +485,9 @@ def potion_tooltip_entry(lang, items, descs, timer, code):
         'race': lang[rs] if isinstance(rs, int) else rs,
         'target': target,
         'castDelay': fmt_cast_delay(lang, it.get('ActDelay')),
-        'trade': trade_text(lang, it),
         'useStatus': use_txt,
+        'action': [bool(it.get('IsExchange')), bool(it.get('IsSell')),
+                   bool(it.get('IsGround')), bool(it.get('IsStore'))],
         'rental': rental,
         'desc': segs,
     }
@@ -476,8 +498,10 @@ def trap_tooltip_entry(lang, items, descs, timer, code):
     Type ('Trap' 62; 'Nuclear Bomb' 3317 when Type == 1 — the Excel
     column behind the flag is unproven, §6.8) / Required Level (only if
     LvLim != 0) / Quantity-or-blank (live count; blank on the website) /
-    Rental (timed only) / Trade / blank (Action-icon slot) /
-    [Description] / [Price info]. No combat stats are ever shown."""
+    Rental (timed only) / Action (display-path icons in the second blank
+    line's slot — owner fix 5) / [Description] / [Price info]. No combat
+    stats are ever shown. The Trade row is builder-only and filtered
+    (REA B.3) — never rendered."""
     it = items[code]
     desc_text = descs.get(code, '')
     segs = [[t, rgb(col)] for t, col in parse_desc(desc_text)]
@@ -494,7 +518,8 @@ def trap_tooltip_entry(lang, items, descs, timer, code):
         'titleColor': grade_color_hex(it.get('ItemGrade')),
         'type': lang[3317] if it.get('Type') == 1 else lang[62],
         'level': f"{lvl}" if lvl else None, 'levelRed': False,
-        'trade': trade_text(lang, it),
+        'action': [bool(it.get('IsExchange')), bool(it.get('IsSell')),
+                   bool(it.get('IsGround')), bool(it.get('IsStore'))],
         'rental': rental,
         'desc': segs,
     }
@@ -503,11 +528,12 @@ def trap_tooltip_entry(lang, items, descs, timer, code):
 def tower_tooltip_entry(lang, items, descs, timer, code):
     """One guard tower tooltip entry (REA FUN_005fe6a0; report §3). Rows:
     Title / Type ('Guard Tower' 61) / blank / '[requried material]'
-    (typo verbatim, serial 905) / material rows / Trade / [Description] /
-    [Price info]. The material rows come from 5 EDF slots whose Excel
-    mapping is unresolved (§6.6), so they are omitted, never guessed.
-    No Required Level row, no Race row, no stats; the builder emits no
-    Rental row either."""
+    (typo verbatim, serial 905) / material rows / Action (display-path
+    icons — owner fix 5) / [Description] / [Price info]. The material
+    rows come from 5 EDF slots whose Excel mapping is unresolved (§6.6),
+    so they are omitted, never guessed. No Required Level row, no Race
+    row, no stats; the builder emits no Rental row either. The Trade
+    row is builder-only and filtered (REA B.3) — never rendered."""
     it = items[code]
     desc_text = descs.get(code, '')
     segs = [[t, rgb(col)] for t, col in parse_desc(desc_text)]
@@ -517,7 +543,8 @@ def tower_tooltip_entry(lang, items, descs, timer, code):
         'icon': it['Icon'], 'iconCat': 'guardtower',
         'titleColor': grade_color_hex(it.get('ItemGrade')),
         'type': lang[61],
-        'trade': trade_text(lang, it),
+        'action': [bool(it.get('IsExchange')), bool(it.get('IsSell')),
+                   bool(it.get('IsGround')), bool(it.get('IsStore'))],
         'desc': segs,
     }
 
@@ -656,7 +683,8 @@ def main():
     storecli = list(wb['storecli'].iter_rows(values_only=True))
     hdr = storecli[1]
     idx = {n: hdr.index(n) for n in
-           ('Code', 'Race', 'NPCMapName', 'NPCName', 'ListCount', 'PriceSet')}
+           ('Code', 'Race', 'NPCMapName', 'NPCName', 'ListCount',
+            'PriceSet', 'ItemUpCode')}
     sl = list(wb['StoreList'].iter_rows(values_only=True))
     sl_hdr = sl[1]
     item1 = sl_hdr.index('Item1')
@@ -690,7 +718,7 @@ def main():
         'division': lang[894], 'avgDefPwr': lang[895],
         'avgDefRange': lang[2074], 'defSuccessRate': lang[2075],
         'target': lang[1284], 'castDelay': lang[915],
-        'useStatus': lang[3545], 'trade': lang[1157],
+        'useStatus': lang[3545],
         'material': lang[905],
     }
     for code, key in (('iwmta01', 'n-mining-tool-acc'),
@@ -717,55 +745,58 @@ def main():
         }
         ttkeys.entries[key] = ttkeys.by_key[key]
 
+    def item_race_for(code):
+        """Item race for the currency lookup (owner fix 2): Civil
+        bitfield -> bellato / cora / accretia; anything else (all
+        races, multi-race, missing) -> 'all' (shop.js falls back to
+        the shop variant's race, then Disena). The Excel 'Money'
+        column is NOT the price-type — it does not correlate with race
+        (all 17 elemental items are Money 0 across all three races)."""
+        p = code[:2]
+        if p == 'iw':
+            d = weapons.get(code)
+        elif p in armor_cats:
+            d = armor[armor_cats[p]][0].get(code)
+        else:
+            d = generic.get(p, {}).get(code)
+        if not d:
+            return 'all'
+        rs = race_serial(d.get('Civil'))
+        return {6: 'bellato', 7: 'cora', 8: 'accretia'}.get(rs, 'all')
+
     missing = []
     no_tt = []
+    disagreements = []
     npcs = []
     prices = {}
     groups = {}
-    for group_id, (dir_name, shop_names) in GROUPS.items():
+    for group_id, (dir_name, shop_name) in GROUPS.items():
         # storecli rows for this group, per race, in definition order.
         per_race = {}
         for row in storecli[2:]:
-            if not row or row[idx['NPCName']] not in shop_names:
-                continue
-            if group_id in ORE_MAP and row[idx['NPCMapName']] != ORE_MAP[group_id]:
+            if not row or row[idx['NPCName']] != shop_name:
                 continue
             race = RACE.get(row[idx['Race']])
             if race is None:
                 print(f"WARNING: unknown race {row[idx['Race']]} for "
                       f"{row[idx['NPCMapName']]}")
                 continue
+            if group_id == 'ore' and row[idx['NPCMapName']] != ORE_PICK[race]:
+                continue
             per_race.setdefault(race, []).append(row)
-        grouped = group_id in ('buffer', 'type-n', 'type-a', 'type-b')
         group_npc_ids = []
         # Race order for the variant list (and the shop's default variant):
-        # Bellato, Cora, Accretia — matches the directory's Ore ordering.
+        # Bellato, Cora, Accretia.
         for race, rows in sorted(per_race.items(), key=lambda kv: {'all': 0, 'bellato': 1, 'cora': 2, 'accretia': 3}[kv[0]]):
-            if grouped:
-                npc_id = f"{group_id}-{race[:3]}"
-                map_name = dir_name
-                shop_name = dir_name
-            elif group_id.startswith('ore-'):
-                npc_id = slug(rows[0][idx['NPCMapName']]) + '-' + race[:3]
-                map_name = rows[0][idx['NPCMapName']]
-                shop_name = 'Ore'
-            elif group_id == 'dragon-knight':
-                npc_id = slug(rows[0][idx['NPCMapName']]) + '-' + race[:3]
-                map_name = rows[0][idx['NPCMapName']]
-                shop_name = 'Dragon Knight — NPC Boxes'
-            elif group_id == 'elemental-high':
-                npc_id = 'elemental-high'
-                map_name = rows[0][idx['NPCMapName']]
-                shop_name = 'NPC Elemental High'
-            else:  # trap-tower
-                npc_id = 'trap-tower'
-                map_name = rows[0][idx['NPCMapName']]
-                shop_name = 'NPC Trap & Tower (Lv. 45–65)'
+            npc_id = group_id if race == 'all' else f"{group_id}-{race[:3]}"
+            map_name = rows[0][idx['NPCMapName']]
+            shop_name_npc = dir_name
             code0 = rows[0][idx['Code']]
             hq = hq_of(code0)
             items = []
             npc_prices = []
             seen_codes = set()
+            upgrades = []  # (code, item Upgrade) for the ItemUpCode check
             for row in rows:
                 priceset = row[idx['PriceSet']]
                 for item_code in sl_items.get(row[idx['Code']], []):
@@ -777,7 +808,8 @@ def main():
                     if cat is None:
                         missing.append((map_name, item_code))
                         items.append({'name': None, 'iconCat': None,
-                                      'icon': None, 'tt': None})
+                                      'icon': None, 'tt': None,
+                                      'race': 'all'})
                         npc_prices.append(None)
                         continue
                     _path, _sheet, icon_cat, kind = cat
@@ -788,6 +820,7 @@ def main():
                         if it:
                             name, icon = it['Name'], it['Icon']
                             stdprice = it.get('StdPrice')
+                            upgrades.append((item_code, it.get('Upgrade')))
                             if item_code.startswith('iwmt'):
                                 tt = 'n-mining-tool-' + race[:3]
                             else:
@@ -819,6 +852,7 @@ def main():
                         if it:
                             name, icon = it['Name'], it['IconID']
                             stdprice = it.get('StdPrice')
+                            upgrades.append((item_code, it.get('Upgrade')))
                             tt = ttkeys.add(
                                 name, armor_tooltip_entry(
                                     lang, acat, ait, adec, adescs,
@@ -867,19 +901,41 @@ def main():
                     if name is None:
                         missing.append((map_name, item_code))
                         items.append({'name': None, 'iconCat': None,
-                                      'icon': None, 'tt': None})
+                                      'icon': None, 'tt': None,
+                                      'race': 'all'})
                         npc_prices.append(None)
                         continue
                     items.append({'name': name, 'iconCat': icon_cat,
-                                  'icon': icon, 'tt': tt})
+                                  'icon': icon, 'tt': tt,
+                                  'race': item_race_for(item_code)})
                     price = npc_price(priceset, stdprice)
                     if price is None:
                         print(f"WARNING: PriceSet={priceset} for "
                               f"{map_name} — price left null for {name}")
                     npc_prices.append(price)
+            # ItemUpCode cross-check (owner fix 6): the shop-side upgrade
+            # code must agree with the item Excel 'Upgrade' column.
+            upcodes = {r[idx['ItemUpCode']] for r in rows}
+            if len(upcodes) != 1:
+                disagreements.append((npc_id, 'inconsistent ItemUpCode '
+                                     f"in group: {sorted(upcodes)}", []))
+            upcode = next(iter(upcodes)) if upcodes else None
+            if upcode in ('7F000000', '7F555555'):
+                bad = [(c, u) for c, u in upgrades if u != 7]
+                if bad:
+                    disagreements.append(
+                        (npc_id, f"ItemUpCode {upcode} but item Upgrade "
+                         "!= 7", bad[:5]))
+            elif upcode == 'FFFFFFFF':
+                bad = [(c, u) for c, u in upgrades
+                       if u not in (0, None)]
+                if bad:
+                    disagreements.append(
+                        (npc_id, "ItemUpCode FFFFFFFF (not upgradeable) "
+                         "but item Upgrade != 0", bad[:5]))
             npcs.append({'id': npc_id, 'mapName': map_name,
-                         'shopName': shop_name, 'race': race, 'hq': hq,
-                         'group': group_id, 'grouped': grouped,
+                         'shopName': shop_name_npc, 'race': race, 'hq': hq,
+                         'group': group_id, 'grouped': race != 'all',
                          'items': items})
             prices[npc_id] = npc_prices
             group_npc_ids.append(npc_id)
@@ -899,21 +955,41 @@ def main():
                 return prices[npc_id][i]
         raise AssertionError(f"{item_name} not in {npc_id}")
 
+    # Upgrade ground truths (owner fix 6): Mining Tool must have NO
+    # Upgrade row (Upgrade 0); Bone Knife must have 7 feathers.
+    for _k in ('n-mining-tool-bel', 'n-mining-tool-cor',
+               'n-mining-tool-acc'):
+        assert ttkeys.by_key[_k].get('upgrade', 0) == 0, \
+            f"mining tool {_k} has upgrade != 0"
+    assert weapon_tooltip_entry(lang, weapons, wdec, wdescs, timer,
+                                'iwkna35')['upgrade'] == 7, \
+        "Bone Knife upgrade != 7"
+    print("upgrade ground truths PASS (Mining Tool 0, Bone Knife 7)")
+    if disagreements:
+        print(f"ITEMUPCODE DISAGREEMENTS ({len(disagreements)}):")
+        for npc_id, why, bad in disagreements:
+            print(f"  {npc_id}: {why} {bad}")
+    else:
+        print("ItemUpCode cross-check: no disagreements "
+              "(7F000000/7F555555 shops all Upgrade 7; FFFFFFFF shops "
+              "Upgrade 0 or no column)")
+
     checks = [
-        ('durba-bel', 'Random Ore Box', 3000000000),
-        ('minohr-cor', 'Random Ore Box', 3000000000),
-        ('nc-69800-acc', 'Random Ore Box', 3000000000),
-        ('durba-bel', 'Mining Tool', 10000000),
-        ('durba-bel', 'Mining Tool Battery [S]', 10000000),
-        ('durba-bel', 'Mining Tool Battery [M]', 20000000),
-        ('durba-bel', 'Mining Tool Battery [L]', 30000000),
-        ('emperial-dragon-knight-acc',
+        ('ore-bel', 'Random Ore Box', 3000000000),
+        ('ore-cor', 'Random Ore Box', 3000000000),
+        ('ore-acc', 'Random Ore Box', 3000000000),
+        ('ore-bel', 'Mining Tool', 10000000),
+        ('ore-bel', 'Mining Tool Battery [S]', 10000000),
+        ('ore-bel', 'Mining Tool Battery [M]', 20000000),
+        ('ore-bel', 'Mining Tool Battery [L]', 30000000),
+        ('dragon-knight-acc',
          'Random Normal Weapon Box Lv. 65, 67, 70', 3000000000),
-        ('emperial-dragon-knight-bel',
+        ('dragon-knight-bel',
          'Random Normal Weapon Box Lv. 65, 67, 70', 3000000000),
-        ('emperial-dragon-knight-cor',
+        ('dragon-knight-cor',
          'Random Normal Weapon Box Lv. 65, 67, 70', 3000000000),
         ('buffer-bel', 'Speed Potion', 15995991),
+        ('armor-n-35-50-bel', 'NobleHora Shoes', 3001973),
         ('elemental-high', 'Elemental Spirit Appendix', 3000000000),
         ('trap-tower', 'Epochal Blasting Powder [Lv.45]', 10000001),
         ('trap-tower', 'Epochal Guard Tower [Lv.45]', 100000008),
@@ -925,18 +1001,44 @@ def main():
     print(f"price checks: all {len(checks)} worked checks PASS")
     counts = {n['id']: len(n['items']) for n in npcs}
     for npc_id, want in (('buffer-bel', 3), ('buffer-cor', 3),
-                         ('buffer-acc', 1), ('type-n-bel', 240),
-                         ('type-n-cor', 240), ('type-n-acc', 245),
-                         ('type-a-bel', 384), ('type-a-cor', 384),
-                         ('type-a-acc', 384), ('type-b-bel', 214),
-                         ('type-b-cor', 214), ('type-b-acc', 219),
+                         ('buffer-acc', 1),
+                         ('weapon-n-bel', 63), ('weapon-n-cor', 63),
+                         ('weapon-n-acc', 68),
+                         ('armor-n-35-50-bel', 120),
+                         ('armor-n-35-50-cor', 120),
+                         ('armor-n-35-50-acc', 120),
+                         ('armor-n-53-60-bel', 45),
+                         ('armor-n-53-60-cor', 45),
+                         ('armor-n-53-60-acc', 45),
+                         ('shield-n-bel', 12), ('shield-n-cor', 12),
+                         ('shield-n-acc', 12),
+                         ('weapon-a-35-40-bel', 192),
+                         ('weapon-a-35-40-cor', 192),
+                         ('weapon-a-35-40-acc', 192),
+                         ('weapon-a-45-50-bel', 192),
+                         ('weapon-a-45-50-cor', 192),
+                         ('weapon-a-45-50-acc', 192),
+                         ('shield-a-bel', 96), ('shield-a-cor', 96),
+                         ('shield-a-acc', 96),
+                         ('weapon-b-bel', 54), ('weapon-b-cor', 54),
+                         ('weapon-b-acc', 59),
+                         ('armor-b-bel', 150), ('armor-b-cor', 150),
+                         ('armor-b-acc', 150),
+                         ('shield-b-bel', 10), ('shield-b-cor', 10),
+                         ('shield-b-acc', 10),
+                         ('dragon-knight-bel', 7),
+                         ('dragon-knight-cor', 7),
+                         ('dragon-knight-acc', 7),
+                         ('ore-bel', 5), ('ore-cor', 5), ('ore-acc', 5),
                          ('elemental-high', 17), ('trap-tower', 33)):
         assert counts[npc_id] == want, \
             f"count check failed: {npc_id}: got {counts[npc_id]}, want {want}"
-    print("count checks: all 14 PASS "
-          "(Buffer 3/3/1, Type N 240/240/245, Type A 384x3, "
-          "Type B 214/214/219, Elemental 17, Trap&Tower 33)")
-    assert len(npcs) == 23, f"expected 23 shop NPC variants, got {len(npcs)}"
+    print("count checks: all 42 PASS "
+          "(Buffer 3/3/1, Weapon N 63/63/68, Armor N 120x3 + 45x3, "
+          "Shield N 12x3, Weapon A 192x3 + 192x3, Shield A 96x3, "
+          "Weapon B 54/54/59, Armor B 150x3, Shield B 10x3, DK 7x3, "
+          "Ore 5x3, Elemental 17, Trap&Tower 33)")
+    assert len(npcs) == 41, f"expected 41 shop NPC variants, got {len(npcs)}"
 
     with open(os.path.join(BASE, 'shop-data.json'), 'w') as f:
         json.dump({'npcs': npcs, 'groups': groups}, f, indent=1,
