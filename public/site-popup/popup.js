@@ -11,7 +11,10 @@
 
   var INVITE_URL = "https://discord.gg/gNxWnfUe55";
   var INVITE_API = "https://discord.com/api/v10/invites/gNxWnfUe55?with_counts=true";
-  var FLYER_URL = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/news/flyer-gpack-guild.png";
+  /* News image URL: set in the loader snippet (window.NVM_NEWS_IMAGE)
+     so the owner can swap it in the template without a GitHub push.
+     Falls back to the flyer in the repo. */
+  var FLYER_URL = window.NVM_NEWS_IMAGE || "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/news/flyer-gpack-guild.png";
   var STORAGE_KEY = "nvm-discord-popup";
 
   /* ---------- GPACK news injector (runs immediately, any page) ---------- */

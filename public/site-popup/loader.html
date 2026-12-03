@@ -22,6 +22,10 @@
   if (!target || target.dataset.nvmLiveStarted === "1") return;
   target.dataset.nvmLiveStarted = "1";
 
+  /* NEWS IMAGE — ganti URL gambar di sini (Blogger / link mana aja).
+     Cukup edit baris ini di snippet template, TIDAK perlu push GitHub. */
+  window.NVM_NEWS_IMAGE = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/news/flyer-gpack-guild.png";
+
   var BASE = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/site-popup/";
   var STYLE_ID = "nvm-discord-popup-style";
   var script = null;
