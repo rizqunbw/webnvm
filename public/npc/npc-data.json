@@ -1,0 +1,391 @@
+{
+ "npcs": [
+  {
+   "id": "emperial-dragon-knight-acc",
+   "mapName": "Emperial Dragon Knight",
+   "shopName": "Dragon Knight — NPC Boxes",
+   "race": "accretia",
+   "hq": "Accretia HQ",
+   "items": [
+    {
+     "name": "Random Normal Weapon Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 245,
+     "tt": "b-box-weapon"
+    },
+    {
+     "name": "Random Normal Helmet Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 256,
+     "tt": "b-box-helmet"
+    },
+    {
+     "name": "Random Normal Upper Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 257,
+     "tt": "b-box-upper"
+    },
+    {
+     "name": "Random Normal Lower Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 258,
+     "tt": "b-box-lower"
+    },
+    {
+     "name": "Random Normal Gloves Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 259,
+     "tt": "b-box-gloves"
+    },
+    {
+     "name": "Random Normal Shoes Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 260,
+     "tt": "b-box-shoes"
+    },
+    {
+     "name": "Random Normal Shield Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 266,
+     "tt": "b-box-shield"
+    }
+   ]
+  },
+  {
+   "id": "nc-13567-acc",
+   "mapName": "NC-13567",
+   "shopName": "Ore",
+   "race": "accretia",
+   "hq": "Accretia HQ",
+   "items": [
+    {
+     "name": "Mining Tool",
+     "iconCat": "weapon",
+     "icon": 184,
+     "tt": "n-mining-tool-acc"
+    },
+    {
+     "name": "Mining Tool Battery [S]",
+     "iconCat": "battery",
+     "icon": 1,
+     "tt": "n-battery-s"
+    },
+    {
+     "name": "Mining Tool Battery [M]",
+     "iconCat": "battery",
+     "icon": 2,
+     "tt": "n-battery-m"
+    },
+    {
+     "name": "Mining Tool Battery [L]",
+     "iconCat": "battery",
+     "icon": 3,
+     "tt": "n-battery-l"
+    },
+    {
+     "name": "Random Ore Box",
+     "iconCat": "box",
+     "icon": 680,
+     "tt": "b-box-ore"
+    }
+   ]
+  },
+  {
+   "id": "nc-69800-acc",
+   "mapName": "NC-69800",
+   "shopName": "Ore",
+   "race": "accretia",
+   "hq": "Accretia HQ",
+   "items": [
+    {
+     "name": "Mining Tool",
+     "iconCat": "weapon",
+     "icon": 184,
+     "tt": "n-mining-tool-acc"
+    },
+    {
+     "name": "Mining Tool Battery [S]",
+     "iconCat": "battery",
+     "icon": 1,
+     "tt": "n-battery-s"
+    },
+    {
+     "name": "Mining Tool Battery [M]",
+     "iconCat": "battery",
+     "icon": 2,
+     "tt": "n-battery-m"
+    },
+    {
+     "name": "Mining Tool Battery [L]",
+     "iconCat": "battery",
+     "icon": 3,
+     "tt": "n-battery-l"
+    },
+    {
+     "name": "Random Ore Box",
+     "iconCat": "box",
+     "icon": 680,
+     "tt": "b-box-ore"
+    }
+   ]
+  },
+  {
+   "id": "emperial-dragon-knight-bel",
+   "mapName": "Emperial Dragon Knight",
+   "shopName": "Dragon Knight — NPC Boxes",
+   "race": "bellato",
+   "hq": "Bellato HQ",
+   "items": [
+    {
+     "name": "Random Normal Weapon Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 245,
+     "tt": "b-box-weapon"
+    },
+    {
+     "name": "Random Normal Helmet Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 256,
+     "tt": "b-box-helmet"
+    },
+    {
+     "name": "Random Normal Upper Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 257,
+     "tt": "b-box-upper"
+    },
+    {
+     "name": "Random Normal Lower Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 258,
+     "tt": "b-box-lower"
+    },
+    {
+     "name": "Random Normal Gloves Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 259,
+     "tt": "b-box-gloves"
+    },
+    {
+     "name": "Random Normal Shoes Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 260,
+     "tt": "b-box-shoes"
+    },
+    {
+     "name": "Random Normal Shield Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 266,
+     "tt": "b-box-shield"
+    }
+   ]
+  },
+  {
+   "id": "brook-bel",
+   "mapName": "Brook",
+   "shopName": "Ore",
+   "race": "bellato",
+   "hq": "Bellato HQ",
+   "items": [
+    {
+     "name": "Mining Tool",
+     "iconCat": "weapon",
+     "icon": 182,
+     "tt": "n-mining-tool-bel"
+    },
+    {
+     "name": "Mining Tool Battery [S]",
+     "iconCat": "battery",
+     "icon": 1,
+     "tt": "n-battery-s"
+    },
+    {
+     "name": "Mining Tool Battery [M]",
+     "iconCat": "battery",
+     "icon": 2,
+     "tt": "n-battery-m"
+    },
+    {
+     "name": "Mining Tool Battery [L]",
+     "iconCat": "battery",
+     "icon": 3,
+     "tt": "n-battery-l"
+    },
+    {
+     "name": "Random Ore Box",
+     "iconCat": "box",
+     "icon": 680,
+     "tt": "b-box-ore"
+    }
+   ]
+  },
+  {
+   "id": "durba-bel",
+   "mapName": "Durba",
+   "shopName": "Ore",
+   "race": "bellato",
+   "hq": "Bellato HQ",
+   "items": [
+    {
+     "name": "Mining Tool",
+     "iconCat": "weapon",
+     "icon": 182,
+     "tt": "n-mining-tool-bel"
+    },
+    {
+     "name": "Mining Tool Battery [S]",
+     "iconCat": "battery",
+     "icon": 1,
+     "tt": "n-battery-s"
+    },
+    {
+     "name": "Mining Tool Battery [M]",
+     "iconCat": "battery",
+     "icon": 2,
+     "tt": "n-battery-m"
+    },
+    {
+     "name": "Mining Tool Battery [L]",
+     "iconCat": "battery",
+     "icon": 3,
+     "tt": "n-battery-l"
+    },
+    {
+     "name": "Random Ore Box",
+     "iconCat": "box",
+     "icon": 680,
+     "tt": "b-box-ore"
+    }
+   ]
+  },
+  {
+   "id": "emperial-dragon-knight-cor",
+   "mapName": "Emperial Dragon Knight",
+   "shopName": "Dragon Knight — NPC Boxes",
+   "race": "cora",
+   "hq": "Cora HQ",
+   "items": [
+    {
+     "name": "Random Normal Weapon Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 245,
+     "tt": "b-box-weapon"
+    },
+    {
+     "name": "Random Normal Helmet Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 256,
+     "tt": "b-box-helmet"
+    },
+    {
+     "name": "Random Normal Upper Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 257,
+     "tt": "b-box-upper"
+    },
+    {
+     "name": "Random Normal Lower Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 258,
+     "tt": "b-box-lower"
+    },
+    {
+     "name": "Random Normal Gloves Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 259,
+     "tt": "b-box-gloves"
+    },
+    {
+     "name": "Random Normal Shoes Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 260,
+     "tt": "b-box-shoes"
+    },
+    {
+     "name": "Random Normal Shield Box Lv. 65, 67, 70",
+     "iconCat": "box",
+     "icon": 266,
+     "tt": "b-box-shield"
+    }
+   ]
+  },
+  {
+   "id": "hoder-cor",
+   "mapName": "Hoder",
+   "shopName": "Ore",
+   "race": "cora",
+   "hq": "Cora HQ",
+   "items": [
+    {
+     "name": "Mining Tool",
+     "iconCat": "weapon",
+     "icon": 183,
+     "tt": "n-mining-tool-cor"
+    },
+    {
+     "name": "Mining Tool Battery [S]",
+     "iconCat": "battery",
+     "icon": 1,
+     "tt": "n-battery-s"
+    },
+    {
+     "name": "Mining Tool Battery [M]",
+     "iconCat": "battery",
+     "icon": 2,
+     "tt": "n-battery-m"
+    },
+    {
+     "name": "Mining Tool Battery [L]",
+     "iconCat": "battery",
+     "icon": 3,
+     "tt": "n-battery-l"
+    },
+    {
+     "name": "Random Ore Box",
+     "iconCat": "box",
+     "icon": 680,
+     "tt": "b-box-ore"
+    }
+   ]
+  },
+  {
+   "id": "minohr-cor",
+   "mapName": "Minohr",
+   "shopName": "Ore",
+   "race": "cora",
+   "hq": "Cora HQ",
+   "items": [
+    {
+     "name": "Mining Tool",
+     "iconCat": "weapon",
+     "icon": 183,
+     "tt": "n-mining-tool-cor"
+    },
+    {
+     "name": "Mining Tool Battery [S]",
+     "iconCat": "battery",
+     "icon": 1,
+     "tt": "n-battery-s"
+    },
+    {
+     "name": "Mining Tool Battery [M]",
+     "iconCat": "battery",
+     "icon": 2,
+     "tt": "n-battery-m"
+    },
+    {
+     "name": "Mining Tool Battery [L]",
+     "iconCat": "battery",
+     "icon": 3,
+     "tt": "n-battery-l"
+    },
+    {
+     "name": "Random Ore Box",
+     "iconCat": "box",
+     "icon": 680,
+     "tt": "b-box-ore"
+    }
+   ]
+  }
+ ]
+}

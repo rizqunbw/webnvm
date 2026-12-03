@@ -1,0 +1,176 @@
+{
+ "labels": {
+  "type": "Type",
+  "level": "Required Level",
+  "hand": "Hand(s) Used",
+  "race": "Race",
+  "skill": "Required Skill",
+  "ammo": "Ammo",
+  "durability": "Durability",
+  "attack": "Attack:",
+  "force": "Force Attack",
+  "element": "Element",
+  "special": "Special Effects",
+  "upgrade": "Upgrade",
+  "rental": "Rental period",
+  "desc": "[Description]"
+ },
+ "items": {
+  "n-mining-tool-acc": {
+   "name": "Mining Tool",
+   "icon": 184,
+   "iconCat": "weapon",
+   "titleColor": "#C8D9FF",
+   "type": "Mining Tool",
+   "level": "1",
+   "levelRed": false,
+   "hand": "Two handed",
+   "race": "Accretia Empire",
+   "skill": "None",
+   "ammo": null,
+   "durability": "No limitation",
+   "attack": "0 - 0",
+   "force": "0 - 0",
+   "element": "None",
+   "special": "None",
+   "upgrade": 7,
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "You must be equipped with a mining tool and battery to mine!",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-mining-tool-bel": {
+   "name": "Mining Tool",
+   "icon": 182,
+   "iconCat": "weapon",
+   "titleColor": "#C8D9FF",
+   "type": "Mining Tool",
+   "level": "1",
+   "levelRed": false,
+   "hand": "Two handed",
+   "race": "Bellato Union",
+   "skill": "None",
+   "ammo": null,
+   "durability": "No limitation",
+   "attack": "0 - 0",
+   "force": "0 - 0",
+   "element": "None",
+   "special": "None",
+   "upgrade": 7,
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "You must be equipped with a mining tool and battery to mine!",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-mining-tool-cor": {
+   "name": "Mining Tool",
+   "icon": 183,
+   "iconCat": "weapon",
+   "titleColor": "#C8D9FF",
+   "type": "Mining Tool",
+   "level": "1",
+   "levelRed": false,
+   "hand": "Two handed",
+   "race": "Cora Alliance",
+   "skill": "None",
+   "ammo": null,
+   "durability": "No limitation",
+   "attack": "0 - 0",
+   "force": "0 - 0",
+   "element": "None",
+   "special": "None",
+   "upgrade": 7,
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "You must be equipped with a mining tool and battery to mine!",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battery-s": {
+   "kind": "resource",
+   "name": "Mining Tool Battery [S]",
+   "icon": 1,
+   "iconCat": "battery",
+   "titleColor": "#C8D9FF",
+   "type": "Battery",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Small battery required to operate mining tools.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battery-m": {
+   "kind": "resource",
+   "name": "Mining Tool Battery [M]",
+   "icon": 2,
+   "iconCat": "battery",
+   "titleColor": "#C8D9FF",
+   "type": "Battery",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Regular battery required to operate mining tools.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battery-l": {
+   "kind": "resource",
+   "name": "Mining Tool Battery [L]",
+   "icon": 3,
+   "iconCat": "battery",
+   "titleColor": "#C8D9FF",
+   "type": "Battery",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Large battery required to operate mining tools.",
+     "#D1D1D1"
+    ]
+   ]
+  }
+ }
+}

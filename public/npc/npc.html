@@ -1,0 +1,41 @@
+<section id="nvm-npc" class="nvm-npc">
+
+  <header class="nvm-npc__hero">
+    <div class="nvm-npc__hero-copy">
+      <span class="nvm-npc__eyebrow"><span class="nvm-npc__live-dot"></span> RF NEVERMIND · AGE OF PATRON</span>
+      <h2 class="nvm-npc__title">NPC <span>Shops</span></h2>
+      <div class="nvm-npc__accent-line" aria-hidden="true"></div>
+      <p class="nvm-npc__subtitle">Open an NPC to see its shop exactly like in-game — every item it sells, with its purchase price. Click an item to see its details.</p>
+      <ul class="nvm-npc__stats">
+        <li><strong>9</strong><span>NPCs</span></li>
+        <li><strong>2</strong><span>Shops</span></li>
+        <li><strong>51</strong><span>Items</span></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="nvm-npc__toolbar">
+    <div class="nvm-npc__pills" role="group" aria-label="Race">
+      <button type="button" class="nvm-npc__pill is-active" data-nvm-npc-race="all">All Races</button>
+      <button type="button" class="nvm-npc__pill" data-nvm-npc-race="accretia">Accretia</button>
+      <button type="button" class="nvm-npc__pill" data-nvm-npc-race="bellato">Bellato</button>
+      <button type="button" class="nvm-npc__pill" data-nvm-npc-race="cora">Cora</button>
+    </div>
+  </div>
+
+  <p id="nvm-npc-meta" class="nvm-npc__meta">9 NPCs — click one to open its shop</p>
+
+  <div id="nvm-npc-grid" class="nvm-npc__grid"></div>
+
+  <p id="nvm-npc-empty" class="nvm-npc__empty" hidden>No NPC found for this race.</p>
+
+</section>
+
+<div id="nvm-npc-shop" class="nvm-npc__shop" hidden role="dialog" aria-modal="true" aria-label="NPC shop">
+  <div class="nvm-npc__shop-inner">
+    <button type="button" id="nvm-npc-shop-close" class="nvm-npc__close" aria-label="Close">×</button>
+    <div id="nvm-npc-nameplate" class="nvm-npc__nameplate"></div>
+    <div id="nvm-npc-shop-body"></div>
+    <p class="nvm-npc__note" id="nvm-npc-note">Select an item to see its total. Prices are the in-game purchase prices.</p>
+  </div>
+</div>
