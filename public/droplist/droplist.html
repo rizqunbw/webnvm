@@ -1,19 +1,13 @@
 <section id="nvm-droplist" class="nvm-drop" aria-labelledby="nvm-drop-title">
   <header class="nvm-drop__hero">
-    <div><span class="nvm-drop__eyebrow">RF NEVERMIND · AGE OF PATRON</span><h2 id="nvm-drop-title">Monster <span>Drop List</span></h2><p>Browse monster drops by map.</p></div>
-    <div class="nvm-drop__hero-mark" aria-hidden="true"><i class="fa-solid fa-box-open"></i></div>
+    <span class="nvm-drop__eyebrow">RF NEVERMIND &middot; AGE OF PATRON</span>
+    <h2 id="nvm-drop-title">Monster <span>Drop List</span></h2>
+    <p>Browse monster drops by map.</p>
   </header>
-
-  <section class="nvm-drop__section" aria-labelledby="nvm-drop-directory-heading">
-    <div class="nvm-drop__heading"><h3 id="nvm-drop-directory-heading"><i class="fa-solid fa-list"></i> Drop Directory</h3><span id="nvm-drop-count" class="nvm-drop__count">0 MONSTERS</span></div>
-    <div class="nvm-drop__toolbar">
-      <label class="nvm-drop__search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span class="nvm-drop__sr-only">Search monster or item</span><input id="nvm-drop-search" type="search" placeholder="Search monster or item..." autocomplete="off"></label>
-      <label><span class="nvm-drop__sr-only">Filter by map</span><select id="nvm-drop-map"><option value="">All Maps</option></select></label>
-      <label><span class="nvm-drop__sr-only">Filter by item category</span><select id="nvm-drop-category"><option value="">All Categories</option></select></label>
-    </div>
-    <div id="nvm-drop-results" class="nvm-drop__maps" aria-live="polite"></div>
-  </section>
-
+  <div class="nvm-drop__toolbar">
+    <label class="nvm-drop__search"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><line x1="15.5" y1="15.5" x2="21" y2="21" /></svg><span class="nvm-drop__sr-only">Search monster or item</span><input id="nvm-drop-search" type="search" placeholder="Search monster or item..." autocomplete="off"></label>
+  </div>
+  <div id="nvm-drop-results" class="nvm-drop__maps" aria-live="polite"></div>
   <script type="application/json" id="nvm-drop-data">[
   {
     "map": "HQ",
@@ -1161,5 +1155,4 @@
     ]
   }
 ]</script>
-  </section>
 </section>
