@@ -54,7 +54,7 @@
 .nvm-drop__tt-feather{width:14px;height:22px;vertical-align:middle;margin-right:1px}
 @media(max-width:700px){.nvm-drop__tooltip{max-width:340px;min-width:240px}.nvm-drop__tt-row{grid-template-columns:120px 1fr;white-space:normal}}
 
-.nvm-drop__icon img[src*="all-talic-sprite"]{object-fit:none;object-position:0 0;animation:nvm-talic-cycle 7s steps(14) infinite}
+.nvm-drop__icon img[src*="all-talic-cycle"]{object-fit:none;object-position:0 0;animation:nvm-talic-cycle 7s steps(14) infinite}
 @keyframes nvm-talic-cycle{to{object-position:-280px 0}}
 .nvm-drop__tooltip:not([hidden]){animation:nvm-tt-fade .15s ease}
 @keyframes nvm-tt-fade{from{opacity:0}to{opacity:1}}
