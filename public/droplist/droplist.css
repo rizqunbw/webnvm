@@ -46,3 +46,21 @@
 @media(max-width:620px){#nvm-droplist .nvm-drop__toolbar{grid-template-columns:1fr 1fr}#nvm-droplist .nvm-drop__search{grid-column:1/-1}#nvm-droplist .nvm-drop__row{grid-template-columns:minmax(0,1fr);gap:5px;padding:10px}#nvm-droplist .nvm-drop__arrow{display:none}#nvm-droplist .nvm-drop__items{padding-left:15px}#nvm-droplist .nvm-drop__row-note{padding-left:15px}}
 @media(max-width:380px){#nvm-droplist .nvm-drop__toolbar{grid-template-columns:1fr}#nvm-droplist .nvm-drop__search{grid-column:auto}#nvm-droplist .nvm-drop__hero-mark{display:none}}
 @media(prefers-reduced-motion:reduce){#nvm-droplist *,#nvm-droplist *::before,#nvm-droplist *::after{transition:none!important;animation:none!important}}
+.nvm-drop__icon{position:relative;display:inline-flex;flex:0 0 auto;width:20px;height:20px;align-items:center;justify-content:center}
+.nvm-drop__icon img{width:20px;height:20px;display:block}
+.nvm-drop__icon-badge{position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;background:rgba(20,24,32,0.85);color:#ffffff;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.nvm-drop__icon-badge svg{display:block}
+.nvm-drop__tooltip{position:fixed;z-index:100000;max-width:560px;min-width:280px;background:#0c0e12;border:1px solid #0099ff;border-radius:4px;padding:10px 12px;color:#ffffff;font-family:inherit;font-size:13px;line-height:1.5;box-shadow:0 8px 24px rgba(0,0,0,0.6);pointer-events:none}
+.nvm-drop__tt-title{font-size:15px;font-weight:bold;text-align:center;margin-bottom:6px}
+.nvm-drop__tt-icon{position:absolute;top:34px;right:10px;width:64px;height:64px}
+.nvm-drop__tt-icon img{width:64px;height:64px;display:block}
+.nvm-drop__tt-row{display:grid;grid-template-columns:160px 1fr;column-gap:12px;padding:1px 0;white-space:nowrap}
+.nvm-drop__tt-row--icon{padding-right:76px}
+.nvm-drop__tt-label{color:#b8c4d8;text-align:left}
+.nvm-drop__tt-value{color:#ffffff;text-align:left;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.nvm-drop__tt-value.is-red{color:#ff5a5a}
+.nvm-drop__tt-desc-label{color:#b8c4d8;margin-top:6px}
+.nvm-drop__tt-desc{white-space:normal;word-wrap:break-word}
+.nvm-drop__tt-action{width:22px;height:22px;vertical-align:middle;margin-right:4px}
+.nvm-drop__tt-feather{width:14px;height:22px;vertical-align:middle;margin-right:1px}
+@media(max-width:700px){.nvm-drop__tooltip{max-width:340px;min-width:240px}.nvm-drop__tt-row{grid-template-columns:120px 1fr;white-space:normal}}

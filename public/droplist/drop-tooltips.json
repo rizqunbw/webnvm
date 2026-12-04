@@ -1,0 +1,666 @@
+{
+ "labels": {
+  "type": "Type",
+  "level": "Required Level",
+  "hand": "Hand(s) Used",
+  "race": "Race",
+  "skill": "Required Skill",
+  "ammo": "Ammo",
+  "durability": "Durability",
+  "attack": "Attack:",
+  "force": "Force Attack",
+  "element": "Element",
+  "special": "Special Effects",
+  "upgrade": "Upgrade",
+  "rental": "Rental period",
+  "desc": "[Description]",
+  "division": "Division",
+  "avgDefPwr": "Avg. Def. Pwr.",
+  "avgDefRange": "Avg. Def. Range",
+  "defSuccessRate": "Defense Success Rate",
+  "target": "Target",
+  "castDelay": "Cast Delay",
+  "useStatus": "Use Status",
+  "material": "[requried material]"
+ },
+ "items": {
+  "n-flawless-metallic-crystal": {
+   "kind": "resource",
+   "name": "Flawless Metallic Crystal",
+   "icon": 346,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Required ",
+     "#D1D1D1"
+    ],
+    [
+     "crafting material",
+     "#66FF00"
+    ],
+    [
+     " for high-level weapon, shield, and armor combinations at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-t5-lucky-set-of-gem-exchanger": {
+   "kind": "resource",
+   "name": "[T5] Lucky Set of Gem Exchanger",
+   "icon": 607,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Can be exchanged with gem which has the highest success rate. The exchange coupon can be used at the Hero NPC. [can combine 1~250 pcs]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-t6-shiny-luck-jewel-coupon": {
+   "kind": "resource",
+   "name": "[T6] Shiny Luck Jewel Coupon",
+   "icon": 608,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "exchange ticket for lucky jewelry. [can combine 1~250 pcs]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cash-coin-potion-250": {
+   "kind": "potion",
+   "name": "Cash Coin Potion+250",
+   "icon": 288,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Use to receive ",
+     "#D1D1D1"
+    ],
+    [
+     "250 Cash Coin",
+     "#FFD700"
+    ],
+    [
+     ". Combine 1x250, 2x250, 3x250, 4x250, 5x250 to get ",
+     "#D1D1D1"
+    ],
+    [
+     "+62,500 / +125,000 / +187,500 / +250,000 / +312,500 Cash Coin",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cash-coin-potion-500": {
+   "kind": "potion",
+   "name": "Cash Coin Potion+500",
+   "icon": 288,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Use to receive ",
+     "#D1D1D1"
+    ],
+    [
+     "500 Cash Coin",
+     "#FFD700"
+    ],
+    [
+     ". Combine 1x500, 2x500, 3x500, 4x500, 5x500 to get ",
+     "#D1D1D1"
+    ],
+    [
+     "+125,000 / +250,000 / +375,000 / +500,000 / +625,000 Cash Coin",
+     "#FFD700"
+    ],
+    [
+     ".",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-jade-of-vitality-rent-2-hours": {
+   "kind": "resource",
+   "name": "Jade of Vitality [Rent 2 Hours]",
+   "icon": 287,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "desc": [
+    [
+     "Jade of Vitality [Rent 2 Hours].",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-animus-blessing-rent-4-hours": {
+   "kind": "resource",
+   "name": "Animus Blessing [Rent 4 Hours]",
+   "icon": 295,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Animus Blessing [Rent 4 Hours].",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-10": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+10",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+10.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-20": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+20",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+20.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-30": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+30",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+30.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-40": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+40",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+40.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-65-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 65 (Ore)",
+   "icon": 469,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-67-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 67 (Ore)",
+   "icon": 470,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-70-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 70 (Ore)",
+   "icon": 472,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-65-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 65 (Ore)",
+   "icon": 480,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-67-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 67 (Ore)",
+   "icon": 481,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-70-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 70 (Ore)",
+   "icon": 483,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-65-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 65 (Ore)",
+   "icon": 532,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-67-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 67 (Ore)",
+   "icon": 533,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-70-ore": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 70 (Ore)",
+   "icon": 535,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Ore materials",
+     "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  }
+ }
+}
