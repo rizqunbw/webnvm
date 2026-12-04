@@ -675,14 +675,300 @@
     true,
     true
    ],
+   "cycle": [
+    "n-talic-keen",
+    "n-talic-destruction",
+    "n-talic-darkness",
+    "n-talic-chaos",
+    "n-talic-hatred",
+    "n-talic-favor",
+    "n-talic-wisdom",
+    "n-talic-sacredfire",
+    "n-talic-belief",
+    "n-talic-guard",
+    "n-talic-glory",
+    "n-talic-grace",
+    "n-talic-mercy",
+    "n-talic-restoration"
+   ]
+  },
+  "n-talic-keen": {
+   "kind": "resource",
+   "name": "Keen Talic",
+   "icon": 21,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
    "desc": [
     [
-     "Can drop any of the 14 Talic: ",
+     "processed resources used in upgrading equipment. [Upgrades weapons and increases it's attack power]",
      "#D1D1D1"
-    ],
+    ]
+   ]
+  },
+  "n-talic-destruction": {
+   "kind": "resource",
+   "name": "Destruction Talic",
+   "icon": 22,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
     [
-     "Keen Talic, Destruction Talic, Darkness Talic, Chaos Talic, Hatred Talic, Favor Talic, Wisdom Talic, SacredFire Talic, Belief Talic, Guard Talic, Glory Talic, Grace Talic, Mercy Talic, Restoration Talic.",
-     "#66FF00"
+     "processed resources used in upgrading equipment. [Upgrades weapons and absorbs target's HP]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-darkness": {
+   "kind": "resource",
+   "name": "Darkness Talic",
+   "icon": 23,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Upgrades weapons and absorbs target's FP]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-chaos": {
+   "kind": "resource",
+   "name": "Chaos Talic",
+   "icon": 24,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Upgrades weapons and increases it's chances to crit/stun]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-hatred": {
+   "kind": "resource",
+   "name": "Hatred Talic",
+   "icon": 25,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Upgrades range of long-range weapons]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-favor": {
+   "kind": "resource",
+   "name": "Favor Talic",
+   "icon": 26,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Upgrades armor and shields to improve it's defense power]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-wisdom": {
+   "kind": "resource",
+   "name": "Wisdom Talic",
+   "icon": 27,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Upgrades helmets and lowers duration of debuffs cast on you]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-sacredfire": {
+   "kind": "resource",
+   "name": "SacredFire Talic",
+   "icon": 28,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Fire Resistance upgrade for Shirts/Pants or Fire property upgrade for weapons]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-belief": {
+   "kind": "resource",
+   "name": "Belief Talic",
+   "icon": 29,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Water Resistance upgrade for Shirts/Pants or Water property upgrade for weapons]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-guard": {
+   "kind": "resource",
+   "name": "Guard Talic",
+   "icon": 30,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Earth Resistance upgrade for Shirts/Pants or Earth property upgrade for weapons]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-glory": {
+   "kind": "resource",
+   "name": "Glory Talic",
+   "icon": 31,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Wind Resistance upgrade for Shirts/Pants or Wind property upgrade for weapons]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-grace": {
+   "kind": "resource",
+   "name": "Grace Talic",
+   "icon": 32,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Upgrades gloves and increases hit]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-mercy": {
+   "kind": "resource",
+   "name": "Mercy Talic",
+   "icon": 33,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Upgrades shoes and increases dodge]",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-talic-restoration": {
+   "kind": "resource",
+   "name": "Restoration Talic",
+   "icon": 34,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "processed resources used in upgrading equipment. [Removes last attached talic]",
+     "#D1D1D1"
     ]
    ]
   }

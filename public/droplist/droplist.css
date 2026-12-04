@@ -39,7 +39,7 @@
 .nvm-drop__icon img{width:20px;height:20px;display:block}
 .nvm-drop__icon-badge{position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;background:rgba(20,24,32,0.85);color:#ffffff;display:flex;align-items:center;justify-content:center;pointer-events:none}
 .nvm-drop__icon-badge svg{display:block}
-.nvm-drop__tooltip{position:fixed;z-index:100000;max-width:560px;min-width:280px;background:#0c0e12;border:1px solid #0099ff;border-radius:4px;padding:10px 12px;color:#ffffff;font-family:inherit;font-size:13px;line-height:1.5;box-shadow:0 8px 24px rgba(0,0,0,0.6);pointer-events:none}
+.nvm-drop__tooltip{position:fixed;z-index:100000;max-width:560px;min-width:280px;background:#0c0e12;border:1px solid #0099ff;border-radius:4px;padding:10px 12px;color:#ffffff;font-family:inherit;font-size:13px;line-height:1.5;box-shadow:0 8px 24px rgba(0,0,0,0.6);pointer-events:none;transition:opacity .18s ease}
 .nvm-drop__tt-title{font-size:15px;font-weight:bold;text-align:center;margin-bottom:6px}
 .nvm-drop__tt-icon{position:absolute;top:34px;right:10px;width:64px;height:64px}
 .nvm-drop__tt-icon img{width:64px;height:64px;display:block}
