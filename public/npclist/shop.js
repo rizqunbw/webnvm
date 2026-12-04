@@ -67,6 +67,14 @@
      the tooltip [Price info] line use the ITEM's race; all-races items
      fall back to the shop variant's race, Sette all-races to Disena. */
   var RACE_CURRENCY = { bellato: "Dalant", cora: "Disena", accretia: "CP" };
+  /* Race flags: the three race emblems from pvp.spr group 2 (55x55 tiles),
+     extracted to public/npclist/flags/<race>.png. Mapping INFERRED from
+     the emblem art + race colours (red gear = Accretia machine empire,
+     purple circles = Cora, green star = Bellato) — NOT proven from code;
+     if the owner says a flag is wrong, swap the PNG contents, no code
+     change. Branch-pinned raw URL: the flags never change, so the ~300s
+     raw cache after a push does not matter. */
+  var FLAG_BASE = "https://raw.githubusercontent.com/rizqunbw/webnvm/main/public/npclist/flags/";
   function itemCurrency(item, npc) {
     if (item && RACE_CURRENCY[item.race]) return RACE_CURRENCY[item.race];
     if (npc && RACE_CURRENCY[npc.race]) return RACE_CURRENCY[npc.race];
@@ -425,7 +433,7 @@
       + '</div>';
     $("nvm-shop-body").innerHTML = body;
   }
-  function openShop(groupId) {
+  function openShop(groupId, race) {
     ensureShopDom();
     ensureData().then(function () {
       var group = GROUPS[groupId];
@@ -433,7 +441,16 @@
       currentGroup = group; currentGroupId = groupId;
       var variants = groupVariants(groupId);
       if (!variants.length) return;
-      currentNpc = variants[0]; currentPage = 1; currentTab = "purchase"; selected = null;
+      /* A race button opens THAT race's shop directly; no race (Sette
+         shops, or the old single "View shop" path) opens the first
+         variant. The nameplate race pills still switch afterwards. */
+      currentNpc = variants[0];
+      if (race) {
+        for (var i = 0; i < variants.length; i++) {
+          if (variants[i].race === race) { currentNpc = variants[i]; break; }
+        }
+      }
+      currentPage = 1; currentTab = "purchase"; selected = null;
       /* The NPC nameplate floats above the window in-game (shop name over
          NPC name); the Trade window itself carries no NPC name. */
       renderNameplate();
@@ -460,7 +477,7 @@
     var raceBtn = e.target.closest ? e.target.closest("[data-shop-race]") : null;
     if (raceBtn) { switchVariant(raceBtn.getAttribute("data-shop-race")); return; }
     var shopBtn = e.target.closest ? e.target.closest("[data-shop]") : null;
-    if (shopBtn) { openShop(shopBtn.getAttribute("data-shop")); return; }
+    if (shopBtn) { openShop(shopBtn.getAttribute("data-shop"), shopBtn.getAttribute("data-race")); return; }
     if (e.target.closest && e.target.closest("#nvm-shop-close")) { closeShop(); return; }
     var tab = e.target.closest ? e.target.closest("[data-tab]") : null;
     if (tab) {
@@ -508,6 +525,127 @@
     selected = (selected === gi ? null : gi);
     renderShop();
   });
+
+  /* ---------- directory list (simple rows, HQ + Sette) ----------
+     Owner 2026-12-04: the directory is just name + open buttons, no
+     extra info. The loader (pasted in the news post, NOT in this repo
+     flow) still renders the old cards from the same JSON — this
+     renderer replaces them with the simple list. It observes the
+     loader container, so every loader re-render (commit poll, search
+     typing) is followed by a list re-render before paint. No loader
+     change is needed, so the live page picks this up with no re-paste.
+     Sections in fixed order: HQ first, then Sette. Rows keep the JSON
+     order. HQ shop rows get one button per race (flag + race name);
+     Sette shop rows get one "Open" button; no-shop NPCs get a "No
+     shop" marker and are never dropped. */
+  var dirBusy = false;
+  function dirEmpty(results, title, text) {
+    results.innerHTML = '<div class="nvm-npc__empty nvm-npc__empty--dir"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><div><strong>' + esc(title) + '</strong><p>' + esc(text) + '</p></div></div>';
+  }
+  function renderDirectory() {
+    if (dirBusy) return;
+    var dataNode = document.getElementById("nvm-npc-data");
+    var results = document.getElementById("nvm-npc-results");
+    if (!dataNode || !results) return;
+    var data;
+    try {
+      data = JSON.parse(dataNode.textContent);
+      if (!Array.isArray(data)) throw new Error("Not an array");
+    } catch (e) {
+      dirBusy = true;
+      dirEmpty(results, "Directory data error", "Check the JSON array in npclist.html.");
+      dirBusy = false;
+      return;
+    }
+    var search = document.getElementById("nvm-npc-search");
+    var term = search ? search.value.trim().toLowerCase() : "";
+    var valid = data.filter(function (n) { return n && typeof n.name === "string" && n.name.trim(); });
+    if (!valid.length) {
+      dirBusy = true;
+      dirEmpty(results, "NPC directory is being prepared", "NPC names and shops will be published here once verified.");
+      dirBusy = false;
+      return;
+    }
+    var filtered = valid.filter(function (n) {
+      return (n.name + " " + (n.location || "")).toLowerCase().indexOf(term) !== -1;
+    });
+    dirBusy = true;
+    results.className = "nvm-npc__results nvm-npc__results--list";
+    results.textContent = "";
+    if (!filtered.length) {
+      dirEmpty(results, "No NPCs found", "Try a different search.");
+      dirBusy = false;
+      return;
+    }
+    ["HQ", "Sette"].forEach(function (section) {
+      var rows = filtered.filter(function (n) { return (n.location || "HQ") === section; });
+      if (!rows.length) return;
+      var h = document.createElement("h3");
+      h.className = "nvm-npc__list-heading";
+      h.textContent = section;
+      results.appendChild(h);
+      var list = document.createElement("ul");
+      list.className = "nvm-npc__list";
+      rows.forEach(function (n) {
+        var li = document.createElement("li");
+        li.className = "nvm-npc__row";
+        var name = document.createElement("span");
+        name.className = "nvm-npc__row-name";
+        name.textContent = n.name;
+        li.appendChild(name);
+        var btns = document.createElement("span");
+        btns.className = "nvm-npc__row-btns";
+        if (typeof n.shop === "string" && n.shop.trim()) {
+          var races = Array.isArray(n.races) && n.races.length ? n.races : [null];
+          races.forEach(function (race) {
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.setAttribute("data-shop", n.shop);
+            if (race) {
+              btn.className = "nvm-npc__race-btn";
+              btn.setAttribute("data-race", race);
+              var flag = document.createElement("img");
+              flag.src = FLAG_BASE + race + ".png";
+              flag.setAttribute("aria-hidden", "true");
+              btn.appendChild(flag);
+              btn.appendChild(document.createTextNode(raceLabel(race)));
+            } else {
+              btn.className = "nvm-npc__open-btn";
+              btn.appendChild(document.createTextNode("Open"));
+            }
+            btns.appendChild(btn);
+          });
+        } else {
+          var no = document.createElement("span");
+          no.className = "nvm-npc__no-shop";
+          no.textContent = "No shop";
+          btns.appendChild(no);
+        }
+        li.appendChild(btns);
+        list.appendChild(li);
+      });
+      results.appendChild(list);
+    });
+    dirBusy = false;
+  }
+  function observeDirectory() {
+    var target = document.getElementById("nvm-npclist-loader") || document.body;
+    if (!("MutationObserver" in window)) { renderDirectory(); return; }
+    var obs = new MutationObserver(function () {
+      var results = document.getElementById("nvm-npc-results");
+      if (!results) return;
+      /* The loader just rendered the old cards (or the static
+         placeholder): replace with the list. Our own re-render already
+         has the list / our empty block — skip it, so we never loop on
+         our own mutations. The loader's own empty block (no --dir
+         marker) is replaced too. */
+      if (results.querySelector(".nvm-npc__list") || results.querySelector(".nvm-npc__empty--dir")) return;
+      renderDirectory();
+    });
+    obs.observe(target, { childList: true, subtree: true });
+    renderDirectory();
+  }
+  observeDirectory();
 
   /* ---------- lazy load (first "View shop" click only) ---------- */
   function fetchJson(url) {

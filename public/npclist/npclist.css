@@ -36,10 +36,27 @@
 #nvm-npclist .nvm-npc__sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 #nvm-npclist i.fa-solid{font-family:"Font Awesome 6 Free","Font Awesome 5 Free",FontAwesome!important;font-style:normal;font-weight:900!important;display:inline-block}
 @media(max-width:640px){#nvm-npclist .nvm-npc__results{grid-template-columns:1fr}#nvm-npclist .nvm-npc__hero{padding:12px}#nvm-npclist .nvm-npc__section{margin-top:15px}}
-@media(max-width:390px){#nvm-npclist .nvm-npc__toolbar{flex-direction:column}#nvm-npclist .nvm-npc__select-label{flex:auto}#nvm-npclist .nvm-npc__hero-mark{display:none}}
+@media(max-width:390px){#nvm-npclist .nvm-npc__toolbar{flex-direction:column}#nvm-npclist .nvm-npc__search{flex:0 0 auto}#nvm-npclist .nvm-npc__select-label{flex:auto}#nvm-npclist .nvm-npc__hero-mark{display:none}}
 @media(prefers-reduced-motion:reduce){#nvm-npclist *,#nvm-npclist *::before,#nvm-npclist *::after{transition:none!important;animation:none!important}}
 #nvm-npclist .nvm-npc__card h4{display:flex;align-items:flex-start;gap:9px}
 #nvm-npclist .nvm-npc__card h4>i{flex:0 0 16px;color:var(--npc-cyan);font-size:13px;margin-top:3px;text-align:center}
 #nvm-npclist .nvm-npc__shop-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:12px;padding:9px 12px;border:1px solid var(--npc-cyan);border-radius:5px;background:transparent;color:var(--npc-cyan);font:inherit;font-size:12px;font-weight:600;cursor:pointer}
 #nvm-npclist .nvm-npc__shop-btn:hover,#nvm-npclist .nvm-npc__shop-btn:focus-visible{background:var(--npc-cyan);color:#061012;outline:none}
 #nvm-npclist .nvm-npc__shop-btn i{font-size:11px}
+
+/* Simple directory list (owner 2026-12-04): HQ + Sette sections, one row
+   per NPC — name + open buttons. The card grid above is kept only as a
+   fallback for the loader's own renderer if shop.js fails to load. */
+#nvm-npclist .nvm-npc__results--list{display:block}
+#nvm-npclist .nvm-npc__list-heading{margin:14px 0 6px;color:#f1f7fa;font-size:15px;font-weight:600}
+#nvm-npclist .nvm-npc__list-heading:first-child{margin-top:0}
+#nvm-npclist .nvm-npc__list{list-style:none;margin:0 0 4px;padding:0;border:1px solid var(--npc-line);border-radius:6px;background:var(--npc-bg);overflow:hidden}
+#nvm-npclist .nvm-npc__row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-bottom:1px solid var(--npc-line)}
+#nvm-npc__row:last-child{border-bottom:0}
+#nvm-npclist .nvm-npc__row-name{flex:1 1 auto;min-width:0;color:#fff;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+#nvm-npclist .nvm-npc__row-btns{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+#nvm-npclist .nvm-npc__race-btn,#nvm-npclist .nvm-npc__open-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--npc-cyan);border-radius:5px;background:transparent;color:var(--npc-cyan);font:inherit;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+#nvm-npclist .nvm-npc__race-btn:hover,#nvm-npclist .nvm-npc__race-btn:focus-visible,#nvm-npclist .nvm-npc__open-btn:hover,#nvm-npclist .nvm-npc__open-btn:focus-visible{background:var(--npc-cyan);color:#061012;outline:none}
+#nvm-npclist .nvm-npc__race-btn img{width:20px;height:20px;display:block;border-radius:2px}
+#nvm-npclist .nvm-npc__no-shop{color:var(--npc-muted);font-size:11px;white-space:nowrap}
+@media(max-width:640px){#nvm-npclist .nvm-npc__row{flex-wrap:wrap}#nvm-npclist .nvm-npc__row-name{flex:1 1 100%}#nvm-npclist .nvm-npc__row-btns{flex-wrap:wrap}}
