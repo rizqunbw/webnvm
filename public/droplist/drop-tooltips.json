@@ -661,6 +661,30 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "n-all-talic": {
+   "kind": "resource",
+   "name": "All Talic",
+   "icon": 21,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Can drop any of the 14 Talic: ",
+     "#D1D1D1"
+    ],
+    [
+     "Keen Talic, Destruction Talic, Darkness Talic, Chaos Talic, Hatred Talic, Favor Talic, Wisdom Talic, SacredFire Talic, Belief Talic, Guard Talic, Glory Talic, Grace Talic, Mercy Talic, Restoration Talic.",
+     "#66FF00"
+    ]
+   ]
   }
  }
 }
