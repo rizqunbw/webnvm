@@ -535,9 +535,10 @@
      typing) is followed by a list re-render before paint. No loader
      change is needed, so the live page picks this up with no re-paste.
      Sections in fixed order: HQ first, then Sette. Rows keep the JSON
-     order. HQ shop rows get one button per race (flag + race name);
-     Sette shop rows get one "Open" button; no-shop NPCs get a "No
-     shop" marker and are never dropped. */
+     order. HQ shop rows get one button per race (flag icon + "Open
+     NPC" text — owner 2026-12-04: the text is "Open NPC", the flag
+     alone marks the race); Sette shop rows get one "Open NPC" button;
+     no-shop NPCs get a "No shop" marker and are never dropped. */
   var dirBusy = false;
   function dirEmpty(results, title, text) {
     results.innerHTML = '<div class="nvm-npc__empty nvm-npc__empty--dir"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><div><strong>' + esc(title) + '</strong><p>' + esc(text) + '</p></div></div>';
@@ -608,10 +609,10 @@
               flag.src = FLAG_BASE + race + ".png";
               flag.setAttribute("aria-hidden", "true");
               btn.appendChild(flag);
-              btn.appendChild(document.createTextNode(raceLabel(race)));
+              btn.appendChild(document.createTextNode("Open NPC"));
             } else {
               btn.className = "nvm-npc__open-btn";
-              btn.appendChild(document.createTextNode("Open"));
+              btn.appendChild(document.createTextNode("Open NPC"));
             }
             btns.appendChild(btn);
           });
