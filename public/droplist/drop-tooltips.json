@@ -646,6 +646,33 @@
     ]
    ]
   },
+  "n-random-coupon-material-shield": {
+   "kind": "resource",
+   "name": "Random Coupon Material Shield",
+   "icon": 480,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "cycle": [
+    "n-coupon-material-shield-lv-65-ore",
+    "n-coupon-material-shield-lv-65-recipe-b",
+    "n-coupon-material-shield-lv-65-recipe-d",
+    "n-coupon-material-shield-lv-67-ore",
+    "n-coupon-material-shield-lv-67-recipe-b",
+    "n-coupon-material-shield-lv-67-recipe-c",
+    "n-coupon-material-shield-lv-67-recipe-d",
+    "n-coupon-material-shield-lv-70-ore",
+    "n-coupon-material-shield-lv-70-recipe-b",
+    "n-coupon-material-shield-lv-70-recipe-c",
+    "n-coupon-material-shield-lv-70-recipe-d"
+   ]
+  },
   "n-coupon-material-shield-lv-65-ore": {
    "kind": "resource",
    "name": "Coupon Material Shield Lv. 65 (Ore)",
@@ -667,6 +694,78 @@
     [
      "Ore materials",
      "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-65-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 65 (Recipe B)",
+   "icon": 482,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-65-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 65 (Recipe D)",
+   "icon": 487,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
     ],
     [
      " used to combine ",
@@ -718,6 +817,114 @@
     ]
    ]
   },
+  "n-coupon-material-shield-lv-67-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 67 (Recipe B)",
+   "icon": 484,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-67-recipe-c": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 67 (Recipe C)",
+   "icon": 485,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-67-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 67 (Recipe D)",
+   "icon": 489,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
   "n-coupon-material-shield-lv-70-ore": {
    "kind": "resource",
    "name": "Coupon Material Shield Lv. 70 (Ore)",
@@ -739,6 +946,114 @@
     [
      "Ore materials",
      "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-70-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 70 (Recipe B)",
+   "icon": 486,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-70-recipe-c": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 70 (Recipe C)",
+   "icon": 488,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " shield equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-shield-lv-70-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Shield Lv. 70 (Recipe D)",
+   "icon": 490,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
     ],
     [
      " used to combine ",
