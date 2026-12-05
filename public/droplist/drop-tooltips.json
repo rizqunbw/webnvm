@@ -538,6 +538,33 @@
     ]
    ]
   },
+  "n-random-coupon-material-weapon": {
+   "kind": "resource",
+   "name": "Random Coupon Material Weapon",
+   "icon": 469,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "cycle": [
+    "n-coupon-material-weapon-lv-65-ore",
+    "n-coupon-material-weapon-lv-65-recipe-b",
+    "n-coupon-material-weapon-lv-65-recipe-d",
+    "n-coupon-material-weapon-lv-67-ore",
+    "n-coupon-material-weapon-lv-67-recipe-b",
+    "n-coupon-material-weapon-lv-67-recipe-c",
+    "n-coupon-material-weapon-lv-67-recipe-d",
+    "n-coupon-material-weapon-lv-70-ore",
+    "n-coupon-material-weapon-lv-70-recipe-b",
+    "n-coupon-material-weapon-lv-70-recipe-c",
+    "n-coupon-material-weapon-lv-70-recipe-d"
+   ]
+  },
   "n-coupon-material-weapon-lv-65-ore": {
    "kind": "resource",
    "name": "Coupon Material Weapon Lv. 65 (Ore)",
@@ -559,6 +586,78 @@
     [
      "Ore materials",
      "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-65-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 65 (Recipe B)",
+   "icon": 471,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-65-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 65 (Recipe D)",
+   "icon": 476,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
     ],
     [
      " used to combine ",
@@ -610,6 +709,114 @@
     ]
    ]
   },
+  "n-coupon-material-weapon-lv-67-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 67 (Recipe B)",
+   "icon": 473,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-67-recipe-c": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 67 (Recipe C)",
+   "icon": 474,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-67-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 67 (Recipe D)",
+   "icon": 478,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
   "n-coupon-material-weapon-lv-70-ore": {
    "kind": "resource",
    "name": "Coupon Material Weapon Lv. 70 (Ore)",
@@ -631,6 +838,114 @@
     [
      "Ore materials",
      "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-70-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 70 (Recipe B)",
+   "icon": 475,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-70-recipe-c": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 70 (Recipe C)",
+   "icon": 477,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " weapon equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-weapon-lv-70-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Weapon Lv. 70 (Recipe D)",
+   "icon": 479,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
     ],
     [
      " used to combine ",
@@ -1069,6 +1384,33 @@
     ]
    ]
   },
+  "n-random-coupon-material-armor": {
+   "kind": "resource",
+   "name": "Random Coupon Material Armor",
+   "icon": 532,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "cycle": [
+    "n-coupon-material-armor-lv-65-ore",
+    "n-coupon-material-armor-lv-65-recipe-b",
+    "n-coupon-material-armor-lv-65-recipe-d",
+    "n-coupon-material-armor-lv-67-ore",
+    "n-coupon-material-armor-lv-67-recipe-b",
+    "n-coupon-material-armor-lv-67-recipe-c",
+    "n-coupon-material-armor-lv-67-recipe-d",
+    "n-coupon-material-armor-lv-70-ore",
+    "n-coupon-material-armor-lv-70-recipe-b",
+    "n-coupon-material-armor-lv-70-recipe-c",
+    "n-coupon-material-armor-lv-70-recipe-d"
+   ]
+  },
   "n-coupon-material-armor-lv-65-ore": {
    "kind": "resource",
    "name": "Coupon Material Armor Lv. 65 (Ore)",
@@ -1090,6 +1432,78 @@
     [
      "Ore materials",
      "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-65-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 65 (Recipe B)",
+   "icon": 534,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 65",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-65-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 65 (Recipe D)",
+   "icon": 539,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
     ],
     [
      " used to combine ",
@@ -1141,6 +1555,114 @@
     ]
    ]
   },
+  "n-coupon-material-armor-lv-67-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 67 (Recipe B)",
+   "icon": 536,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-67-recipe-c": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 67 (Recipe C)",
+   "icon": 537,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-67-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 67 (Recipe D)",
+   "icon": 541,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 67",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
   "n-coupon-material-armor-lv-70-ore": {
    "kind": "resource",
    "name": "Coupon Material Armor Lv. 70 (Ore)",
@@ -1162,6 +1684,114 @@
     [
      "Ore materials",
      "#66FF00"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-70-recipe-b": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 70 (Recipe B)",
+   "icon": 538,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type B Recipe",
+     "#FFFF80"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-70-recipe-c": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 70 (Recipe C)",
+   "icon": 540,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type C Recipe",
+     "#FC9D07"
+    ],
+    [
+     " used to combine ",
+     "#D1D1D1"
+    ],
+    [
+     "Lv. 70",
+     "#00BFFF"
+    ],
+    [
+     " armor equipment at the Hero NPC.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-coupon-material-armor-lv-70-recipe-d": {
+   "kind": "resource",
+   "name": "Coupon Material Armor Lv. 70 (Recipe D)",
+   "icon": 542,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Exchange this coupon for ",
+     "#D1D1D1"
+    ],
+    [
+     "Type D Recipe",
+     "#0099FF"
     ],
     [
      " used to combine ",
