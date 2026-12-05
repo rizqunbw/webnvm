@@ -24,7 +24,7 @@ var TT_ICONS = {
   };
   function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
   function iconUrl(cat,n){return ICON_BASE+cat+"/"+n+".png";}
-  var ttEl=null, ttKey=null, ttCycleKeys=null, ttCycleIdx=0, lastMX=0, lastMY=0;
+  var ttEl=null, ttKey=null, ttCycleKeys=null, ttCycleIdx=0, ttCycleAgg=null, lastMX=0, lastMY=0;
   function ttElGet(){if(ttEl)return ttEl;ttEl=document.createElement("div");ttEl.className="nvm-drop__tooltip";ttEl.hidden=true;document.body.appendChild(ttEl);return ttEl;}
   function ttRow(label,valueHtml,valueRed,iconRow){return '<div class="nvm-drop__tt-row'+(iconRow?' nvm-drop__tt-row--icon':'')+'"><span class="nvm-drop__tt-label">'+label+'</span><span class="nvm-drop__tt-value'+(valueRed?' is-red':'')+'">'+valueHtml+'</span></div>';}
   function ttHtml(key){
@@ -115,7 +115,7 @@ var TT_ICONS = {
     if(top<8)top=8;
     el.style.left=left+"px";el.style.top=top+"px";
   }
-  function ttCycleStop(){ttCycleKeys=null;ttCycleIdx=0;}
+  function ttCycleStop(){ttCycleKeys=null;ttCycleIdx=0;ttCycleAgg=null;}
   function ttRender(key){
     var html=ttHtml(key);if(!html)return false;
     var el=ttElGet();
@@ -123,44 +123,46 @@ var TT_ICONS = {
     el.style.borderColor=(TT_DATA[key]&&TT_DATA[key].titleColor)||"#0099ff";
     return true;
   }
-  var talicIdx=0,talicTimer=null;
-  function talicApply(){
-    var src=ICON_BASE+"resource/"+(21+talicIdx)+".png";
-    var imgs=document.querySelectorAll('.nvm-drop__icon[data-tt="n-all-talic"] img');
-    for(var i=0;i<imgs.length;i++){if(imgs[i].getAttribute("src")!==src)imgs[i].src=src;}
-  }
-  var runeIdx=0, bpIdx=0;
-  function cyclePos(keys){var k0=(keys&&keys[0])||"";if(k0.indexOf("n-rune-")===0)return runeIdx;if(k0.indexOf("n-battlepass-exp-potion-")===0)return bpIdx;return talicIdx;}
-  function runeApply(){
-    var src=ICON_BASE+"potion/276.png";
-    var cyc=TT_DATA&&TT_DATA["n-all-rune"]&&TT_DATA["n-all-rune"].cycle;
-    if(Array.isArray(cyc)&&cyc.length){
-      var m=TT_DATA[cyc[runeIdx%cyc.length]];
-      if(m)src=ICON_BASE+m.iconCat+"/"+m.icon+".png";
+  /* Generic cycle engine: every tooltip entry with a `cycle` array is driven
+     from DATA only — one shared 1.5s timer, one position per aggregate key
+     (cycleIdx). Adding a new cycling group needs NO loader change: just add
+     its aggregate + member entries to drop-tooltips.json and point its chips
+     at the aggregate key in droplist.html. No per-cycle globals, no icon
+     arithmetic, no name checks. */
+  var cycleTimer=null, cycleIdx={};
+  function cycleLen(agg){var d=TT_DATA&&TT_DATA[agg];return (d&&Array.isArray(d.cycle)&&d.cycle.length)||0;}
+  function cycleApply(){
+    var k,len,m,src,imgs,i;
+    for(k in TT_DATA){
+      if(!TT_DATA[k]||!Array.isArray(TT_DATA[k].cycle)||!TT_DATA[k].cycle.length)continue;
+      if(cycleIdx[k]==null)cycleIdx[k]=0;
+      len=TT_DATA[k].cycle.length;
+      m=TT_DATA[TT_DATA[k].cycle[cycleIdx[k]%len]];
+      if(!m)continue;
+      src=ICON_BASE+m.iconCat+"/"+m.icon+".png";
+      imgs=document.querySelectorAll('.nvm-drop__icon[data-tt="'+k+'"] img');
+      for(i=0;i<imgs.length;i++){if(imgs[i].getAttribute("src")!==src)imgs[i].src=src;}
     }
-    var imgs=document.querySelectorAll('.nvm-drop__icon[data-tt="n-all-rune"] img');
-    for(var i=0;i<imgs.length;i++){if(imgs[i].getAttribute("src")!==src)imgs[i].src=src;}
   }
-  function talicTick(){
-    if(!document.documentElement.contains(target)){if(talicTimer){clearInterval(talicTimer);talicTimer=null;}return;}
+  function cycleTick(){
+    if(!document.documentElement.contains(target)){if(cycleTimer){clearInterval(cycleTimer);cycleTimer=null;}return;}
     if(document.hidden)return;
-    talicIdx=(talicIdx+1)%14;
-    runeIdx=(runeIdx+1)%9;
-    bpIdx=(bpIdx+1)%10;
-    talicApply();runeApply();
+    var k,len;
+    for(k in cycleIdx){len=cycleLen(k);if(len)cycleIdx[k]=(cycleIdx[k]+1)%len;}
+    cycleApply();
     if(ttCycleKeys&&ttCycleKeys.length&&ttEl&&!ttEl.hidden){
       var el=ttEl;
       el.style.opacity="0";
       setTimeout(function(){
         if(!ttCycleKeys||!ttEl||ttEl.hidden)return;
-        ttCycleIdx=cyclePos(ttCycleKeys)%ttCycleKeys.length;
-        var k=ttCycleKeys[ttCycleIdx];
-        if(ttRender(k)){ttKey=k;ttPlace(lastMX,lastMY);}
+        ttCycleIdx=((cycleIdx[ttCycleAgg]||0)%ttCycleKeys.length);
+        var k2=ttCycleKeys[ttCycleIdx];
+        if(ttRender(k2)){ttKey=k2;ttPlace(lastMX,lastMY);}
         el.style.opacity="1";
       },180);
     }
   }
-  function talicStart(){if(talicTimer)return;talicTimer=setInterval(talicTick,1500);}
+  function cycleStart(){if(cycleTimer)return;cycleTimer=setInterval(cycleTick,1500);}
   function ttShow(key,x,y){
     ttCycleStop();
     lastMX=x;lastMY=y;
@@ -168,7 +170,9 @@ var TT_ICONS = {
     if(d&&Array.isArray(d.cycle)&&d.cycle.length){
       var keys=d.cycle.filter(function(k){return TT_DATA[k];});
       if(keys.length){
-        ttCycleKeys=keys;ttCycleIdx=cyclePos(keys)%keys.length;
+        ttCycleAgg=key;
+        if(cycleIdx[key]==null)cycleIdx[key]=0;
+        ttCycleKeys=keys;ttCycleIdx=cycleIdx[key]%keys.length;
         if(!ttRender(keys[ttCycleIdx]))return;
         ttKey=keys[ttCycleIdx];
         var el=ttElGet();el.style.opacity="1";el.hidden=false;ttPlace(x,y);
@@ -268,12 +272,12 @@ var TT_ICONS = {
       }
       root.appendChild(section);
     });
-    talicApply();runeApply();
+    cycleApply();
   }
   function bind(){var s=target.querySelector("#nvm-drop-search");if(s){s.value=state.search;s.addEventListener("input",function(){state.search=this.value;render();});}}
   function paint(files){if(!document.documentElement.contains(target))return;var style=document.getElementById(STYLE_ID);if(!style){style=document.createElement("style");style.id=STYLE_ID;document.head.appendChild(style);}if(files[1]!==lastCSS){style.textContent=files[1];lastCSS=files[1];}if(files[2]!==lastTT){try{var td=JSON.parse(files[2]||"{}");TT_DATA=td.items||{};TT_LABELS=td.labels||{};}catch(e){}lastTT=files[2];}if(files[0]!==lastHTML){target.innerHTML=files[0];lastHTML=files[0];bind();}render();}
   function latest(){var h={"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"};if(etag)h["If-None-Match"]=etag;return fetch(API,{cache:"no-store",headers:h}).then(function(r){if(r.status===304)return null;if(!r.ok)throw Error("GitHub API HTTP "+r.status);etag=r.headers.get("ETag")||etag;return r.json();});}
   function refresh(){if(busy||!document.documentElement.contains(target)||(document.hidden&&lastHTML!==null))return;busy=true;latest().then(function(c){if(!c||!c.sha||c.sha===currentCommit)return;return Promise.all([getRaw("droplist.html",c.sha),getRaw("droplist.css",c.sha),getRaw("drop-tooltips.json",c.sha).catch(function(){return "{}";})]).then(function(f){paint(f);currentCommit=c.sha;});}).catch(function(err){var now=Date.now();if(now-lastFallback<15000)return;lastFallback=now;return Promise.all(["droplist.html","droplist.css"].map(function(n){return fetch(RAW+"refs/heads/main/public/droplist/"+n+"?cb="+now,{cache:"no-store"}).then(function(r){if(!r.ok)throw Error(n+" fallback HTTP "+r.status);return r.text();});}).concat([fetch(RAW+"refs/heads/main/public/droplist/drop-tooltips.json?cb="+now,{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("drop-tooltips.json fallback HTTP "+r.status);return r.text();}).catch(function(){return "{}";})])).then(function(f){paint(f);console.warn("[NVM Drop List] Branch fallback:",err.message);});}).catch(function(err){if(lastHTML===null)target.textContent="Drop List is being prepared...";console.warn("[NVM Drop List]",err.message);}).then(function(){busy=false;});}
-  refresh();talicStart();var timer=setInterval(function(){if(!document.documentElement.contains(target)){clearInterval(timer);return;}refresh();},1000);document.addEventListener("visibilitychange",function(){if(!document.hidden)refresh();});window.addEventListener("focus",refresh);
+  refresh();cycleStart();var timer=setInterval(function(){if(!document.documentElement.contains(target)){clearInterval(timer);return;}refresh();},1000);document.addEventListener("visibilitychange",function(){if(!document.hidden)refresh();});window.addEventListener("focus",refresh);
 })();
 </script>
