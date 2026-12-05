@@ -222,6 +222,32 @@
     ]
    ]
   },
+  "n-battlepass-exp-potion": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "cycle": [
+    "n-battlepass-exp-potion-10",
+    "n-battlepass-exp-potion-20",
+    "n-battlepass-exp-potion-30",
+    "n-battlepass-exp-potion-40",
+    "n-battlepass-exp-potion-50",
+    "n-battlepass-exp-potion-60",
+    "n-battlepass-exp-potion-70",
+    "n-battlepass-exp-potion-80",
+    "n-battlepass-exp-potion-90",
+    "n-battlepass-exp-potion-1-level"
+   ]
+  },
   "n-battlepass-exp-potion-10": {
    "kind": "potion",
    "name": "Battlepass EXP Potion+10",
@@ -334,6 +360,180 @@
    "desc": [
     [
      "Battlepass EXP Potion+40.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-50": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+50",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+50.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-60": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+60",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+60.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-70": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+70",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+70.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-80": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+80",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+80.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-90": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+90",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+90.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-battlepass-exp-potion-1-level": {
+   "kind": "potion",
+   "name": "Battlepass EXP Potion+1 Level",
+   "icon": 562,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "0.0secs",
+   "useStatus": "Always",
+   "action": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Battlepass EXP Potion+1 Level.",
      "#D1D1D1"
     ]
    ]
