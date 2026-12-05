@@ -4461,6 +4461,295 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "n-bellato-hq": {
+   "kind": "resource",
+   "name": "Bellato HQ",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Area occupied by the Bellato Federation.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cora-hq": {
+   "kind": "resource",
+   "name": "Cora HQ",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Area occupied by the Cora Alliance.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-accretia-hq": {
+   "kind": "resource",
+   "name": "Accretia HQ",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Area occupied by the Accretia Empire.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-solus-settlement": {
+   "kind": "resource",
+   "name": "Solus Settlement",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continant Map: Solus Settlement.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-anacaade-settlement": {
+   "kind": "resource",
+   "name": "Anacaade Settlement",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Annacade Settlement.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-haram-stockade": {
+   "kind": "resource",
+   "name": "Haram Stockade",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Haram Stockade.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-numerus-stockade": {
+   "kind": "resource",
+   "name": "Numerus Stockade",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Numerus Stockade.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-armory-213": {
+   "kind": "resource",
+   "name": "Armory-213",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Armory 213.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-armory-117": {
+   "kind": "resource",
+   "name": "Armory-117",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Armory 117",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-crag-mine-field": {
+   "kind": "resource",
+   "name": "Crag Mine Field",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Asu Continent Map: Crag Field",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-ether-platform": {
+   "kind": "resource",
+   "name": "Ether Platform",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Ether Platform map.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-sette-desert": {
+   "kind": "resource",
+   "name": "Sette Desert",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Sette Desert map.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-caldron-volcanic-zone": {
+   "kind": "resource",
+   "name": "Caldron Volcanic Zone",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Volcanic Cauldrom map.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-all-maps": {
+   "kind": "resource",
+   "name": "All Maps",
+   "icon": 1,
+   "iconCat": "map",
+   "titleColor": "#C8D9FF",
+   "type": "Map",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "cycle": [
+    "n-bellato-hq",
+    "n-cora-hq",
+    "n-accretia-hq",
+    "n-solus-settlement",
+    "n-anacaade-settlement",
+    "n-haram-stockade",
+    "n-numerus-stockade",
+    "n-armory-213",
+    "n-armory-117",
+    "n-crag-mine-field",
+    "n-ether-platform",
+    "n-sette-desert",
+    "n-caldron-volcanic-zone"
+   ]
   }
  }
 }
