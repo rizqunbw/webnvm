@@ -3497,6 +3497,950 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "n-black-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Black ExcelSiar Piece",
+   "icon": 52,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Black Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-red-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Red ExcelSiar Piece",
+   "icon": 53,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Red Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-blue-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Blue ExcelSiar Piece",
+   "icon": 54,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Blue Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-green-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Green ExcelSiar Piece",
+   "icon": 55,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Green Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-yellow-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Yellow ExcelSiar Piece",
+   "icon": 56,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Yellow Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-purple-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Purple ExcelSiar Piece",
+   "icon": 57,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Purple Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-white-excelsiar-piece": {
+   "kind": "resource",
+   "name": "White ExcelSiar Piece",
+   "icon": 58,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Silver Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-brown-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Brown ExcelSiar Piece",
+   "icon": 59,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Brown Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-olive-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Olive ExcelSiar Piece",
+   "icon": 60,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Gold Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-navy-excelsiar-piece": {
+   "kind": "resource",
+   "name": "Navy ExcelSiar Piece",
+   "icon": 61,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Navy Excelsior piece with mysterious power.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-all-excelsiar-piece": {
+   "kind": "resource",
+   "name": "All Excelsiar Piece",
+   "icon": 52,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "cycle": [
+    "n-black-excelsiar-piece",
+    "n-red-excelsiar-piece",
+    "n-blue-excelsiar-piece",
+    "n-green-excelsiar-piece",
+    "n-yellow-excelsiar-piece",
+    "n-purple-excelsiar-piece",
+    "n-white-excelsiar-piece",
+    "n-brown-excelsiar-piece",
+    "n-olive-excelsiar-piece",
+    "n-navy-excelsiar-piece"
+   ]
+  },
+  "n-black-excelsiar-a": {
+   "kind": "resource",
+   "name": "Black ExcelSiar A",
+   "icon": 29,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Black Excelsior(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-red-excelsiar-a": {
+   "kind": "resource",
+   "name": "Red ExcelSiar A",
+   "icon": 32,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Red ExcelSiar(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-blue-excelsiar-a": {
+   "kind": "resource",
+   "name": "Blue ExcelSiar A",
+   "icon": 35,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Blue Excelsior(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-green-excelsiar-a": {
+   "kind": "resource",
+   "name": "Green ExcelSiar A",
+   "icon": 38,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Green Excelsior(1).",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-yellow-excelsiar-a": {
+   "kind": "resource",
+   "name": "Yellow ExcelSiar A",
+   "icon": 41,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Yellow Excelsior(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-purple-excelsiar-a": {
+   "kind": "resource",
+   "name": "Purple ExcelSiar A",
+   "icon": 44,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Purple Excelsior(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-white-excelsiar-a": {
+   "kind": "resource",
+   "name": "White ExcelSiar A",
+   "icon": 47,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "White Excelsior(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-brown-excelsiar-a": {
+   "kind": "resource",
+   "name": "Brown ExcelSiar A",
+   "icon": 50,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Brown Excelsior(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-olive-excelsiar-a": {
+   "kind": "resource",
+   "name": "Olive ExcelSiar A",
+   "icon": 53,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Olive Excelsior(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-navy-excelsiar-a": {
+   "kind": "resource",
+   "name": "Navy ExcelSiar A",
+   "icon": 56,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Navy Excelsior(1)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-excelsiar-a": {
+   "kind": "resource",
+   "name": "Excelsiar A",
+   "icon": 29,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "cycle": [
+    "n-black-excelsiar-a",
+    "n-red-excelsiar-a",
+    "n-blue-excelsiar-a",
+    "n-green-excelsiar-a",
+    "n-yellow-excelsiar-a",
+    "n-purple-excelsiar-a",
+    "n-white-excelsiar-a",
+    "n-brown-excelsiar-a",
+    "n-olive-excelsiar-a",
+    "n-navy-excelsiar-a"
+   ]
+  },
+  "n-black-excelsiar-b": {
+   "kind": "resource",
+   "name": "Black ExcelSiar B",
+   "icon": 30,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Black Excelsior(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-red-excelsiar-b": {
+   "kind": "resource",
+   "name": "Red ExcelSiar B",
+   "icon": 33,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Red ExcelSiar(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-blue-excelsiar-b": {
+   "kind": "resource",
+   "name": "Blue ExcelSiar B",
+   "icon": 36,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Blue Excelsior(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-green-excelsiar-b": {
+   "kind": "resource",
+   "name": "Green ExcelSiar B",
+   "icon": 39,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Green Excelsior(2).",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-yellow-excelsiar-b": {
+   "kind": "resource",
+   "name": "Yellow ExcelSiar B",
+   "icon": 42,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Yellow Excelsior(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-purple-excelsiar-b": {
+   "kind": "resource",
+   "name": "Purple ExcelSiar B",
+   "icon": 45,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Purple Excelsior(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-white-excelsiar-b": {
+   "kind": "resource",
+   "name": "White ExcelSiar B",
+   "icon": 48,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "White Excelsior(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-brown-excelsiar-b": {
+   "kind": "resource",
+   "name": "Brown ExcelSiar B",
+   "icon": 51,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Brown Excelsior(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-olive-excelsiar-b": {
+   "kind": "resource",
+   "name": "Olive ExcelSiar B",
+   "icon": 54,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Olive Excelsior(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-navy-excelsiar-b": {
+   "kind": "resource",
+   "name": "Navy ExcelSiar B",
+   "icon": 57,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Navy Excelsior(2)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-excelsiar-b": {
+   "kind": "resource",
+   "name": "Excelsiar B",
+   "icon": 30,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "cycle": [
+    "n-black-excelsiar-b",
+    "n-red-excelsiar-b",
+    "n-blue-excelsiar-b",
+    "n-green-excelsiar-b",
+    "n-yellow-excelsiar-b",
+    "n-purple-excelsiar-b",
+    "n-white-excelsiar-b",
+    "n-brown-excelsiar-b",
+    "n-olive-excelsiar-b",
+    "n-navy-excelsiar-b"
+   ]
+  },
+  "n-black-excelsiar-c": {
+   "kind": "resource",
+   "name": "Black ExcelSiar C",
+   "icon": 31,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Black Excelsior(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-red-excelsiar-c": {
+   "kind": "resource",
+   "name": "Red ExcelSiar C",
+   "icon": 34,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Red ExcelSiar(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-blue-excelsiar-c": {
+   "kind": "resource",
+   "name": "Blue ExcelSiar C",
+   "icon": 37,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Blue Excelsior(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-green-excelsiar-c": {
+   "kind": "resource",
+   "name": "Green ExcelSiar C",
+   "icon": 40,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Green Excelsior(3).",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-yellow-excelsiar-c": {
+   "kind": "resource",
+   "name": "Yellow ExcelSiar C",
+   "icon": 43,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Yellow Excelsior(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-purple-excelsiar-c": {
+   "kind": "resource",
+   "name": "Purple ExcelSiar C",
+   "icon": 46,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Purple Excelsior(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-white-excelsiar-c": {
+   "kind": "resource",
+   "name": "White ExcelSiar C",
+   "icon": 49,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "White Excelsior(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-brown-excelsiar-c": {
+   "kind": "resource",
+   "name": "Brown ExcelSiar C",
+   "icon": 52,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Brown Excelsior(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-olive-excelsiar-c": {
+   "kind": "resource",
+   "name": "Olive ExcelSiar C",
+   "icon": 55,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Olive Excelsior(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-navy-excelsiar-c": {
+   "kind": "resource",
+   "name": "Navy ExcelSiar C",
+   "icon": 58,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Navy Excelsior(3)",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-excelsiar-c": {
+   "kind": "resource",
+   "name": "Excelsiar C",
+   "icon": 31,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "cycle": [
+    "n-black-excelsiar-c",
+    "n-red-excelsiar-c",
+    "n-blue-excelsiar-c",
+    "n-green-excelsiar-c",
+    "n-yellow-excelsiar-c",
+    "n-purple-excelsiar-c",
+    "n-white-excelsiar-c",
+    "n-brown-excelsiar-c",
+    "n-olive-excelsiar-c",
+    "n-navy-excelsiar-c"
+   ]
+  },
+  "n-gold-pig-statue": {
+   "kind": "resource",
+   "name": "Gold Pig Statue",
+   "icon": 1012,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Gold pig statue with 99.9% gold of degree of purity from Craig Mine. can be sold to vendor at expensive price",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-silver-pig-statue": {
+   "kind": "resource",
+   "name": "Silver Pig Statue",
+   "icon": 1013,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Silver pig statue with 99.9% silver of degree of purity from Craig Mine. can be sold to vendor at expensive price",
+     "#D1D1D1"
+    ]
+   ]
   }
  }
 }
