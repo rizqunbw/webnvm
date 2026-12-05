@@ -692,6 +692,293 @@
     "n-talic-restoration"
    ]
   },
+  "n-all-rune": {
+   "kind": "potion",
+   "name": "All Rune",
+   "icon": 276,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Potion",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "cycle": [
+    "n-rune-exile",
+    "n-rune-destruction",
+    "n-rune-oblivion",
+    "n-rune-restraint",
+    "n-rune-darkness",
+    "n-rune-convert",
+    "n-rune-swift",
+    "n-rune-escape",
+    "n-rune-defense"
+   ]
+  },
+  "n-rune-exile": {
+   "kind": "potion",
+   "name": "Exile Rune",
+   "icon": 276,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Another Race"
+   ],
+   "castDelay": "10 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Momentarily deport the target from present demention. Restricted to use Rune item for 10minutes. Potion effect will disappear when the Rune item is used.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-rune-destruction": {
+   "kind": "potion",
+   "name": "Destruction Rune",
+   "icon": 274,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "FP",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "5 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Burn all your hatred to meet ruin with the enemy. Restrict to use Rune item for 30 minutes. Potion effect is disappeared for using Rune item.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-rune-oblivion": {
+   "kind": "potion",
+   "name": "Oblivion Rune",
+   "icon": 280,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Another Race"
+   ],
+   "castDelay": "5 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Lowering the enemy's thinking power to obstruct to use force. Restrict to use Rune item for 5 minutes. Potion effect is disappeared for using Rune item.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-rune-restraint": {
+   "kind": "potion",
+   "name": "Restraint Rune",
+   "icon": 279,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Another Race"
+   ],
+   "castDelay": "5 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Blunt the enemy's movement to obstruct to use skills. Restrict to use Rune item for 5 minutes. Potion effect is disappeared for using Rune item.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-rune-darkness": {
+   "kind": "potion",
+   "name": "Darkness Rune",
+   "icon": 273,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Another Race"
+   ],
+   "castDelay": "10 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Dazzle the enemy to see nothing. Restrict to use Rune item for 10 minutes. Potion effect is disappeared for using Rune item.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-rune-convert": {
+   "kind": "potion",
+   "name": "Convert Rune",
+   "icon": 278,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Another Race"
+   ],
+   "castDelay": "5 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Take vitality away from the enemy. Restrict to use Rune item for 20 minutes. Potion effect is disappeared for using Rune item.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-rune-swift": {
+   "kind": "potion",
+   "name": "Swift Rune",
+   "icon": 277,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "FP",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "5 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Temporalily divide your body from the present material world to move fastely. Restrict to use Rune item for 10 minutes. Potion effect is disappeared for using Rune item.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-rune-escape": {
+   "kind": "potion",
+   "name": "Escape Rune",
+   "icon": 281,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "FP",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self"
+   ],
+   "castDelay": "30 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Escape from all present danger to the safe place. Restrict to use Rune item for 30 minutes. Potion effect is disappeared for using Rune item.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-rune-defense": {
+   "kind": "potion",
+   "name": "Defense Rune",
+   "icon": 275,
+   "iconCat": "potion",
+   "titleColor": "#C8D9FF",
+   "type": "Adrenaline",
+   "level": null,
+   "levelRed": false,
+   "race": "All races",
+   "target": [
+    "Self",
+    "Character of my race"
+   ],
+   "castDelay": "5 minutes 0.0secs",
+   "useStatus": "Always",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "rental": null,
+   "desc": [
+    [
+     "Protect you and your forces from attack of present dimension. Restrict to use Rune item for 5 minutes. Potion effect is disappeared for using Rune item.",
+     "#D1D1D1"
+    ]
+   ]
+  },
   "n-talic-keen": {
    "kind": "resource",
    "name": "Keen Talic",
