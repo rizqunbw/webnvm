@@ -2683,6 +2683,946 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "n-pitboss-card-rook-snatcher-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Rook Snatcher - Accretia]",
+   "icon": 241,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-splinter-rex-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Splinter Rex - Bellato]",
+   "icon": 242,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-splinter-rex-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Splinter Rex - Cora]",
+   "icon": 242,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-frenzy-ratmoth-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Frenzy Ratmoth - Accretia]",
+   "icon": 243,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-frenzy-ratmoth-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Frenzy Ratmoth - Bellato]",
+   "icon": 243,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-frenzy-ratmoth-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Frenzy Ratmoth - Cora]",
+   "icon": 243,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-vice-block-lunker-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Vice Block Lunker - Accretia]",
+   "icon": 244,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-war-beast-kin-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [War Beast Kin - Bellato]",
+   "icon": 245,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-war-beast-kin-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [War Beast Kin - Cora]",
+   "icon": 245,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-argol-drone-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Argol Drone - Accretia]",
+   "icon": 246,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-argol-drone-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Argol Drone - Bellato]",
+   "icon": 246,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-prick-viper-niper-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Prick Viper Niper - Cora]",
+   "icon": 247,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% Vamp to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-gaf-male-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Gaf Male - Accretia]",
+   "icon": 248,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6.00 Crit to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-gaf-male-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Gaf Male - Bellato]",
+   "icon": 248,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6.00 Crit to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-rex-cannibal-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Rex Cannibal - Bellato]",
+   "icon": 249,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-rex-cannibal-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Rex Cannibal - Cora]",
+   "icon": 249,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-lizard-khan-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Lizard Khan - Accretia]",
+   "icon": 250,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-argol-wasp-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Argol Wasp - Accretia]",
+   "icon": 251,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-argol-wasp-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Argol Wasp - Bellato]",
+   "icon": 251,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent -2% Duration Debuff to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-tweezer-rex-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Tweezer Rex - Cora]",
+   "icon": 252,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent -2% Duration Debuff to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-great-lava-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Great Lava - Cora]",
+   "icon": 253,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent -2% Duration Debuff to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-blood-king-tweezer-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Blood King Tweezer - Bellato]",
+   "icon": 254,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent -2% Duration Debuff to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-blood-king-tweezer-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Blood King Tweezer - Cora]",
+   "icon": 254,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent -2% Duration Debuff to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-king-crook-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [King Crook - Accretia]",
+   "icon": 255,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +1% Protect Chance to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-rash-viper-ruder-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Rash Viper Ruder - Cora]",
+   "icon": 256,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +1% Protect Chance to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-blood-queen-crook-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Blood Queen Crook - Accretia]",
+   "icon": 257,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +1% Protect Chance to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-pierce-grumble-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Pierce Grumble - Bellato]",
+   "icon": 258,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +1% Protect Chance to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-heavy-meat-clod-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Heavy Meat Clod - Bellato]",
+   "icon": 259,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +1% Protect Chance to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-heavy-anabola-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Heavy Anabola - Cora]",
+   "icon": 260,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% HP to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-brutal-rex-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Brutal Rex - Accretia]",
+   "icon": 261,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% HP to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-brutal-rex-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Brutal Rex - Bellato]",
+   "icon": 261,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% HP to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-brutal-rex-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Brutal Rex - Cora]",
+   "icon": 261,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% HP to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-blood-viper-rex-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Blood Viper Rex - Cora]",
+   "icon": 262,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +2% HP to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-blood-crawler-rex-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Blood Crawler Rex - Bellato]",
+   "icon": 263,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +10 Accuracy to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-fierce-snatcher-rex-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Fierce Snatcher Rex - Accretia]",
+   "icon": 264,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +10 Accuracy to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-brath-accretia": {
+   "kind": "resource",
+   "name": "Pitboss Card [Brath - Accretia]",
+   "icon": 265,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +3% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-brath-bellato": {
+   "kind": "resource",
+   "name": "Pitboss Card [Brath - Bellato]",
+   "icon": 265,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +3% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-brath-cora": {
+   "kind": "resource",
+   "name": "Pitboss Card [Brath - Cora]",
+   "icon": 265,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +3% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-1-goal-card": {
+   "kind": "resource",
+   "name": "CW 1 Goal Card",
+   "icon": 313,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +3% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-1-death-card": {
+   "kind": "resource",
+   "name": "CW 1 Death Card",
+   "icon": 314,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +3% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-1-killer-card": {
+   "kind": "resource",
+   "name": "CW 1 Killer Card",
+   "icon": 315,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +3% Max HP to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-2-goal-card": {
+   "kind": "resource",
+   "name": "CW 2 Goal Card",
+   "icon": 316,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +5% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-2-death-card": {
+   "kind": "resource",
+   "name": "CW 2 Death Card",
+   "icon": 317,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +5% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-2-killer-card": {
+   "kind": "resource",
+   "name": "CW 2 Killer Card",
+   "icon": 318,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +5% Max HP to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-3-goal-card": {
+   "kind": "resource",
+   "name": "CW 3 Goal Card",
+   "icon": 319,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +7% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-3-death-card": {
+   "kind": "resource",
+   "name": "CW 3 Death Card",
+   "icon": 320,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +7% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-cw-3-killer-card": {
+   "kind": "resource",
+   "name": "CW 3 Killer Card",
+   "icon": 321,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Chip War Card to complete codex and will get permanent +7% Max HP to your character.",
+     "#D1D1D1"
+    ]
+   ]
   }
  }
 }
