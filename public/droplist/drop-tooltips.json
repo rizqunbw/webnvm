@@ -2403,6 +2403,286 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "n-pitboss-card-belphegor": {
+   "kind": "resource",
+   "name": "Pitboss Card [Belphegor]",
+   "icon": 266,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6.00 Crit to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-caliana-princess": {
+   "kind": "resource",
+   "name": "Pitboss Card [Caliana Princess]",
+   "icon": 267,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +5% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-rock-jaw": {
+   "kind": "resource",
+   "name": "Pitboss Card [Rock Jaw]",
+   "icon": 268,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6.00 Crit to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-taraven": {
+   "kind": "resource",
+   "name": "Pitboss Card [Taraven]",
+   "icon": 269,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6.00 Crit to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-blink": {
+   "kind": "resource",
+   "name": "Pitboss Card [Blink]",
+   "icon": 270,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6.00 Crit to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-caliana-queen": {
+   "kind": "resource",
+   "name": "Pitboss Card [Caliana Queen]",
+   "icon": 271,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +10% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-soul-sinder": {
+   "kind": "resource",
+   "name": "Pitboss Card [Soul Sinder]",
+   "icon": 272,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +6.00 Crit to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-dagon": {
+   "kind": "resource",
+   "name": "Pitboss Card [Dagon]",
+   "icon": 273,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +5% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-dagan": {
+   "kind": "resource",
+   "name": "Pitboss Card [Dagan]",
+   "icon": 274,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +5% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-dagnue": {
+   "kind": "resource",
+   "name": "Pitboss Card [Dagnue]",
+   "icon": 275,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +5% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-flame-draco": {
+   "kind": "resource",
+   "name": "Pitboss Card [Flame Draco]",
+   "icon": 276,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +5% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-ring-leader-blood-axe": {
+   "kind": "resource",
+   "name": "Pitboss Card [Ring Leader Blood Axe]",
+   "icon": 277,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +5% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-pitboss-card-strayer": {
+   "kind": "resource",
+   "name": "Pitboss Card [Strayer]",
+   "icon": 253,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Pitboss Card to complete codex and will get permanent +10% Defense to your character.",
+     "#D1D1D1"
+    ]
+   ]
+  },
+  "n-holystone-keeper-card": {
+   "kind": "resource",
+   "name": "Holystone Keeper Card",
+   "icon": 329,
+   "iconCat": "resource",
+   "titleColor": "#C8D9FF",
+   "type": "Resource",
+   "action": [
+    false,
+    true,
+    false,
+    false
+   ],
+   "desc": [
+    [
+     "Collect 6 pcs of this Holystone Keeper Card to complete codex and will get permanent +15% Attack to your character.",
+     "#D1D1D1"
+    ]
+   ]
   }
  }
 }
