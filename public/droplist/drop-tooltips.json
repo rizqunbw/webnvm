@@ -4441,6 +4441,26 @@
      "#D1D1D1"
     ]
    ]
+  },
+  "n-diamond-necklace-of-kalliana-queen": {
+   "kind": "resource",
+   "name": "Diamond Necklace of Kalliana Queen",
+   "icon": 1011,
+   "iconCat": "booty",
+   "titleColor": "#C8D9FF",
+   "type": "Booty",
+   "action": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "desc": [
+    [
+     "Diamond accessary of Caliana Queen. Can't wear but can be sold to every vendor at the expensive price.",
+     "#D1D1D1"
+    ]
+   ]
   }
  }
 }
