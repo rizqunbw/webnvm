@@ -20,6 +20,50 @@
   var stickyBar = root.querySelector(".nvm-donate__stickybar");
   if (stickyBar) document.body.appendChild(stickyBar);
 
+  // Offer popup (owner 2026-12-13): "DON'T MISS THE OFFER!" Golden
+  // Battlepass discount card, shown ~500ms after the page loads, every
+  // load (same precedent as the site Discord popup). Moved to <body>
+  // for the same transformed-wrapper reason as the sticky bar; styled
+  // by the top-level body > .nvm-donate__popup rules. Closes via the
+  // X, the overlay, Escape, or the "Not yet, I want to see the donate
+  // list" link under the DONATE NOW button (which goes to the owner's
+  // Discord). Any popup moved by an earlier run is removed first.
+  var oldPopup = document.querySelector("body > .nvm-donate__popup");
+  if (oldPopup) oldPopup.remove();
+  var popup = root.querySelector(".nvm-donate__popup");
+  if (popup) {
+    document.body.appendChild(popup);
+    var closePopup = function () {
+      popup.classList.remove("is-open");
+      window.setTimeout(function () { popup.hidden = true; }, 360);
+      document.removeEventListener("keydown", onPopupKey);
+    };
+    var onPopupKey = function (event) {
+      if (event.key === "Escape") closePopup();
+    };
+    popup.addEventListener("click", function (event) {
+      // Overlay click (the card itself stops here via closest check),
+      // the X, and the dismiss link all close the popup.
+      if (event.target === popup ||
+          event.target.closest(".nvm-donate__popup-close") ||
+          event.target.closest(".nvm-donate__popup-dismiss")) {
+        closePopup();
+      }
+    });
+    window.setTimeout(function () {
+      popup.hidden = false;
+      // Next frame so the fade/scale transition actually runs; the
+      // timeout fallback covers browsers that throttle rAF (the class
+      // add is idempotent either way).
+      var reveal = function () { popup.classList.add("is-open"); };
+      window.requestAnimationFrame(function () {
+        window.requestAnimationFrame(reveal);
+      });
+      window.setTimeout(reveal, 60);
+      document.addEventListener("keydown", onPopupKey);
+    }, 500);
+  }
+
   // Internal rates, set on the section in donatelist.html.
   // $1 = Rp15,000 and ₱1 = Rp250: deliberately below the market rate
   // (about $1 = Rp18,275 and ₱1 = Rp286 on 17 Nov 2026) so the amount

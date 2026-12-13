@@ -257,3 +257,143 @@ body > .nvm-donate__stickybar{display:none}
   .nvm-donate__tooltip .nvm-donate__tt-row{grid-template-columns:118px 1fr}
   .nvm-donate__tooltip .nvm-donate__tt-label,.nvm-donate__tooltip .nvm-donate__tt-value{white-space:normal}
 }
+
+/* ---------- PREMIUM redesign + offer popup (owner 2026-12-13) ----------
+   Owner: "bikin bener-bener premium" + a DON'T MISS THE OFFER popup on
+   page load. CSS-led override block: deep navy + lavish gold, glowing
+   hero, shine sweeps, gold-gradient buttons. Structure, prices, class
+   hooks and data attributes are untouched — every rule below only
+   restyles what is already there (same selectors, later in the file).
+   The popup markup lives in donatelist.html; donatelist.js moves it to
+   <body> and shows it ~500ms after load (fixed positioning inside the
+   transformed CKEditor wrapper breaks — same reason as the sticky
+   bar), so its styles are top-level `body > .nvm-donate__popup` rules
+   with colours written out. With JS off the popup stays hidden. */
+#nvm-donatelist{--nvm-bg:#0a1424;--nvm-line:#2c3e57;--nvm-gold:#f2c56b;--nvm-gold-2:#ffe1a1;--nvm-gold-deep:#d9a441;padding:14px;border:1px solid rgba(242,197,107,.35);border-radius:14px;background:radial-gradient(560px 260px at 88% -6%,rgba(242,197,107,.16),transparent 65%),radial-gradient(520px 300px at -6% 22%,rgba(105,228,242,.13),transparent 65%),radial-gradient(700px 420px at 50% 115%,rgba(242,197,107,.10),transparent 65%),linear-gradient(165deg,#0d1a2e,#081120 55%,#0a1626);box-shadow:0 24px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,225,161,.14)}
+#nvm-donatelist .nvm-donate__hero{padding:22px;border:1px solid rgba(242,197,107,.5);border-left:3px solid var(--nvm-gold);border-radius:12px;background:linear-gradient(120deg,rgba(242,197,107,.16),rgba(13,26,46,.96) 48%,rgba(105,228,242,.10));box-shadow:0 0 0 1px rgba(242,197,107,.10),0 18px 44px rgba(0,0,0,.5),0 0 42px rgba(242,197,107,.10)}
+#nvm-donatelist .nvm-donate__hero::after{content:"";position:absolute;top:0;bottom:0;width:38%;left:-45%;background:linear-gradient(105deg,transparent,rgba(255,225,161,.13),transparent);transform:skewX(-18deg);animation:nvm-donate-shine 5.5s ease-in-out infinite;pointer-events:none}
+@keyframes nvm-donate-shine{0%,55%{left:-45%}85%,100%{left:115%}}
+#nvm-donatelist .nvm-donate__eyebrow{color:var(--nvm-gold-2);letter-spacing:.14em}
+#nvm-donatelist .nvm-donate__live-dot{background:var(--nvm-gold);box-shadow:0 0 0 0 rgba(242,197,107,.6)}
+#nvm-donatelist .nvm-donate__title{font-size:clamp(34px,5.2vw,48px);font-weight:800;background:linear-gradient(180deg,#fff8e6 8%,#ffe1a1 42%,#f2c56b 62%,#b97f26 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 3px 14px rgba(242,197,107,.35))}
+#nvm-donatelist .nvm-donate__title span{background:linear-gradient(180deg,#eafcff 8%,#69e4f2 55%,#1d7f96 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+#nvm-donatelist .nvm-donate__accent-line{width:84px;height:4px;background:linear-gradient(90deg,var(--nvm-gold),var(--nvm-cyan),transparent);box-shadow:0 0 12px rgba(242,197,107,.55)}
+#nvm-donatelist .nvm-donate__subtitle{color:#c9d6e4;font-size:15px}
+#nvm-donatelist .nvm-donate__stats li{border-color:rgba(242,197,107,.4);background:linear-gradient(160deg,rgba(242,197,107,.14),rgba(21,36,52,.92));box-shadow:inset 0 1px 0 rgba(255,225,161,.18)}
+#nvm-donatelist .nvm-donate__stats li:hover{border-color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__stats strong{color:var(--nvm-gold-2);font-size:16px}
+#nvm-donatelist .nvm-donate__hero-mark{flex-basis:92px;width:92px;height:92px;filter:drop-shadow(0 0 20px rgba(242,197,107,.4))}
+#nvm-donatelist .nvm-donate__orbit-core{inset:23px;border-color:rgba(242,197,107,.65);background:radial-gradient(circle at 35% 30%,#4a3812,#141d2e 72%);color:var(--nvm-gold);font-size:22px;box-shadow:inset 0 0 18px rgba(242,197,107,.35)}
+#nvm-donatelist .nvm-donate__orbit-ring{inset:10px;border-color:rgba(242,197,107,.5);animation:nvm-donate-orbit-spin 26s linear infinite}
+#nvm-donatelist .nvm-donate__orbit-ring--2{inset:0;border-color:rgba(105,228,242,.3);animation:nvm-donate-orbit-spin 40s linear infinite reverse}
+@keyframes nvm-donate-orbit-spin{to{transform:rotate(360deg)}}
+#nvm-donatelist .nvm-donate__panel{margin-top:14px;padding:16px;border:1px solid rgba(242,197,107,.28);border-radius:12px;background:linear-gradient(165deg,rgba(24,40,62,.92),rgba(10,20,36,.96));box-shadow:0 14px 36px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,225,161,.10)}
+#nvm-donatelist .nvm-donate__panel-head h3,#nvm-donatelist .nvm-donate__section-head h3{color:#fff;font-size:20px;font-weight:750;letter-spacing:.01em}
+#nvm-donatelist .nvm-donate__panel-head h3 i,#nvm-donatelist .nvm-donate__section-head h3 i{color:var(--nvm-gold);text-shadow:0 0 12px rgba(242,197,107,.6)}
+#nvm-donatelist .nvm-donate__tag{border-color:transparent;background:linear-gradient(135deg,#ffe1a1,#f2c56b 55%,#d9a441);color:#241a05;font-weight:800;box-shadow:0 3px 12px rgba(242,197,107,.4)}
+#nvm-donatelist .nvm-donate__howto-num{border-color:transparent;background:linear-gradient(135deg,#ffe1a1,#d9a441);color:#241a05;font-weight:800;box-shadow:0 3px 10px rgba(242,197,107,.45)}
+#nvm-donatelist .nvm-donate__howto-ic{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__topup-btn{padding:13px 20px;border:1px solid rgba(255,225,161,.8);border-radius:10px;background:linear-gradient(135deg,#ffe9bd,#f2c56b 52%,#d9a441);color:#241a05;font-weight:800;box-shadow:0 10px 26px rgba(242,197,107,.35),inset 0 1px 0 rgba(255,255,255,.65);transition:transform .18s ease,box-shadow .18s ease}
+#nvm-donatelist .nvm-donate__topup-btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(242,197,107,.5),inset 0 1px 0 rgba(255,255,255,.65)}
+#nvm-donatelist .nvm-donate__topup-btn--intl{border-color:rgba(168,178,255,.75);background:linear-gradient(135deg,#7c8aff,#5865f2 55%,#3d47c9);color:#fff;box-shadow:0 10px 26px rgba(88,101,242,.4),inset 0 1px 0 rgba(255,255,255,.35)}
+#nvm-donatelist .nvm-donate__topup-btn--intl:hover{box-shadow:0 16px 34px rgba(88,101,242,.55),inset 0 1px 0 rgba(255,255,255,.35)}
+#nvm-donatelist .nvm-donate__topup-btn--intl i{color:#fff}
+/* Golden Battlepass — the hero product, most premium panel on the page. */
+#nvm-donatelist .nvm-donate__bp{overflow:hidden;border:1px solid rgba(242,197,107,.75);background:radial-gradient(480px 220px at 90% -10%,rgba(242,197,107,.28),transparent 65%),linear-gradient(125deg,rgba(242,197,107,.20),rgba(24,38,60,.97) 52%,rgba(10,20,36,.97));box-shadow:0 0 0 1px rgba(242,197,107,.16),0 22px 52px rgba(0,0,0,.55),0 0 54px rgba(242,197,107,.16)}
+#nvm-donatelist .nvm-donate__bp::before{height:4px;background:linear-gradient(90deg,transparent,#d9a441 18%,#ffe9bd 50%,#d9a441 82%,transparent)}
+#nvm-donatelist .nvm-donate__bp::after{content:"";position:absolute;top:0;bottom:0;width:22%;left:-40%;background:linear-gradient(105deg,transparent,rgba(255,225,161,.07),transparent);transform:skewX(-18deg);animation:nvm-donate-shine 6.5s ease-in-out infinite;pointer-events:none}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__panel-head h3{font-size:23px;background:linear-gradient(180deg,#fff8e6,#ffe1a1 55%,#d9a441);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 10px rgba(242,197,107,.4))}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__panel-head h3 i{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__bp-promo{padding:13px 16px;border:1px solid rgba(242,197,107,.65);border-radius:10px;background:linear-gradient(120deg,rgba(242,197,107,.26),rgba(242,197,107,.08));font-size:16px;box-shadow:inset 0 1px 0 rgba(255,225,161,.3),0 8px 22px rgba(0,0,0,.35)}
+#nvm-donatelist .nvm-donate__bp-promo strong{color:var(--nvm-gold-2);font-size:19px;text-shadow:0 0 14px rgba(242,197,107,.55)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier{border-color:rgba(242,197,107,.45);background:linear-gradient(160deg,rgba(242,197,107,.10),rgba(16,28,45,.95))}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier--featured{border-color:var(--nvm-gold);background:linear-gradient(120deg,rgba(242,197,107,.30),rgba(24,38,60,.96) 70%);box-shadow:0 0 26px rgba(242,197,107,.28),inset 0 1px 0 rgba(255,225,161,.35)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__tier-price strong{color:var(--nvm-gold-2)}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__row-buy-btn{border-color:rgba(255,225,161,.7);background:linear-gradient(135deg,rgba(255,225,161,.28),rgba(217,164,65,.22));color:#ffe9bd;font-weight:750}
+#nvm-donatelist .nvm-donate__bp .nvm-donate__row-buy-btn:hover{background:linear-gradient(135deg,#ffe9bd,#d9a441);color:#241a05;box-shadow:0 6px 18px rgba(242,197,107,.45)}
+#nvm-donatelist .nvm-donate__tier-tag{border-color:transparent;background:linear-gradient(135deg,#ffe1a1,#d9a441);color:#241a05;font-weight:800;box-shadow:0 2px 8px rgba(242,197,107,.45)}
+#nvm-donatelist .nvm-donate__group{border-radius:12px;background:linear-gradient(165deg,rgba(24,40,62,.9),rgba(10,20,36,.96));box-shadow:0 14px 36px rgba(0,0,0,.45)}
+#nvm-donatelist .nvm-donate__group:not([open ]){background:linear-gradient(#0e1c30,#0e1c30) padding-box,conic-gradient(from var(--nvm-border-angle),rgba(242,197,107,.25) 0deg,rgba(242,197,107,.25) 250deg,#f2c56b 290deg,#fff3d6 320deg,rgba(242,197,107,.25) 360deg) border-box}
+#nvm-donatelist .nvm-donate__group-head{padding:16px 18px}
+#nvm-donatelist .nvm-donate__group-head:hover{background:rgba(242,197,107,.07)}
+#nvm-donatelist .nvm-donate__group-icon{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgba(242,197,107,.55);border-radius:10px;background:linear-gradient(160deg,rgba(242,197,107,.22),rgba(21,36,52,.9));color:var(--nvm-gold);font-size:17px;box-shadow:inset 0 1px 0 rgba(255,225,161,.3),0 0 16px rgba(242,197,107,.18)}
+#nvm-donatelist .nvm-donate__group-title{font-size:19px;font-weight:800;color:#fff}
+#nvm-donatelist .nvm-donate__group-meta{color:var(--nvm-gold-2)}
+#nvm-donatelist .nvm-donate__tier{border-radius:10px;background:linear-gradient(160deg,rgba(38,58,86,.75),rgba(16,28,45,.95));transition:border-color .2s ease,background .2s ease,transform .18s ease,box-shadow .18s ease}
+#nvm-donatelist .nvm-donate__tier:hover{border-color:rgba(242,197,107,.65);transform:translateY(-1px);box-shadow:0 10px 24px rgba(0,0,0,.4),0 0 18px rgba(242,197,107,.12)}
+#nvm-donatelist .nvm-donate__tier.is-active{border-color:var(--nvm-gold);background:linear-gradient(160deg,rgba(242,197,107,.22),rgba(16,28,45,.95));color:var(--nvm-gold-2)}
+#nvm-donatelist .nvm-donate__tier-coin{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__tier-price i{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__row-buy-btn{border-color:rgba(242,197,107,.4);background:rgba(242,197,107,.08);color:#ffe9bd}
+#nvm-donatelist .nvm-donate__row-buy-btn:hover{border-color:var(--nvm-gold);background:linear-gradient(135deg,#ffe9bd,#d9a441);color:#241a05;box-shadow:0 6px 18px rgba(242,197,107,.4)}
+#nvm-donatelist .nvm-donate__coin-input{border-color:rgba(242,197,107,.4);background:linear-gradient(160deg,#16263e,#0d1a2e);border-radius:10px}
+#nvm-donatelist .nvm-donate__coin-input:focus{border-color:var(--nvm-gold);box-shadow:0 0 0 3px rgba(242,197,107,.2),0 0 22px rgba(242,197,107,.18)}
+#nvm-donatelist .nvm-donate__input-suffix{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__chip{border-color:rgba(242,197,107,.35);background:linear-gradient(160deg,rgba(242,197,107,.10),rgba(21,36,52,.92))}
+#nvm-donatelist .nvm-donate__chip:hover{border-color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__chip.is-active{border-color:transparent;background:linear-gradient(135deg,#ffe1a1,#d9a441);color:#241a05;font-weight:800;box-shadow:0 4px 14px rgba(242,197,107,.45)}
+#nvm-donatelist .nvm-donate__meter-fill{background:linear-gradient(90deg,#d9a441,#ffe1a1);box-shadow:0 0 10px rgba(242,197,107,.6)}
+#nvm-donatelist .nvm-donate__coin-readout{border-color:rgba(242,197,107,.5);border-radius:10px;background:linear-gradient(165deg,rgba(242,197,107,.14),rgba(13,26,46,.96));box-shadow:inset 0 1px 0 rgba(255,225,161,.22),0 0 28px rgba(242,197,107,.12)}
+#nvm-donatelist .nvm-donate__coin-readout::after{background:radial-gradient(closest-side,rgba(242,197,107,.22),transparent)}
+#nvm-donatelist .nvm-donate__readout-label{color:var(--nvm-gold-2);letter-spacing:.12em}
+#nvm-donatelist .nvm-donate__price-row{border-color:rgba(242,197,107,.32);border-radius:8px;background:rgba(8,17,32,.85)}
+#nvm-donatelist .nvm-donate__price-row-label i{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__price-row strong{color:var(--nvm-gold-2);font-size:19px}
+#nvm-donatelist .nvm-donate__subhead{color:#ffe9bd}
+#nvm-donatelist .nvm-donate__subhead i{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__coupon[open ] .nvm-donate__tier{border-color:rgba(242,197,107,.65)}
+#nvm-donatelist .nvm-donate__coupon-caret{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__coupon-get{border-color:rgba(242,197,107,.32);background:rgba(8,17,32,.8)}
+#nvm-donatelist .nvm-donate__coupon-get-title{color:var(--nvm-gold)}
+#nvm-donatelist .nvm-donate__coupon-get li strong{color:var(--nvm-gold-2)}
+@media(max-width:700px){
+  #nvm-donatelist{padding:10px 10px 86px}
+  #nvm-donatelist .nvm-donate__hero{padding:16px}
+  #nvm-donatelist .nvm-donate__panel{padding:12px}
+  #nvm-donatelist .nvm-donate__stickybar{background:rgba(10,20,36,.97);border-top:1px solid rgba(242,197,107,.5);box-shadow:0 -10px 28px rgba(0,0,0,.5),0 0 24px rgba(242,197,107,.12)}
+  #nvm-donatelist .nvm-donate__stickybar-btn{border:1px solid rgba(255,225,161,.8);border-radius:10px;background:linear-gradient(135deg,#ffe9bd,#f2c56b 52%,#d9a441);color:#241a05;font-weight:800;box-shadow:0 8px 22px rgba(242,197,107,.4)}
+  body > .nvm-donate__stickybar{background:rgba(10,20,36,.97);border-top:1px solid rgba(242,197,107,.5);box-shadow:0 -10px 28px rgba(0,0,0,.5),0 0 24px rgba(242,197,107,.12)}
+  /* Descendant selectors: the button/link are children of the bar, not
+     of <body> — the older `body > .nvm-donate__stickybar-btn` rules
+     above never match the moved bar. */
+  body > .nvm-donate__stickybar .nvm-donate__stickybar-btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border:1px solid rgba(255,225,161,.8);border-radius:10px;background:linear-gradient(135deg,#ffe9bd,#f2c56b 52%,#d9a441);color:#241a05;font-size:16px;font-weight:800;text-decoration:none;box-shadow:0 8px 22px rgba(242,197,107,.4)}
+  body > .nvm-donate__stickybar .nvm-donate__stickybar-intl{flex:0 0 auto;color:#b2c0ce;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
+  body > .nvm-donate__stickybar .nvm-donate__stickybar-intl:hover{color:#fff}
+}
+/* Offer popup — hidden in-section (no-JS = no popup); donatelist.js
+   moves it to <body> and adds .is-open ~500ms after load. */
+#nvm-donatelist .nvm-donate__popup{display:none}
+body > .nvm-donate__popup{position:fixed;inset:0;z-index:100001;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(4,9,18,.78);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);opacity:0;transition:opacity .35s ease;font-family:inherit}
+body > .nvm-donate__popup[hidden]{display:none}
+body > .nvm-donate__popup.is-open{opacity:1}
+body > .nvm-donate__popup .nvm-donate__popup-card{position:relative;width:100%;max-width:460px;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;box-sizing:border-box;padding:26px 24px 20px;border:1px solid rgba(242,197,107,.8);border-radius:16px;background:radial-gradient(380px 200px at 50% -8%,rgba(242,197,107,.32),transparent 65%),linear-gradient(165deg,#16263e,#0a1424 60%,#0d1a2e);color:#eaf2f8;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 60px rgba(242,197,107,.25),inset 0 1px 0 rgba(255,225,161,.35);transform:translateY(14px) scale(.96);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+body > .nvm-donate__popup.is-open .nvm-donate__popup-card{transform:translateY(0) scale(1)}
+body > .nvm-donate__popup .nvm-donate__popup-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;border-radius:16px 16px 0 0;background:linear-gradient(90deg,transparent,#d9a441 18%,#ffe9bd 50%,#d9a441 82%,transparent)}
+body > .nvm-donate__popup .nvm-donate__popup-close{position:absolute;top:10px;right:12px;width:32px;height:32px;border:1px solid rgba(242,197,107,.45);border-radius:50%;background:rgba(10,20,36,.7);color:#ffe1a1;font-size:19px;line-height:1;cursor:pointer;transition:border-color .2s ease,color .2s ease}
+body > .nvm-donate__popup .nvm-donate__popup-close:hover{border-color:#f2c56b;color:#fff}
+body > .nvm-donate__popup .nvm-donate__popup-ribbon{display:inline-block;padding:5px 14px;border-radius:999px;background:linear-gradient(135deg,#ff5f4d,#c81e1e);color:#fff;font-size:12px;font-weight:800;letter-spacing:.1em;box-shadow:0 6px 18px rgba(200,30,30,.45)}
+body > .nvm-donate__popup .nvm-donate__popup-title{margin:14px 0 2px;font-size:clamp(27px,7vw,36px);font-weight:850;line-height:1.08;letter-spacing:.01em;background:linear-gradient(180deg,#fff8e6 8%,#ffe1a1 45%,#f2c56b 65%,#b97f26 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 14px rgba(242,197,107,.4))}
+body > .nvm-donate__popup .nvm-donate__popup-sub{margin:4px 0 0;color:#ffe9bd;font-size:16px;font-weight:700;letter-spacing:.04em}
+body > .nvm-donate__popup .nvm-donate__popup-price{margin:16px 0 2px;padding:12px 10px;border:1px solid rgba(242,197,107,.65);border-radius:10px;background:linear-gradient(120deg,rgba(242,197,107,.28),rgba(242,197,107,.08));color:#ffe9bd;font-size:clamp(19px,5.4vw,24px);font-weight:850;line-height:1.3;text-shadow:0 0 16px rgba(242,197,107,.5);box-shadow:inset 0 1px 0 rgba(255,225,161,.35)}
+body > .nvm-donate__popup .nvm-donate__popup-after{margin:8px 0 0;color:#b2c0ce;font-size:13px}
+body > .nvm-donate__popup .nvm-donate__popup-rewards{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0 0;padding:0;list-style:none;text-align:left}
+body > .nvm-donate__popup .nvm-donate__popup-rewards li{display:flex;align-items:center;gap:9px;padding:7px 9px;border:1px solid rgba(242,197,107,.32);border-radius:9px;background:rgba(8,17,32,.65);font-size:13px;font-weight:650;line-height:1.35}
+body > .nvm-donate__popup .nvm-donate__popup-rewards img{flex:0 0 auto;width:34px;height:34px;object-fit:contain;border-radius:6px;background:rgba(255,255,255,.05);box-shadow:0 0 10px rgba(242,197,107,.25)}
+body > .nvm-donate__popup .nvm-donate__popup-rent-label{margin:16px 0 8px;color:#ffe1a1;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+body > .nvm-donate__popup .nvm-donate__popup-rent{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+body > .nvm-donate__popup .nvm-donate__popup-rent img{width:40px;height:40px;object-fit:contain;padding:3px;border:1px solid rgba(242,197,107,.5);border-radius:9px;background:linear-gradient(160deg,rgba(242,197,107,.16),rgba(8,17,32,.85));box-shadow:0 0 12px rgba(242,197,107,.18)}
+body > .nvm-donate__popup .nvm-donate__popup-donate{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 0 0;padding:15px 20px;border:1px solid rgba(255,225,161,.9);border-radius:11px;background:linear-gradient(135deg,#ffe9bd,#f2c56b 52%,#d9a441);color:#241a05;font-size:18px;font-weight:850;letter-spacing:.05em;text-decoration:none;box-shadow:0 14px 34px rgba(242,197,107,.45),inset 0 1px 0 rgba(255,255,255,.7);animation:nvm-donate-popup-pulse 2s ease-in-out infinite;transition:transform .18s ease}
+body > .nvm-donate__popup .nvm-donate__popup-donate:hover{transform:translateY(-2px)}
+body > .nvm-donate__popup .nvm-donate__popup-donate i{font-family:"Font Awesome 6 Brands","Font Awesome 5 Brands",FontAwesome!important;font-style:normal;font-weight:400!important;font-size:20px}
+@keyframes nvm-donate-popup-pulse{0%,100%{box-shadow:0 14px 34px rgba(242,197,107,.4),inset 0 1px 0 rgba(255,255,255,.7)}50%{box-shadow:0 14px 44px rgba(242,197,107,.65),inset 0 1px 0 rgba(255,255,255,.7)}}
+body > .nvm-donate__popup .nvm-donate__popup-dismiss{display:block;margin:14px auto 2px;padding:4px 8px;border:0;background:none;color:#b2c0ce;font:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+body > .nvm-donate__popup .nvm-donate__popup-dismiss:hover{color:#fff}
+@media(max-width:480px){
+  body > .nvm-donate__popup{padding:12px}
+  body > .nvm-donate__popup .nvm-donate__popup-card{padding:22px 16px 16px}
+  body > .nvm-donate__popup .nvm-donate__popup-rewards li{font-size:12px;padding:6px 7px;gap:7px}
+  body > .nvm-donate__popup .nvm-donate__popup-rewards img{width:30px;height:30px}
+  body > .nvm-donate__popup .nvm-donate__popup-rent{gap:5px}
+  body > .nvm-donate__popup .nvm-donate__popup-rent img{width:36px;height:36px}
+}
+@media(prefers-reduced-motion:reduce){body > .nvm-donate__popup,body > .nvm-donate__popup .nvm-donate__popup-card,body > .nvm-donate__popup .nvm-donate__popup-donate{animation:none!important;transition:none!important}}
