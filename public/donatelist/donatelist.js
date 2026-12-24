@@ -211,6 +211,16 @@
       if (frame) frame.style.height = e.data.height + "px";
     } else if (e.data.type === "rfnvm-donate-popup-show") {
       showPopup();
+    } else if (e.data.type === "rfnvm-donate-scroll" &&
+               typeof e.data.offsetTop === "number") {
+      // In-page anchor clicked inside iframe: scroll PARENT window to
+      // iframe top + target offset inside app (-80 site nav).
+      var fr = document.getElementById("nvm-donate-frame");
+      if (fr) {
+        var top = fr.getBoundingClientRect().top + window.scrollY +
+                  e.data.offsetTop - 80;
+        window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+      }
     }
   }
   window.addEventListener("message", onMessage);
