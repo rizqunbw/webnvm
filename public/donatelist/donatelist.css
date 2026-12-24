@@ -87,3 +87,22 @@ body > .nvm-donate__popup .nvm-donate__popup-stable strong{color:#fff}
   body > .nvm-donate__popup .nvm-relic__sel{flex-wrap:wrap}
   body > .nvm-donate__popup .nvm-relic__dmg-wrap{text-align:left}
 }
+
+body > .nvm-donate__popup .nvm-relic__tile{position:relative}
+body > .nvm-donate__popup .nvm-relic__badge{position:absolute;top:4px;right:4px;background:#f2c56b;color:#3a2703;border-radius:4px;padding:0 4px;font-size:10px;font-weight:700;line-height:1.5}
+body > .nvm-donate__popup .nvm-relic__tile-dmg{font-size:9.5px;line-height:1.25;color:#8fa9c4;font-variant-numeric:tabular-nums;text-transform:none;letter-spacing:0}
+body > .nvm-donate__popup .nvm-relic__tile-dmg.is-up{color:#7be495;font-weight:600}
+body > .nvm-donate__popup .nvm-relic__plus-row{grid-template-columns:auto repeat(8,1fr);align-items:stretch}
+body > .nvm-donate__popup .nvm-relic__plus-label{align-self:center;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#a9c6e8}
+body > .nvm-donate__popup .nvm-relic__plus small{display:block;margin-top:2px;font-size:9.5px;font-weight:600;color:#a9c6e8}
+body > .nvm-donate__popup .nvm-relic__plus.is-sel small{color:#5c430a}
+body > .nvm-donate__popup .nvm-relic__plus-note{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:#a9c6e8}
+.nvm-relic__tt-icon{position:absolute;top:36px;right:14px;width:64px;height:64px;background:#000;border:1px solid #46505f;display:flex;align-items:center;justify-content:center}
+.nvm-relic__tt-icon img{width:64px;height:64px;object-fit:contain}
+.nvm-relic__tt-row.is-icon{padding-right:79px}
+.nvm-relic__tt-red{color:#ff0000}
+.nvm-relic__tt-green{color:#00ff00}
+.nvm-relic__tt-talic{display:inline-block;width:14px;height:auto;vertical-align:middle;margin-right:1px}
+.nvm-relic__tt-talic.is-empty{opacity:.8}
+.nvm-relic__tt-action{display:inline-block;width:20px;height:20px;vertical-align:middle;margin-right:2px}
+@media (max-width:640px){body > .nvm-donate__popup .nvm-relic__plus-row{grid-template-columns:repeat(8,1fr)}body > .nvm-donate__popup .nvm-relic__plus-label{display:none}}

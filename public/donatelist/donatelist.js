@@ -78,48 +78,97 @@
       }
     });
   }
-  /* Relic gallery + damage preview (owner 2026-12-24). Formula from
-     ResourceItem ItemUpgrade: Ignorance/Keen cumulative % attack,
-     Destruction % force attack. Tooltip = DB truth rows. */
+  /* Relic gallery + global damage preview (owner 2026-12-24).
+     Bonus received +0 Slot 7; +1..+7 buttons preview only, applied to
+     ALL 17 weapons. Ignorance cumulative % on Attack AND Force Attack
+     (in-game Divine Core +6 Force 6412-9631 x2.35 = 15068-22632).
+     Tooltip rows exact in-game DB truth. */
   if (popup) {
-    var IGN = [0,5,13,25,50,80,135,200], DES = [0,10,20,30,45,60,75,100];
+    var IGN = [0,5,13,25,50,80,135,200];
     var selTile = popup.querySelector(".nvm-relic__tile.is-sel");
-    var plus = 7;
+    var plus = 0;
     var fmtN = function (n) { return n.toLocaleString("en-US"); };
+    var scale = function (lo, hi) {
+      var f = 1 + IGN[plus] / 100;
+      return [Math.floor(lo * f), Math.floor(hi * f)];
+    };
     var tt = document.createElement("div");
     tt.className = "nvm-relic__tt"; tt.hidden = true; tt.setAttribute("role", "tooltip");
     document.body.appendChild(tt);
     var esc = function (s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); };
     function renderRelic() {
+      var pct = IGN[plus];
+      popup.querySelectorAll(".nvm-relic__tile").forEach(function (tile) {
+        var d = scale(+tile.dataset.lo, +tile.dataset.hi);
+        var badge = tile.querySelector(".nvm-relic__badge");
+        badge.hidden = plus === 0; badge.textContent = "+" + plus;
+        tile.querySelector(".nvm-relic__fam").textContent = tile.dataset.family + " +" + plus;
+        var dmg = tile.querySelector(".nvm-relic__tile-dmg");
+        dmg.textContent = fmtN(d[0]) + "\u2013" + fmtN(d[1]);
+        dmg.classList.toggle("is-up", plus > 0);
+        tile.setAttribute("aria-label", tile.dataset.name + " +" + plus + " Slot 7 " + tile.dataset.family + " Lv70");
+      });
+      var note = popup.querySelector(".nvm-relic__plus-note");
+      if (note) note.textContent = plus === 0
+        ? "All 17 relics at +0 Slot 7 \u2014 exactly what you receive."
+        : "Preview only: all 17 relics shown at +" + plus + " Slot 7 (+" + pct + "% damage). Bonus received is +0.";
       if (!selTile) return;
-      var force = selTile.dataset.kind === "Force Attack";
-      var pcts = force ? DES : IGN, pct = pcts[plus];
-      var lo = Math.round(+selTile.dataset.lo * (1 + pct / 100));
-      var hi = Math.round(+selTile.dataset.hi * (1 + pct / 100));
-      popup.querySelector(".nvm-relic__sel-icon").src =
-        selTile.querySelector("img").src;
-      popup.querySelector(".nvm-relic__sel-name").textContent = selTile.dataset.name;
+      var atk = scale(+selTile.dataset.atklo, +selTile.dataset.atkhi);
+      var force = scale(+selTile.dataset.forcelo, +selTile.dataset.forcehi);
+      var isForce = +selTile.dataset.forcehi > 0;
+      var prim = isForce ? force : atk;
+      popup.querySelector(".nvm-relic__sel-icon").src = selTile.querySelector("img").src;
+      popup.querySelector(".nvm-relic__sel-name").textContent = selTile.dataset.name + " +" + plus;
       popup.querySelector(".nvm-relic__sel-meta").textContent =
-        selTile.dataset.family + " · Lv70 · " + selTile.dataset.race + " · Slot 7";
+        selTile.dataset.family + " \u00b7 Lv70 \u00b7 " + selTile.dataset.race + " \u00b7 Slot 7";
       popup.querySelector(".nvm-relic__sel-base").textContent =
-        selTile.dataset.kind + " +0: " + fmtN(+selTile.dataset.lo) + " – " + fmtN(+selTile.dataset.hi) +
-        " · " + (force ? "Destruction" : "Ignorance") + " talics " +
-        pcts.slice(1).map(function (p) { return "+" + p + "%"; }).join(" / ") + " cumulative";
+        "Attack " + fmtN(atk[0]) + " \u2013 " + fmtN(atk[1]) +
+        (isForce ? " \u00b7 Force Attack " + fmtN(force[0]) + " \u2013 " + fmtN(force[1]) : "") +
+        " \u00b7 base +0 " + (isForce ? "Force " : "") + fmtN(+selTile.dataset.lo) + " \u2013 " + fmtN(+selTile.dataset.hi) +
+        " \u00b7 Ignorance talics +5% / +13% / +25% / +50% / +80% / +135% / +200% cumulative";
       popup.querySelector(".nvm-relic__dmg-label").textContent =
-        selTile.dataset.kind + " at +" + plus + (pct ? " · +" + pct + "%" : " · base");
-      popup.querySelector(".nvm-relic__dmg").textContent = fmtN(lo) + " – " + fmtN(hi);
+        selTile.dataset.kind + " at +" + plus + (pct ? " \u00b7 +" + pct + "% preview" : " \u00b7 bonus +0");
+      popup.querySelector(".nvm-relic__dmg").textContent = fmtN(prim[0]) + " \u2013 " + fmtN(prim[1]);
     }
     function showTT(tile) {
+      var atk = scale(+tile.dataset.atklo, +tile.dataset.atkhi);
+      var force = scale(+tile.dataset.forcelo, +tile.dataset.forcehi);
+      var up = plus > 0;
+      var rows = [["Type", tile.dataset.family],
+        ["Required Level", '<span class="nvm-relic__tt-red">70</span>'],
+        ["Hand(s) Used", tile.dataset.hand], ["Race", tile.dataset.race],
+        ["Required Skill", tile.dataset.skill]];
+      if (tile.dataset.ammo) rows.push(["Ammo", tile.dataset.ammo]);
+      rows.push(["Durability", "No limitation"]);
+      if (+tile.dataset.atkhi > 0) rows.push(["Attack",
+        (up ? '<span class="nvm-relic__tt-green">' : "") + fmtN(atk[0]) + " - " + fmtN(atk[1]) + (up ? "</span>" : "")]);
+      if (+tile.dataset.forcehi > 0) rows.push(["Force Attack",
+        (up ? '<span class="nvm-relic__tt-green">' : "") + fmtN(force[0]) + " - " + fmtN(force[1]) + (up ? "</span>" : "")]);
+      rows.push(["Element", "None"],
+        ["Cast", '<span class="nvm-relic__tt-green">' + esc(tile.dataset.cast) + "</span>"],
+        ["Special Effects", tile.dataset.special]);
+      var feathers = "";
+      for (var i = 0; i < 7; i++) {
+        feathers += '<img class="nvm-relic__tt-talic' + (i < plus ? "" : " is-empty") +
+          '" src="https://rfnvm-donate.pages.dev/bp/' + (i < plus ? "talic-chaos" : "feather") + '.png" alt="">';
+      }
+      rows.push(["Upgrade", feathers]);
+      if (up) rows.push(["", "Attack ability increased " + IGN[plus] + "%"]);
+      var acts = ["exchange-no","sell-yes","drop-no","store-yes"].map(function (a) {
+        return '<img class="nvm-relic__tt-action" src="https://rfnvm-donate.pages.dev/bp/' + a + '.png" alt="">';
+      }).join("");
+      rows.push(["Action", acts]);
+      var desc = esc(tile.dataset.desc).replace("[Limited Item] [No Trade]",
+        '<span class="nvm-relic__tt-red">[Limited Item] [No Trade]</span>');
       tt.innerHTML =
         '<div class="nvm-relic__tt-title">' + esc(tile.dataset.name) + "</div>" +
-        [["Type", tile.dataset.family], ["Required Level", "70"], ["Race", tile.dataset.race],
-         [tile.dataset.kind, fmtN(+tile.dataset.lo) + " - " + fmtN(+tile.dataset.hi)],
-         ["Durability", "No limitation"], ["Element", "None"], ["Quantity", "1"]]
-        .map(function (r) {
-          return '<div class="nvm-relic__tt-row"><span class="nvm-relic__tt-label">' + r[0] +
-            '</span><span class="nvm-relic__tt-value">' + esc(r[1]) + "</span></div>";
+        '<div class="nvm-relic__tt-icon"><img src="' + tile.querySelector("img").src + '" alt=""></div>' +
+        rows.map(function (r, i) {
+          return '<div class="nvm-relic__tt-row' + (i < 3 ? " is-icon" : "") +
+            '"><span class="nvm-relic__tt-label">' + r[0] +
+            '</span><span class="nvm-relic__tt-value">' + r[1] + "</span></div>";
         }).join("") +
-        '<p class="nvm-relic__tt-desc"><b>[Description]</b><br>' + esc(tile.dataset.desc) + "</p>";
+        '<p class="nvm-relic__tt-desc"><b>[Description]</b><br>' + desc + "</p>";
       tt.hidden = false;
       var r = tile.getBoundingClientRect();
       var x = Math.min(Math.max(8, r.left + r.width / 2 - 170), window.innerWidth - 348);
@@ -138,6 +187,7 @@
         plus = +pb.dataset.plus;
         popup.querySelectorAll(".nvm-relic__plus").forEach(function (t) { t.classList.remove("is-sel"); });
         pb.classList.add("is-sel"); renderRelic();
+        if (!tt.hidden && selTile) showTT(selTile);
       }
     });
     popup.addEventListener("mouseover", function (event) {
