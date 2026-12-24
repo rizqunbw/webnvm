@@ -78,6 +78,79 @@
       }
     });
   }
+  /* Relic gallery + damage preview (owner 2026-12-24). Formula from
+     ResourceItem ItemUpgrade: Ignorance/Keen cumulative % attack,
+     Destruction % force attack. Tooltip = DB truth rows. */
+  if (popup) {
+    var IGN = [0,5,13,25,50,80,135,200], DES = [0,10,20,30,45,60,75,100];
+    var selTile = popup.querySelector(".nvm-relic__tile.is-sel");
+    var plus = 7;
+    var fmtN = function (n) { return n.toLocaleString("en-US"); };
+    var tt = document.createElement("div");
+    tt.className = "nvm-relic__tt"; tt.hidden = true; tt.setAttribute("role", "tooltip");
+    document.body.appendChild(tt);
+    var esc = function (s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); };
+    function renderRelic() {
+      if (!selTile) return;
+      var force = selTile.dataset.kind === "Force Attack";
+      var pcts = force ? DES : IGN, pct = pcts[plus];
+      var lo = Math.round(+selTile.dataset.lo * (1 + pct / 100));
+      var hi = Math.round(+selTile.dataset.hi * (1 + pct / 100));
+      popup.querySelector(".nvm-relic__sel-icon").src =
+        selTile.querySelector("img").src;
+      popup.querySelector(".nvm-relic__sel-name").textContent = selTile.dataset.name;
+      popup.querySelector(".nvm-relic__sel-meta").textContent =
+        selTile.dataset.family + " · Lv70 · " + selTile.dataset.race + " · Slot 7";
+      popup.querySelector(".nvm-relic__sel-base").textContent =
+        selTile.dataset.kind + " +0: " + fmtN(+selTile.dataset.lo) + " – " + fmtN(+selTile.dataset.hi) +
+        " · " + (force ? "Destruction" : "Ignorance") + " talics " +
+        pcts.slice(1).map(function (p) { return "+" + p + "%"; }).join(" / ") + " cumulative";
+      popup.querySelector(".nvm-relic__dmg-label").textContent =
+        selTile.dataset.kind + " at +" + plus + (pct ? " · +" + pct + "%" : " · base");
+      popup.querySelector(".nvm-relic__dmg").textContent = fmtN(lo) + " – " + fmtN(hi);
+    }
+    function showTT(tile) {
+      tt.innerHTML =
+        '<div class="nvm-relic__tt-title">' + esc(tile.dataset.name) + "</div>" +
+        [["Type", tile.dataset.family], ["Required Level", "70"], ["Race", tile.dataset.race],
+         [tile.dataset.kind, fmtN(+tile.dataset.lo) + " - " + fmtN(+tile.dataset.hi)],
+         ["Durability", "No limitation"], ["Element", "None"], ["Quantity", "1"]]
+        .map(function (r) {
+          return '<div class="nvm-relic__tt-row"><span class="nvm-relic__tt-label">' + r[0] +
+            '</span><span class="nvm-relic__tt-value">' + esc(r[1]) + "</span></div>";
+        }).join("") +
+        '<p class="nvm-relic__tt-desc"><b>[Description]</b><br>' + esc(tile.dataset.desc) + "</p>";
+      tt.hidden = false;
+      var r = tile.getBoundingClientRect();
+      var x = Math.min(Math.max(8, r.left + r.width / 2 - 170), window.innerWidth - 348);
+      var y = r.top - tt.offsetHeight - 10;
+      if (y < 8) y = r.bottom + 10;
+      tt.style.left = x + "px"; tt.style.top = y + "px";
+    }
+    popup.addEventListener("click", function (event) {
+      var tile = event.target.closest && event.target.closest(".nvm-relic__tile");
+      if (tile) {
+        popup.querySelectorAll(".nvm-relic__tile").forEach(function (t) { t.classList.remove("is-sel"); });
+        tile.classList.add("is-sel"); selTile = tile; renderRelic(); showTT(tile); return;
+      }
+      var pb = event.target.closest && event.target.closest(".nvm-relic__plus");
+      if (pb) {
+        plus = +pb.dataset.plus;
+        popup.querySelectorAll(".nvm-relic__plus").forEach(function (t) { t.classList.remove("is-sel"); });
+        pb.classList.add("is-sel"); renderRelic();
+      }
+    });
+    popup.addEventListener("mouseover", function (event) {
+      var tile = event.target.closest && event.target.closest(".nvm-relic__tile");
+      if (tile) showTT(tile);
+    });
+    popup.addEventListener("mouseout", function (event) {
+      if (event.target.closest && event.target.closest(".nvm-relic__tile")) tt.hidden = true;
+    });
+    popup.querySelector(".nvm-donate__popup-card")
+      .addEventListener("scroll", function () { tt.hidden = true; }, { passive: true });
+    renderRelic();
+  }
   window.nvmDonateShowPopup = showPopup;
 
   function onMessage(e) {
@@ -96,6 +169,8 @@
     unlockScroll();
     var moved = document.querySelector("body > .nvm-donate__popup");
     if (moved) moved.remove();
+    var rtt = document.querySelector(".nvm-relic__tt");
+    if (rtt) rtt.remove();
     if (window.nvmDonateShowPopup === showPopup) delete window.nvmDonateShowPopup;
   };
 })();
