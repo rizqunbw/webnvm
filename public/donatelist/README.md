@@ -127,3 +127,11 @@ These are internal rates, not the market rate. On 17 Nov 2026 the market mid-rat
 Typical haircut when receiving money from abroad: PayPal international receiving is about 4.4% + $0.30 plus a 3–4% FX conversion markup; Wise is about 0.5–1% plus a small fixed fee; bank wires add a flat $15–45. For small donations the total is usually 5–10%. The 13–18% rate buffer covers that, plus FX spread and rounding.
 
 Change a rate by editing the `data-*` attributes in `donatelist.html`; the calculator and fixed plans use the same values.
+
+
+## v3 2026-12-24 — order + Stable
+
+Section order owner-fixed: Battlepass -> Stable -> Patron Coupons -> Premium -> Cash Coin (bottom) -> FAQ.
+Stable Upgraders (BootyItem, 68 unique): 5-6 Rp1,000,000/pcs ($67/₱4,000), 6-7 Rp2,500,000/pcs ($167/₱10,000),
+Weapon/Armor/Helmet/Gloves/Shoes/Shield Normal/B/C/Grade D (+Leon weapon, Superior Armor).
+Buy route = Discord manual (no GameCP Stable package yet). App: rfnvm-donate-next (Next+shadcn), Pages rfnvm-donate.
