@@ -135,3 +135,5 @@ Section order owner-fixed: Battlepass -> Stable -> Patron Coupons -> Premium -> 
 Stable Upgraders (BootyItem, 68 unique): 5-6 Rp1,000,000/pcs ($67/₱4,000), 6-7 Rp2,500,000/pcs ($167/₱10,000),
 Weapon/Armor/Helmet/Gloves/Shoes/Shield Normal/B/C/Grade D (+Leon weapon, Superior Armor).
 Buy route = Discord manual (no GameCP Stable package yet). App: rfnvm-donate-next (Next+shadcn), Pages rfnvm-donate.
+
+- 2026-12-24 Stable sort owner: Grade D paling atas, then Leon/Superior, C, B, Normal last, both 5-6/6-7 tiers and all group filters. App production 70f5612f.rfnvm-donate.pages.dev.
