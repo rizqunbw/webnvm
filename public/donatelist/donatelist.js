@@ -203,6 +203,23 @@
     renderRelic();
   }
   window.nvmDonateShowPopup = showPopup;
+  /* Sticky offer bar at parent level (fixed inside full-height iframe
+     would be invisible). Shows after short delay, dismissible. */
+  var sticky = document.querySelector("#nvm-donatelist .nvm-donate__sticky") ||
+               document.querySelector("body > .nvm-donate__sticky");
+  if (sticky) {
+    if (sticky.parentNode !== document.body) document.body.appendChild(sticky);
+    var stickyTimer = window.setTimeout(function () {
+      try { if (sessionStorage.getItem("nvm-donate-sticky-x")) return; } catch (e) {}
+      sticky.hidden = false;
+    }, 1200);
+    sticky.addEventListener("click", function (event) {
+      if (event.target.closest && event.target.closest(".nvm-donate__sticky-close")) {
+        sticky.hidden = true;
+        try { sessionStorage.setItem("nvm-donate-sticky-x", "1"); } catch (e) {}
+      }
+    });
+  }
 
   function onMessage(e) {
     if (!e.data || e.origin !== APP_ORIGIN) return;
@@ -230,6 +247,8 @@
     unlockScroll();
     var moved = document.querySelector("body > .nvm-donate__popup");
     if (moved) moved.remove();
+    var movedSticky = document.querySelector("body > .nvm-donate__sticky");
+    if (movedSticky) movedSticky.remove();
     var rtt = document.querySelector(".nvm-relic__tt");
     if (rtt) rtt.remove();
     if (window.nvmDonateShowPopup === showPopup) delete window.nvmDonateShowPopup;
