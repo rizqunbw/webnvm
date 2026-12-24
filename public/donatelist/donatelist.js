@@ -209,10 +209,14 @@
                document.querySelector("body > .nvm-donate__sticky");
   if (sticky) {
     if (sticky.parentNode !== document.body) document.body.appendChild(sticky);
-    var stickyTimer = window.setTimeout(function () {
+    var stickyShown = false;
+    var onStickyScroll = function () {
+      if (stickyShown || window.scrollY <= 520) return;
       try { if (sessionStorage.getItem("nvm-donate-sticky-x")) return; } catch (e) {}
-      sticky.hidden = false;
-    }, 1200);
+      stickyShown = true; sticky.hidden = false;
+    };
+    window.addEventListener("scroll", onStickyScroll, { passive: true });
+    onStickyScroll();
     sticky.addEventListener("click", function (event) {
       if (event.target.closest && event.target.closest(".nvm-donate__sticky-close")) {
         sticky.hidden = true;
