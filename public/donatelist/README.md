@@ -1,3 +1,9 @@
+# FIX 2026-12-24 07:14 — original format + tooltips + animations restored, no borders
+
+Owner correction: redesign had lost original format/tooltips/animations and added borders. Next app now renders the pre-redesign fragment (commit 2dcadc9) verbatim inside Next/shadcn shell: hero/how-to/Topup/Golden Battlepass panel+offer popup/Premium/Cash Coin calculator+packages/Patron Coupons You-will-get/sticky bar, all original animations (pulse/caret/shine/orbit/popup/border-glow->shadow glow, reduced-motion respected), NO card/panel/row/button borders (background contrast only; in-game tooltip keeps 1px grade frame). Tooltips: 244 original coupon item anchors (36 keys, combine tooltip-data.json, hover desktop + tap mobile) + 3 Battlepass Season 2 anchors (Golden Activator, EXP Potion+1 Level x2) = 247, zero missing. Battlepass wording Season 2, prices unchanged, 52 rows incl Golden +1 base row restored.
+
+---
+
 # UPDATE 2026-12-24 — Next.js + shadcn redesign
 
 Donate List is now a Next.js + shadcn app (source: ~/workspace/rfnvm-donate-next in Muse workspace) hosted at https://rfnvm-donate.pages.dev/ and embedded here via iframe: donatelist.html = iframe wrapper (#nvm-donatelist), donatelist.css = wrapper only, donatelist.js = iframe auto-height (rfnvm-donate-height postMessage). The CKEditor loader.html is unchanged and still pulls these three files from GitHub, so no re-paste needed. Sections: Topup Now, Battlepass Season 2 (7), Premium Service (2), Cash Coin (9 + calculator), NVM Patron Coupons (33). Prices IDR source of truth in the Next app; PHP = ceil(IDR/250), USD = ceil(IDR/15000) bumped per section, calculator plain ceil. Old fragment below is pre-redesign reference.
