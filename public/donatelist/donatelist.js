@@ -7,7 +7,7 @@
   // after load (repeated once at 2.5s; deduped here, once per page
   // load). This script moves the popup markup from the fragment to
   // <body>, shows it fixed inset:0 over the whole viewport incl.
-  // site nav, locks parent scroll, closes via X / backdrop / Esc /
+  // site nav, closes via X / backdrop / Esc /
   // "Not yet". DONATE NOW keeps its original Discord target (_blank).
   if (typeof window.nvmDonateDestroy === "function") window.nvmDonateDestroy();
 
@@ -41,13 +41,35 @@
     window.__nvmDonatePopupShown = true;
     if (popup.parentNode !== document.body) document.body.appendChild(popup);
     popup.hidden = false;
-    lockScroll();
+    // No scroll lock (owner 2026-12-24): page behind CAN scroll,
+    // popup is position:fixed so it stays centered in viewport.
     var reveal = function () { popup.classList.add("is-open"); };
     window.requestAnimationFrame(function () { window.requestAnimationFrame(reveal); });
     window.setTimeout(reveal, 60);
     document.addEventListener("keydown", onKey);
   }
   if (popup) {
+    // Wheel/touch on the backdrop scrolls the page behind; the fixed
+    // popup stays centered. Wheel/touch inside the card scrolls the
+    // card itself (overflow-y:auto + overscroll-behavior:contain).
+    popup.addEventListener("wheel", function (event) {
+      if (event.target === popup) {
+        event.preventDefault();
+        window.scrollBy(event.deltaX, event.deltaY);
+      }
+    }, { passive: false });
+    var touchY = null;
+    popup.addEventListener("touchstart", function (event) {
+      touchY = event.target === popup && event.touches.length === 1
+        ? event.touches[0].clientY : null;
+    }, { passive: true });
+    popup.addEventListener("touchmove", function (event) {
+      if (touchY === null || event.touches.length !== 1) return;
+      var y = event.touches[0].clientY;
+      window.scrollBy(0, touchY - y);
+      touchY = y;
+      event.preventDefault();
+    }, { passive: false });
     popup.addEventListener("click", function (event) {
       if (event.target === popup ||
           (event.target.closest && (event.target.closest(".nvm-donate__popup-close") ||
