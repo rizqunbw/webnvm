@@ -1,6 +1,8 @@
-# UPDATE 2026-12-24 (2) — Sales redesign + Battlepass showcase
+# TYPOGRAPHY LIGHTEN 2026-12-24 — global weights capped, no 800/900
 
-Donate page redesigned from zero as a sales page (hero offer, how-to-buy, Battlepass Season 2 showcase with Patch Logs interactive BP window 250 levels x 3 races + tutorial cara buka BP, Premium compare, Cash Coin calculator+packages, Patron Coupon tabs+search, FAQ, final CTA). Same Next.js+shadcn app https://rfnvm-donate.pages.dev/ in iframe, popup outside iframe via loader. 52 rows / 247 tooltips / 104 buy buttons preserved.
+Owner screenshot pricing cards: "msh pada ketebelan itu textnya". Whole donate page (not just popup): 47x font-black(900)+1 CSS 900 removed, Titillium Web 900 no longer loaded (400/600/700 only). Headings/prices max 700, card titles/labels/badges/chips 600, body 400, buttons 600/700, small text 400/600. Letter-spacing normal, eyebrow/labels max .08em, body line-height 1.5, text-shadow/drop-shadow glow removed (BP window numbers use dark chip bg), muted text contrast raised (#a9c6e8/#c3d3e2). Loader popup ribbon 700->600. Layout/order BP>Stable>Coupon>Premium>CashCoin, prices USD-PHP-IDR, DB-truth tooltips unchanged.
+
+---
 
 # REBUILD 2026-12-24 07:26 — FULL Next.js + shadcn, Patch Logs BP tooltip
 
@@ -127,13 +129,3 @@ These are internal rates, not the market rate. On 17 Nov 2026 the market mid-rat
 Typical haircut when receiving money from abroad: PayPal international receiving is about 4.4% + $0.30 plus a 3–4% FX conversion markup; Wise is about 0.5–1% plus a small fixed fee; bank wires add a flat $15–45. For small donations the total is usually 5–10%. The 13–18% rate buffer covers that, plus FX spread and rounding.
 
 Change a rate by editing the `data-*` attributes in `donatelist.html`; the calculator and fixed plans use the same values.
-
-
-## v3 2026-12-24 — order + Stable
-
-Section order owner-fixed: Battlepass -> Stable -> Patron Coupons -> Premium -> Cash Coin (bottom) -> FAQ.
-Stable Upgraders (BootyItem, 68 unique): 5-6 Rp1,000,000/pcs ($67/₱4,000), 6-7 Rp2,500,000/pcs ($167/₱10,000),
-Weapon/Armor/Helmet/Gloves/Shoes/Shield Normal/B/C/Grade D (+Leon weapon, Superior Armor).
-Buy route = Discord manual (no GameCP Stable package yet). App: rfnvm-donate-next (Next+shadcn), Pages rfnvm-donate.
-
-- 2026-12-24 Stable sort owner: strict D>C>B>Normal, Leon/Superior after Normal, both 5-6/6-7 tiers and all group filters. App production 70f5612f.rfnvm-donate.pages.dev.
