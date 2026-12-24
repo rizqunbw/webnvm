@@ -209,11 +209,11 @@
                document.querySelector("body > .nvm-donate__sticky");
   if (sticky) {
     if (sticky.parentNode !== document.body) document.body.appendChild(sticky);
-    var stickyShown = false;
     var onStickyScroll = function () {
-      if (stickyShown || window.scrollY <= 520) return;
-      try { if (sessionStorage.getItem("nvm-donate-sticky-x")) return; } catch (e) {}
-      stickyShown = true; sticky.hidden = false;
+      /* Only past hero+chips, hide again back at top so it never
+         overlaps hero CTA / anchor chips (owner audit 09:32). */
+      try { if (sessionStorage.getItem("nvm-donate-sticky-x")) { sticky.hidden = true; return; } } catch (e) {}
+      sticky.hidden = window.scrollY <= 760;
     };
     window.addEventListener("scroll", onStickyScroll, { passive: true });
     onStickyScroll();
