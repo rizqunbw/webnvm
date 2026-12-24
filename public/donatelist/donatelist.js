@@ -119,13 +119,13 @@
       var prim = isForce ? force : atk;
       popup.querySelector(".nvm-relic__sel-icon").src = selTile.querySelector("img").src;
       popup.querySelector(".nvm-relic__sel-name").textContent = selTile.dataset.name + " +" + plus;
-      popup.querySelector(".nvm-relic__sel-meta").textContent =
+      var selMeta = popup.querySelector(".nvm-relic__sel-meta");
+      if (selMeta) selMeta.textContent =
         selTile.dataset.family + " \u00b7 Lv70 \u00b7 " + selTile.dataset.race + " \u00b7 Slot 7";
-      popup.querySelector(".nvm-relic__sel-base").textContent =
+      var selBase = popup.querySelector(".nvm-relic__sel-base");
+      if (selBase) selBase.textContent =
         "Attack " + fmtN(atk[0]) + " \u2013 " + fmtN(atk[1]) +
-        (isForce ? " \u00b7 Force Attack " + fmtN(force[0]) + " \u2013 " + fmtN(force[1]) : "") +
-        " \u00b7 base +0 " + (isForce ? "Force " : "") + fmtN(+selTile.dataset.lo) + " \u2013 " + fmtN(+selTile.dataset.hi) +
-        " \u00b7 Ignorance talics +5% / +13% / +25% / +50% / +80% / +135% / +200% cumulative";
+        (isForce ? " \u00b7 Force Attack " + fmtN(force[0]) + " \u2013 " + fmtN(force[1]) : "");
       popup.querySelector(".nvm-relic__dmg-label").textContent =
         selTile.dataset.kind + " at +" + plus + (pct ? " \u00b7 +" + pct + "% preview" : " \u00b7 bonus +0");
       popup.querySelector(".nvm-relic__dmg").textContent = fmtN(prim[0]) + " \u2013 " + fmtN(prim[1]);
@@ -150,7 +150,7 @@
       var feathers = "";
       for (var i = 0; i < 7; i++) {
         feathers += '<img class="nvm-relic__tt-talic' + (i < plus ? "" : " is-empty") +
-          '" src="https://rfnvm-donate.pages.dev/bp/' + (i < plus ? "talic-chaos" : "feather") + '.png" alt="">';
+          '" src="https://rfnvm-donate.pages.dev/bp/' + (i < plus ? "talic-ignorance" : "feather") + '.png" alt="">';
       }
       rows.push(["Upgrade", feathers]);
       if (up) rows.push(["", "Attack ability increased " + IGN[plus] + "%"]);
@@ -174,6 +174,7 @@
       var x = Math.min(Math.max(8, r.left + r.width / 2 - 170), window.innerWidth - 348);
       var y = r.top - tt.offsetHeight - 10;
       if (y < 8) y = r.bottom + 10;
+      y = Math.min(Math.max(8, y), Math.max(8, window.innerHeight - tt.offsetHeight - 8));
       tt.style.left = x + "px"; tt.style.top = y + "px";
     }
     popup.addEventListener("click", function (event) {

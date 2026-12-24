@@ -106,3 +106,68 @@ body > .nvm-donate__popup .nvm-relic__plus-note{margin:8px 0 0;font-size:12.5px;
 .nvm-relic__tt-talic.is-empty{opacity:.8}
 .nvm-relic__tt-action{display:inline-block;width:20px;height:20px;vertical-align:middle;margin-right:2px}
 @media (max-width:640px){body > .nvm-donate__popup .nvm-relic__plus-row{grid-template-columns:repeat(8,1fr)}body > .nvm-donate__popup .nvm-relic__plus-label{display:none}}
+/* Compact popup no-scroll 2026-12-24 (owner "popup kok bisa di scroll" + "kecilin la"):
+   card fits viewport, content designed to fit — no internal scrollbar. */
+body > .nvm-donate__popup{padding:10px}
+body > .nvm-donate__popup .nvm-donate__popup-card{max-width:600px;max-height:94dvh;overflow:hidden;padding:16px 16px 12px}
+body > .nvm-donate__popup .nvm-donate__popup-ribbon{padding:3px 12px;font-size:11.5px}
+body > .nvm-donate__popup .nvm-donate__popup-title{margin:8px 0 0;font-size:clamp(21px,5.6vw,26px);line-height:1.15}
+body > .nvm-donate__popup .nvm-donate__popup-sub{margin:2px 0 0;font-size:13.5px;line-height:1.35}
+body > .nvm-donate__popup .nvm-donate__popup-price{margin:10px 0 0;padding:8px 10px;font-size:clamp(16px,4.6vw,19px);line-height:1.3}
+body > .nvm-donate__popup .nvm-donate__popup-after{margin:5px 0 0;font-size:12.5px;line-height:1.4}
+body > .nvm-donate__popup .nvm-relic{margin:10px 0 0;padding:10px}
+body > .nvm-donate__popup .nvm-relic__plus-row{margin:0;gap:4px}
+body > .nvm-donate__popup .nvm-relic__plus{padding:5px 1px;font-size:13px;border-radius:7px}
+body > .nvm-donate__popup .nvm-relic__plus small{margin-top:1px;font-size:8.5px}
+body > .nvm-donate__popup .nvm-relic__grid{grid-template-columns:repeat(9,1fr);gap:4px;margin:8px 0 0}
+body > .nvm-donate__popup .nvm-relic__tile{gap:1px;padding:4px 1px;border-radius:9px}
+body > .nvm-donate__popup .nvm-relic__tile img{width:38px;height:38px}
+body > .nvm-donate__popup .nvm-relic__tile span{font-size:8.5px;letter-spacing:.03em}
+body > .nvm-donate__popup .nvm-relic__tile-dmg{font-size:8px;line-height:1.2}
+body > .nvm-donate__popup .nvm-relic__badge{top:2px;right:2px;padding:0 3px;font-size:9px}
+body > .nvm-donate__popup .nvm-relic__sel{gap:10px;margin:8px 0 0;padding:7px 10px;border-radius:10px}
+body > .nvm-donate__popup .nvm-relic__sel-icon{width:40px;height:40px}
+body > .nvm-donate__popup .nvm-relic__sel-name{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body > .nvm-donate__popup .nvm-relic__dmg-label{font-size:9.5px}
+body > .nvm-donate__popup .nvm-relic__dmg{font-size:21px}
+body > .nvm-donate__popup .nvm-relic__forge{margin:8px 0 0;text-align:center;font-size:11.5px;line-height:1.4;color:#c3d3e2}
+body > .nvm-donate__popup .nvm-donate__popup-stable{margin:10px 0 0;padding:8px 12px;border-radius:10px}
+body > .nvm-donate__popup .nvm-donate__popup-stable .nvm-donate__popup-after{margin:0}
+body > .nvm-donate__popup .nvm-donate__popup-rewards{grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0 0}
+body > .nvm-donate__popup .nvm-donate__popup-rewards li{gap:6px;padding:6px;font-size:10.5px;line-height:1.3}
+body > .nvm-donate__popup .nvm-donate__popup-rewards img{width:22px;height:22px}
+body > .nvm-donate__popup .nvm-donate__popup-donate{margin:12px 0 0;padding:12px 16px;font-size:16px}
+body > .nvm-donate__popup .nvm-donate__popup-dismiss{margin:8px auto 0;font-size:13px}
+@media(max-width:640px){
+  body > .nvm-donate__popup .nvm-relic__grid{grid-template-columns:repeat(9,1fr)}
+  body > .nvm-donate__popup .nvm-relic__tile img{width:32px;height:32px}
+  body > .nvm-donate__popup .nvm-relic__sel{flex-wrap:nowrap}
+  body > .nvm-donate__popup .nvm-relic__dmg-wrap{text-align:right}
+  body > .nvm-donate__popup .nvm-relic__dmg{font-size:18px}
+  body > .nvm-donate__popup .nvm-donate__popup-rewards li{font-size:9.5px;padding:5px;gap:4px}
+  body > .nvm-donate__popup .nvm-donate__popup-rewards img{width:20px;height:20px}
+}
+body > .nvm-donate__popup .nvm-relic__tile img{width:36px;height:36px}
+body > .nvm-donate__popup .nvm-relic__tile-dmg{font-size:7.5px;white-space:nowrap}
+@media(max-width:640px){
+  body > .nvm-donate__popup .nvm-donate__popup-card{padding:12px 12px 10px}
+  body > .nvm-donate__popup .nvm-donate__popup-title{font-size:21px}
+  body > .nvm-donate__popup .nvm-donate__popup-sub{font-size:12.5px}
+  body > .nvm-donate__popup .nvm-donate__popup-price{font-size:16px;padding:7px 8px}
+  body > .nvm-donate__popup .nvm-relic__tile img{width:30px;height:30px}
+  body > .nvm-donate__popup .nvm-relic__tile-dmg{display:none}
+  body > .nvm-donate__popup .nvm-donate__popup-rewards{display:none}
+  body > .nvm-donate__popup .nvm-relic__sel-icon{width:34px;height:34px}
+  body > .nvm-donate__popup .nvm-relic__sel-name{font-size:12.5px}
+  body > .nvm-donate__popup .nvm-relic__dmg{font-size:17px}
+}
+body > .nvm-donate__popup .nvm-relic__tile{min-width:0;overflow:hidden}
+body > .nvm-donate__popup .nvm-relic__tile img{max-width:100%}
+body > .nvm-donate__popup .nvm-relic__tile span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:640px){
+  body > .nvm-donate__popup .nvm-donate__popup-donate{margin-top:9px;padding:10px 14px}
+  body > .nvm-donate__popup .nvm-donate__popup-dismiss{margin-top:5px}
+  body > .nvm-donate__popup .nvm-donate__popup-stable{margin-top:8px;padding:7px 10px}
+  body > .nvm-donate__popup .nvm-relic__forge{margin-top:6px}
+  body > .nvm-donate__popup .nvm-relic{padding:8px}
+}
